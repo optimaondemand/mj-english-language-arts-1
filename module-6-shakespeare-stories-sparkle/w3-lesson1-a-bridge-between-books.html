@@ -928,6 +928,31 @@ table.tbl td strong { color: var(--ink); }
 .fc-exlab { display: block; font-family: 'Nunito', sans-serif; font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: #A85A05; }
 /* No vocab clips are scripted for this lesson (PLAN-W3 section 9): hide the kit's speaker mark on the ten words so nothing promises a sound. */
 .flip-card.says-word .fc-word-back::after, .match-item.is-word.says-word::after, .choice-btn.says-word::after { content: none; }
+.bw { margin: 6px 0 18px; }
+.bw-steps { font-family: 'Nunito', sans-serif; font-size: 17px; line-height: 1.55; color: #1F2423; margin: 8px 0 12px; padding-left: 26px; }
+.bw-scene { position: relative; height: 150px; border-radius: 12px; overflow: hidden; background: linear-gradient(#DCEFEA, #F3F8F6 55%); border: 2px solid #C4DAD6; margin: 0 0 8px; }
+.bw-water { position: absolute; left: 0; right: 0; bottom: 0; height: 46px; z-index: 0; background: repeating-linear-gradient(90deg, #7FB8AE 0 18px, #6AAA9F 18px 36px); }
+.bw-shore { position: absolute; bottom: 0; width: 18%; height: 74px; background: #C9B98F; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px; z-index: 1; }
+.bw-shore span { font-family: 'Nunito', sans-serif; font-size: 14px; font-weight: 800; color: #1F2423; background: #fff; border-radius: 6px; padding: 1px 6px; text-align: center; line-height: 1.2; }
+.bw-left { left: 0; border-top-right-radius: 40px; }
+.bw-right { right: 0; border-top-left-radius: 40px; background: #D8C9A2; }
+.bw-deck { position: absolute; z-index: 2; left: 9%; right: 9%; bottom: 46px; height: 12px; background: #8A5A2B; border-radius: 3px; }
+.bw-post { position: absolute; top: -26px; width: 26px; height: 26px; margin-left: -13px; border-radius: 50%; background: #fff; border: 2px solid #174440; font-family: 'Nunito', sans-serif; font-size: 14px; font-weight: 800; color: #174440; display: flex; align-items: center; justify-content: center; }
+.bw-post[data-at="0"] { left: 0; } .bw-post[data-at="1"] { left: 25%; } .bw-post[data-at="2"] { left: 50%; } .bw-post[data-at="3"] { left: 75%; } .bw-post[data-at="4"] { left: 100%; }
+.bw-post[data-at="0"], .bw-post[data-at="4"] { width: 12px; height: 12px; margin-left: -6px; top: -12px; }
+.bw-post.been { background: #34B76F; border-color: #34B76F; color: #fff; }
+.bw-post.now { background: #F78F1E; border-color: #A85A05; color: #1F2423; }
+.bw-you { position: absolute; top: -62px; margin-left: -14px; font-size: 26px; line-height: 1; transition: left .6s ease; }
+.bw-where { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 16px; color: #174440; margin: 0 0 10px; }
+.bw-stop { display: none; }
+.bw-stop.here { display: block; }
+.bw-say { font-family: 'Lora', Georgia, serif; font-size: 17px; line-height: 1.55; color: #1F2423; }
+.bw-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.bw-go { display: inline-block; margin: 12px 0 6px; border: 2px solid #A85A05; background: #F78F1E; color: #1F2423; border-radius: 999px; padding: 8px 18px; font-family: 'Nunito', sans-serif; font-size: 15.5px; font-weight: 800; cursor: pointer; }
+.bw-go:hover { background: #FBA94F; }
+.bw-go.bw-back { background: #fff; border-color: #174440; color: #174440; }
+@media (max-width: 640px) { .bw-pair { grid-template-columns: 1fr; } .bw-shore span { font-size: 12px; } }
+@media print { .bw-stop, .bw-stop.here { display: block !important; } .bw-go, .bw-scene, .bw-where { display: none !important; } }
 </style>
 
 <style>
@@ -1941,37 +1966,86 @@ Bear with my weakness; my old brain is troubled.</div>
       </div>
 
       <div class="wr-desk" id="bridgeGame">
-      <div class="wr-part"><span class="wr-part-num">Part A</span><span class="wr-part-title">Bridge Two Moments</span><span class="wr-part-sub">Two moments, told for you</span></div>
+      <div class="wr-part"><span class="wr-part-num">Part A</span><span class="wr-part-title">Cross the Bridge</span><span class="wr-part-sub">From Prospero&rsquo;s island to Messina</span></div>
+      <div class="bw" id="bridgeWalk" data-obl-immersive="Cross the Bridge: a first-person walk across a bridge from Prospero's island to Messina; at three stops a line from Lamb's The Tempest and a line from Lamb's Much Ado About Nothing stand side by side, and the student picks alike or different and writes one bridge sentence with a transition">
+        <ol class="bw-steps">
+          <li>You stand on Prospero&rsquo;s island. Messina is across the water.</li>
+          <li>At each stop, read the two lines on either side of the bridge.</li>
+          <li>Pick <b>Alike</b> or <b>Different</b>.</li>
+          <li>Write one sentence that joins the two moments with a bridge word and a comma.</li>
+          <li>Tap <b>Walk on</b> to reach the next stop.</li>
+        </ol>
+        <div class="bw-scene" aria-hidden="true">
+          <div class="bw-water"></div>
+          <div class="bw-shore bw-left"><span>Prospero&rsquo;s island</span></div>
+          <div class="bw-shore bw-right"><span>Messina</span></div>
+          <div class="bw-deck">
+            <span class="bw-post" data-at="0"></span><span class="bw-post" data-at="1">1</span><span class="bw-post" data-at="2">2</span><span class="bw-post" data-at="3">3</span><span class="bw-post" data-at="4"></span>
+            <span class="bw-you" title="You">&#128694;</span>
+          </div>
+        </div>
+        <div class="bw-where" role="status" aria-live="polite"></div>
       <details class="check-work wr-model">
         <summary>📖 Jonah&rsquo;s bridge, a model</summary>
         <div class="scholar"><img class="scholar-face" data-img="jonah" alt="Jonah, a sixth-grade student"><div><div class="scholar-name">Jonah</div><div class="scholar-title">6th Grade Scholar &middot; the kite</div></div></div>
         <p>My grandpa fixed my broken kite without saying a word. Likewise, my aunt quietly sewed up my torn jacket.</p>
         <p class="wr-notice">Two moments, one bridge word, one comma.</p>
       </details>
-      <div class="bp" id="bp1" data-practice="Bridge pair 1: alike or different" data-label="Antonio and Don John" data-obl-part="Bridge pair 1: alike or different" data-obl-done="class:obl-done">
-        <div class="bp-head">Pair 1</div>
-        <div class="bp-moment"><b>Moment 1</b>In &ldquo;The Tempest,&rdquo; Antonio takes his brother&rsquo;s dukedom and sets him adrift at sea.</div>
-        <div class="bp-moment"><b>Moment 2</b>In &ldquo;Much Ado About Nothing,&rdquo; Don John plays a cruel trick to spoil the wedding of his brother&rsquo;s friend.</div>
+        <div class="bw-stop" data-stop="0">
+          <p class="bw-say">Behind you, the island&rsquo;s cave and its books. Ahead, a long wooden bridge, and three stops along it.</p>
+          <button class="bw-go" type="button" data-to="1">Step onto the bridge &#8594;</button>
+        </div>
+      <div class="bp bw-stop" id="bp1" data-stop="1" data-practice="Bridge stop 1: alike or different" data-label="Antonio and Don John" data-obl-part="Bridge stop 1: alike or different" data-obl-done="class:obl-done">
+        <div class="bp-head">Stop 1 &middot; Two brothers</div>
+        <div class="bw-pair">
+          <div class="bp-moment"><b>Left rail &middot; Lamb, &ldquo;The Tempest&rdquo;</b>Prospero says: &ldquo;Antonio carried us on board a ship, and when we were some leagues out at sea, he forced us into a small boat, without either tackle, sail, or mast: there he left us, as he thought, to perish.&rdquo;</div>
+          <div class="bp-moment"><b>Right rail &middot; Lamb, &ldquo;Much Ado About Nothing&rdquo;</b>Of Don John: &ldquo;He hated the prince his brother, and he hated Claudio, because he was the prince&rsquo;s friend&hellip;&rdquo;</div>
+        </div>
         <div class="ap-prompt">Are these two moments alike or different?</div>
         <div class="ap-btns bp-chips" role="group" aria-label="Alike or different"><button class="ap-chip" type="button" data-pick="alike">Alike</button><button class="ap-chip" type="button" data-pick="different">Different</button></div>
-        <div class="ap-fb bp-fb" role="status" aria-live="polite" data-wrong="Both men turn on their own family. Do they match, or pull apart?"></div>
+        <div class="ap-fb bp-fb" role="status" aria-live="polite" data-wrong="Not yet. Read again: who does each man turn against?"></div>
         <div class="bp-write gate" hidden>
           <div class="textbox-prompt">Join the two moments with a word from the right family. Put the comma where it belongs.</div>
-          <textarea class="journal-box" id="bridge-1" data-label="Bridge two moments, pair 1: Antonio and Don John" placeholder="In &ldquo;The Tempest,&rdquo; ... ." oninput="autoSave(this)"></textarea>
+          <textarea class="journal-box" id="bridge-1" data-label="Cross the bridge, stop 1: Antonio and Don John" placeholder="In &ldquo;The Tempest,&rdquo; ... ." oninput="autoSave(this)"></textarea>
           <div class="nudge" data-for="bridge-1" role="status" aria-live="polite" hidden></div>
+          <button class="bw-go" type="button" data-to="2">Walk on to Stop 2 &#8594;</button>
         </div>
       </div>
-      <div class="bp" id="bp2" data-practice="Bridge pair 2: alike or different" data-label="Prospero and Leonato" data-obl-part="Bridge pair 2: alike or different" data-obl-done="class:obl-done">
-        <div class="bp-head">Pair 2</div>
-        <div class="bp-moment"><b>Moment 1</b>In &ldquo;The Tempest,&rdquo; Prospero watches over his daughter and plans her happiness.</div>
-        <div class="bp-moment"><b>Moment 2</b>In &ldquo;Much Ado About Nothing,&rdquo; Leonato believes a lie about his daughter.</div>
+      <div class="bp bw-stop" id="bp2" data-stop="2" data-practice="Bridge stop 2: alike or different" data-label="Prospero and Leonato" data-obl-part="Bridge stop 2: alike or different" data-obl-done="class:obl-done">
+        <div class="bp-head">Stop 2 &middot; Two fathers</div>
+        <div class="bw-pair">
+          <div class="bp-moment"><b>Left rail &middot; Lamb, &ldquo;The Tempest&rdquo;</b>&ldquo;Prospero only smiled at this first instance of his daughter&rsquo;s disobedience, for having by his magic art caused his daughter to fall in love so suddenly, he was not angry that she showed her love by forgetting to obey his commands.&rdquo;</div>
+          <div class="bp-moment"><b>Right rail &middot; Lamb, &ldquo;Much Ado About Nothing&rdquo;</b>&ldquo;Not so the poor old father; he believed the story of his child&rsquo;s shame&hellip;&rdquo;</div>
+        </div>
         <div class="ap-prompt">Are these two moments alike or different?</div>
         <div class="ap-btns bp-chips" role="group" aria-label="Alike or different"><button class="ap-chip" type="button" data-pick="alike">Alike</button><button class="ap-chip" type="button" data-pick="different">Different</button></div>
-        <div class="ap-fb bp-fb" role="status" aria-live="polite" data-wrong="One father protects his daughter; the other doubts her. Match, or pull apart?"></div>
+        <div class="ap-fb bp-fb" role="status" aria-live="polite" data-wrong="Not yet. Read again: how does each father treat his daughter here?"></div>
         <div class="bp-write gate" hidden>
           <div class="textbox-prompt">Join the two moments with a word from the right family. Put the comma where it belongs.</div>
-          <textarea class="journal-box" id="bridge-2" data-label="Bridge two moments, pair 2: Prospero and Leonato" placeholder="In &ldquo;The Tempest,&rdquo; ... ." oninput="autoSave(this)"></textarea>
+          <textarea class="journal-box" id="bridge-2" data-label="Cross the bridge, stop 2: Prospero and Leonato" placeholder="In &ldquo;The Tempest,&rdquo; ... ." oninput="autoSave(this)"></textarea>
           <div class="nudge" data-for="bridge-2" role="status" aria-live="polite" hidden></div>
+          <button class="bw-go" type="button" data-to="3">Walk on to Stop 3 &#8594;</button>
+        </div>
+      </div>
+      <div class="bp bw-stop" id="bp3" data-stop="3" data-practice="Bridge stop 3: alike or different" data-label="Antonio and Claudio" data-obl-part="Bridge stop 3: alike or different" data-obl-done="class:obl-done">
+        <div class="bp-head">Stop 3 &middot; Asking forgiveness</div>
+        <div class="bw-pair">
+          <div class="bp-moment"><b>Left rail &middot; Lamb, &ldquo;The Tempest&rdquo;</b>&ldquo;Antonio with tears, and sad words of sorrow and true repentance, implored his brother&rsquo;s forgiveness&hellip;&rdquo;</div>
+          <div class="bp-moment"><b>Right rail &middot; Lamb, &ldquo;Much Ado About Nothing&rdquo;</b>&ldquo;And the repentant Claudio implored forgiveness of the old man Leonato for the injury he had done his child&hellip;&rdquo;</div>
+        </div>
+        <div class="ap-prompt">Are these two moments alike or different?</div>
+        <div class="ap-btns bp-chips" role="group" aria-label="Alike or different"><button class="ap-chip" type="button" data-pick="alike">Alike</button><button class="ap-chip" type="button" data-pick="different">Different</button></div>
+        <div class="ap-fb bp-fb" role="status" aria-live="polite" data-wrong="Not yet. Read again: what does each man do in his line?"></div>
+        <div class="bp-write gate" hidden>
+          <div class="textbox-prompt">Join the two moments with a word from the right family. Put the comma where it belongs.</div>
+          <textarea class="journal-box" id="bridge-3" data-label="Cross the bridge, stop 3: Antonio and Claudio" placeholder="In &ldquo;The Tempest,&rdquo; ... ." oninput="autoSave(this)"></textarea>
+          <div class="nudge" data-for="bridge-3" role="status" aria-live="polite" hidden></div>
+          <button class="bw-go" type="button" data-to="4">Walk on to Messina &#8594;</button>
+        </div>
+      </div>
+        <div class="bw-stop" data-stop="4">
+          <p class="bw-say">You step off the bridge into Messina. Your three bridge sentences are saved at the stops. Part B is next.</p>
+          <button class="bw-go bw-back" type="button" data-to="1">&#8592; Walk back to Stop 1</button>
         </div>
       </div>
 
@@ -2021,7 +2095,7 @@ Bear with my weakness; my old brain is troubled.</div>
         <div class="check-item" data-ck="l1w1" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I found comparing words in real lines, sorted twelve sentences, joined six pairs, and built four sentences that land.</div></div>
         <div class="check-item" data-ck="l1w2" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I wrote two sentences of my own with alike and different words.</div></div>
         <div class="check-item" data-ck="l1w3" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I matched all ten words and worked one example three ways.</div></div>
-        <div class="check-item" data-ck="l1w4" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I bridged two moments and rebuilt one closing sentence.</div></div>
+        <div class="check-item" data-ck="l1w4" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I crossed the bridge, wrote three bridge sentences, and rebuilt one closing sentence.</div></div>
         <div class="check-item" data-ck="pdf" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded this lesson&rsquo;s PDF and uploaded it to this assignment.</div></div>
       </div>
       <div class="next tab-next-wrap" style="padding-bottom:0;">
@@ -2038,7 +2112,7 @@ Bear with my weakness; my old brain is troubled.</div>
 </div>
 
 </div>
-<script type="application/json" id="page-config">{"week": 3, "weekKey": "ela6-m6-w3", "lesson": 1, "lessons": [{"n": 1, "title": "A Bridge Between Books", "href": "w3-lesson1-a-bridge-between-books.html", "expect": 14}], "vocab": ["compare", "distinction", "parallel", "echo", "evidence", "synthesis", "justify", "significance", "timeless", "universal"], "gloss": ["baseless-fabric", "rack", "revels", "rounded"], "logTitle": "6TH GRADE ELA · SHAKESPEARE STORIES · WEEK 3 · A BRIDGE BETWEEN BOOKS"}</script>
+<script type="application/json" id="page-config">{"week": 3, "weekKey": "ela6-m6-w3", "lesson": 1, "lessons": [{"n": 1, "title": "A Bridge Between Books", "href": "w3-lesson1-a-bridge-between-books.html", "expect": 15}], "vocab": ["compare", "distinction", "parallel", "echo", "evidence", "synthesis", "justify", "significance", "timeless", "universal"], "gloss": ["baseless-fabric", "rack", "revels", "rounded"], "logTitle": "6TH GRADE ELA · SHAKESPEARE STORIES · WEEK 3 · A BRIDGE BETWEEN BOOKS"}</script>
 <script>
 (function () {
     "use strict";
@@ -3371,8 +3445,8 @@ choicePick = function(btn){ _choicePick(btn); openGates(); };
 openGates();
 
 /* ───── BRIDGE TWO MOMENTS: pick alike or different; the box opens when the pick is right ───── */
-var BRIDGE_KEY = { bp1: 'alike', bp2: 'different' };
-var BRIDGE_WIN = { bp1: 'Both men turn on their own family, so the two moments are alike.', bp2: 'One father protects his daughter and the other doubts her, so the two moments are different.' };
+var BRIDGE_KEY = { bp1: 'alike', bp2: 'different', bp3: 'alike' };
+var BRIDGE_WIN = { bp1: 'Both men turn against a brother, so the two moments are alike.', bp2: 'One father smiles at his daughter and the other believes the worst of his, so the two moments are different.', bp3: 'Both men beg forgiveness for a wrong they did, so the two moments are alike.' };
 function republishFields(){
   STORE.rawSet(CFG.weekKey + '-L' + CFG.lesson + '-fields', JSON.stringify({ title: document.querySelector('.header-title') ? document.querySelector('.header-title').textContent : '', fields: ownFields() }));
   gatherAnswers();
@@ -3388,6 +3462,7 @@ function republishFields(){
       setRich(fb, '✓ ' + BRIDGE_WIN[p.id]); fb.className = 'ap-fb bp-fb win';
       ta.setAttribute('data-label', base + ' · my pick: ' + (pick === 'alike' ? 'Alike' : 'Different'));
       republishFields();
+      if (typeof walkRefresh === 'function') walkRefresh();
     }
     chips.forEach(function(c){
       c.addEventListener('click', function(){
@@ -3398,6 +3473,30 @@ function republishFields(){
     });
     if (picks[p.id] === BRIDGE_KEY[p.id]) unlock(picks[p.id]);
   });
+})();
+
+/* ───── CROSS THE BRIDGE: a first-person walk, island to Messina; one stop shows at a time; Walk on opens once the stop's pick is right ───── */
+var walkRefresh = null;
+(function initWalk(){
+  var w = document.getElementById('bridgeWalk'); if (!w) return;
+  var stops = [].slice.call(w.querySelectorAll('.bw-stop')), posts = [].slice.call(w.querySelectorAll('.bw-post'));
+  var you = w.querySelector('.bw-you'), where = w.querySelector('.bw-where');
+  var WHERE = ['You are on Prospero\u2019s island.', 'You are at Stop 1 of 3: Two brothers.', 'You are at Stop 2 of 3: Two fathers.', 'You are at Stop 3 of 3: Asking forgiveness.', 'You are in Messina.'];
+  function stopEl(n){ return stops.filter(function(s){ return +s.dataset.stop === n; })[0]; }
+  function far(){ var n = 1; while (n < 4 && stopEl(n) && stopEl(n).dataset.done === '1') n++; return n; }
+  var at = parseInt(STORE.get('walk') || '0', 10) || 0;
+  function show(n, scroll){
+    n = Math.max(0, Math.min(n, far())); at = n; STORE.set('walk', String(n));
+    stops.forEach(function(s){ s.classList.toggle('here', +s.dataset.stop === n); });
+    var f = far();
+    posts.forEach(function(p){ var k = +p.dataset.at; p.classList.toggle('been', k < n || (k > 0 && k < 4 && stopEl(k).dataset.done === '1')); p.classList.toggle('now', k === n); });
+    you.style.left = (n * 25) + '%';
+    where.textContent = WHERE[n];
+    if (scroll) w.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  [].slice.call(w.querySelectorAll('.bw-go')).forEach(function(b){ b.addEventListener('click', function(){ show(+b.dataset.to, true); }); });
+  walkRefresh = function(){ show(at, false); };
+  show(at, false);
 })();
 
 /* ───── SOFT NUDGES: when a box is left, a gentle line (never a score, never blocks anything) ───── */
@@ -3419,6 +3518,7 @@ function republishFields(){
     'use-inside': { msg: 'Is however inside, with a comma on both sides?', ok: function(v){ return /,\s*however\s*,/i.test(v); } },
     'bridge-1': { msg: 'Check your bridge word and its comma.', ok: function(v){ return bridgeOk('alike', v); } },
     'bridge-2': { msg: 'Check your bridge word and its comma.', ok: function(v){ return bridgeOk('different', v); } },
+    'bridge-3': { msg: 'Check your bridge word and its comma.', ok: function(v){ return bridgeOk('alike', v); } },
     'land-it': { msg: 'Your sentence still ends where the old one did. What should the last words be?', ok: function(v){ var w = words(v); return !(w.slice(-GIVEN_TAIL.length) === GIVEN_TAIL) && w !== words('Forgiveness matters in these stories because the people in them can only start again after someone lets go of an old wrong'); } }
   };
   Object.keys(N).forEach(function(id){
@@ -3474,7 +3574,7 @@ function republishFields(){
 })();
 /* ───── RESET: every activity can be cleared and tried again ─────
    Two taps (no pop-up): the first arms the button, the second clears what that activity saved and reloads at the same spot. */
-var RESET_IDS = { loreDict: ['dict'], poemCard: ['pen3'], loreBoard: ['ll-rules3'], loreDesk: ['ll-ws-draft'], buildGame: ['build'], bridgeGame: ['bridge'] };
+var RESET_IDS = { loreDict: ['dict'], poemCard: ['pen3'], loreBoard: ['ll-rules3'], loreDesk: ['ll-ws-draft'], buildGame: ['build'], bridgeGame: ['bridge', 'walk'] };
 function activityKeys(act){
   var keys = [], raw = [];
   act.querySelectorAll('.choice-item[data-qid]').forEach(function(e){ keys.push('c-' + e.dataset.qid); });
@@ -3826,6 +3926,6 @@ gatherAnswers(); renderStatus();
 <script src="obl/obl.js"></script>
 <script src="obl/obl-pad.js"></script>
 <!-- OBL:end -->
-<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001010","tagged":"2026-12-03","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.3.1","role":"assess"},{"fw":"fl","code":"ELA.6.V.1.2","role":"practice"},{"fw":"tx","code":"110.22(b)(10)(D)","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(C)","role":"assess"},{"fw":"tx","code":"110.22(b)(2)(C)","role":"practice"},{"fw":"tx","code":"110.22(b)(6)(F)","role":"assess"},{"fw":"tx","code":"110.22(b)(6)(B)","role":"assess"},{"fw":"al","code":"19a","role":"assess"},{"fw":"al","code":"19b","role":"assess"},{"fw":"al","code":"27","role":"practice"},{"fw":"al","code":"29","role":"assess"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"ar","code":"6.L.7.C","role":"assess"},{"fw":"ar","code":"6.V.3","role":"practice"},{"fw":"ar","code":"6.V.1","role":"assess"},{"fw":"dj","code":"L.6.2.1","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"dj","code":"L.6.4.2","role":"practice"},{"fw":"dj","code":"L.6.5.4","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"mde2","code":"L.6.4","role":"practice"},{"fw":"mde2","code":"L.6.6","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"},{"fw":"tn","code":"6.L.VAU.4b","role":"practice"},{"fw":"tn","code":"6.L.VAU.6","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"mo","code":"6.W.3.A.c","role":"assess"},{"fw":"mo","code":"6.RL.2.A","role":"assess"}],"blocks":{"tab":{"hash":"8cbbb97089cd","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(D)","role":"assess"},{"fw":"al","code":"19b","role":"assess"},{"fw":"dj","code":"L.6.2","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"mo","code":"6.W.3.A.c","role":"assess"},{"fw":"ar","code":"6.L.8.C","role":"assess"}]},"check-my-work":{"hash":"ee860dffe812","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"teach"},{"fw":"al","code":"19b","role":"teach"},{"fw":"dj","code":"L.6.2","role":"teach"},{"fw":"mde2","code":"L.6.2","role":"teach"},{"fw":"tn","code":"6.L.CSE.2","role":"teach"}]},"tab-2":{"hash":"7b564cffa977","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"al","code":"19a","role":"assess"},{"fw":"ar","code":"6.L.7.C","role":"assess"},{"fw":"dj","code":"L.6.2.1","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(5)(F)","role":"assess"},{"fw":"al","code":"16a","role":"practice"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"},{"fw":"mo","code":"6.RL.2.A","role":"assess"}]},"tab-3":{"hash":"443facbde1b1","tags":[{"fw":"fl","code":"ELA.6.V.1.2","role":"practice"},{"fw":"tx","code":"110.22(b)(2)(C)","role":"practice"},{"fw":"al","code":"27","role":"practice"},{"fw":"ar","code":"6.V.3","role":"practice"},{"fw":"dj","code":"L.6.4.2","role":"practice"},{"fw":"mde2","code":"L.6.4","role":"practice"},{"fw":"tn","code":"6.L.VAU.4b","role":"practice"},{"fw":"tx","code":"110.22(b)(6)(F)","role":"assess"},{"fw":"al","code":"29","role":"assess"},{"fw":"ar","code":"6.V.1","role":"assess"},{"fw":"dj","code":"L.6.5.4","role":"assess"},{"fw":"mde2","code":"L.6.6","role":"assess"},{"fw":"tn","code":"6.L.VAU.6","role":"assess"}]},"jonah-s-bridge-a-model":{"hash":"b79dd87feb14","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(6)(B)","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(C)","role":"assess"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"}]}}}</script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1001010","tagged":"2026-12-03","frameworks":[{"id":"al","state":"AL","label":"Alabama Course of Study"},{"id":"ar","state":"AR","label":"Arkansas Academic Standards"},{"id":"dj","state":"MS","label":"Diocese of Jackson English Language Arts Standards"},{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"},{"id":"mde","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mde2","state":"MS","label":"Mississippi College- and Career-Readiness Standards"},{"id":"mo","state":"MO","label":"Missouri Learning Standards"},{"id":"tn","state":"TN","label":"Tennessee Academic Standards"},{"id":"tx","state":"TX","label":"TEKS"}],"item":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.3.1","role":"assess"},{"fw":"fl","code":"ELA.6.V.1.2","role":"practice"},{"fw":"tx","code":"110.22(b)(10)(D)","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(C)","role":"assess"},{"fw":"tx","code":"110.22(b)(2)(C)","role":"practice"},{"fw":"tx","code":"110.22(b)(6)(F)","role":"assess"},{"fw":"tx","code":"110.22(b)(6)(B)","role":"assess"},{"fw":"al","code":"19a","role":"assess"},{"fw":"al","code":"19b","role":"assess"},{"fw":"al","code":"27","role":"practice"},{"fw":"al","code":"29","role":"assess"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"ar","code":"6.L.7.C","role":"assess"},{"fw":"ar","code":"6.V.3","role":"practice"},{"fw":"ar","code":"6.V.1","role":"assess"},{"fw":"dj","code":"L.6.2.1","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"dj","code":"L.6.4.2","role":"practice"},{"fw":"dj","code":"L.6.5.4","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"mde2","code":"L.6.4","role":"practice"},{"fw":"mde2","code":"L.6.6","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"},{"fw":"tn","code":"6.L.VAU.4b","role":"practice"},{"fw":"tn","code":"6.L.VAU.6","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"mo","code":"6.W.3.A.c","role":"assess"},{"fw":"mo","code":"6.RL.2.A","role":"assess"}],"blocks":{"tab":{"hash":"8cbbb97089cd","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(D)","role":"assess"},{"fw":"al","code":"19b","role":"assess"},{"fw":"dj","code":"L.6.2","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"mo","code":"6.W.3.A.c","role":"assess"},{"fw":"ar","code":"6.L.8.C","role":"assess"}]},"check-my-work":{"hash":"ee860dffe812","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"teach"},{"fw":"al","code":"19b","role":"teach"},{"fw":"dj","code":"L.6.2","role":"teach"},{"fw":"mde2","code":"L.6.2","role":"teach"},{"fw":"tn","code":"6.L.CSE.2","role":"teach"}]},"tab-2":{"hash":"7b564cffa977","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"al","code":"19a","role":"assess"},{"fw":"ar","code":"6.L.7.C","role":"assess"},{"fw":"dj","code":"L.6.2.1","role":"assess"},{"fw":"mde2","code":"L.6.2","role":"assess"},{"fw":"tn","code":"6.L.CSE.2","role":"assess"},{"fw":"fl","code":"ELA.K12.EE.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(5)(F)","role":"assess"},{"fw":"al","code":"16a","role":"practice"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"},{"fw":"mo","code":"6.RL.2.A","role":"assess"}]},"tab-3":{"hash":"443facbde1b1","tags":[{"fw":"fl","code":"ELA.6.V.1.2","role":"practice"},{"fw":"tx","code":"110.22(b)(2)(C)","role":"practice"},{"fw":"al","code":"27","role":"practice"},{"fw":"ar","code":"6.V.3","role":"practice"},{"fw":"dj","code":"L.6.4.2","role":"practice"},{"fw":"mde2","code":"L.6.4","role":"practice"},{"fw":"tn","code":"6.L.VAU.4b","role":"practice"},{"fw":"tx","code":"110.22(b)(6)(F)","role":"assess"},{"fw":"al","code":"29","role":"assess"},{"fw":"ar","code":"6.V.1","role":"assess"},{"fw":"dj","code":"L.6.5.4","role":"assess"},{"fw":"mde2","code":"L.6.6","role":"assess"},{"fw":"tn","code":"6.L.VAU.6","role":"assess"}]},"jonah-s-bridge-a-model":{"hash":"205bad0d9437","tags":[{"fw":"fl","code":"ELA.6.C.3.1","role":"assess"},{"fw":"tx","code":"110.22(b)(6)(B)","role":"assess"},{"fw":"tx","code":"110.22(b)(10)(C)","role":"assess"},{"fw":"ar","code":"6.W.7.P","role":"assess"},{"fw":"mo","code":"6.W.3.A.d","role":"assess"},{"fw":"dj","code":"L.6.3.1","role":"assess"},{"fw":"mde2","code":"L.6.3","role":"assess"},{"fw":"tn","code":"6.L.KL.3","role":"assess"}]}}}</script>
 </body>
 </html>
