@@ -1,0 +1,286 @@
+{
+ "version": 1,
+ "module": "Shakespeare Stories",
+ "made": "2026-12-03",
+ "lessons": [
+  {
+   "page": "w1-lesson1-twelve-years-ago.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Twelve Years Ago",
+   "folder": "Week 1/Lesson 1 - Twelve Years Ago",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Twelve Years Ago/Lesson 1 - all cards.pdf",
+    "bytes": 1846024
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Where Are We/01 - Covent Garden Theatre.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Where Are We/01 - Covent Garden Theatre.jpg",
+     "activity": "Where Are We?",
+     "label": "Covent Garden Theatre",
+     "bytes": 267786
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Where Are We/02 - London from Bankside.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Where Are We/02 - London from Bankside.jpg",
+     "activity": "Where Are We?",
+     "label": "London from Bankside",
+     "bytes": 262002
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Where Are We/03 - The Colosseum, Rome.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Where Are We/03 - The Colosseum, Rome.jpg",
+     "activity": "Where Are We?",
+     "label": "The Colosseum, Rome",
+     "bytes": 263878
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Where Are We/04 - Inside a playhouse of the time.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Where Are We/04 - Inside a playhouse of the time.jpg",
+     "activity": "Where Are We?",
+     "label": "Inside a playhouse of the time",
+     "bytes": 270982
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Conflict/01 - Edmund Dulac, 1908.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Conflict/01 - Edmund Dulac, 1908.jpg",
+     "activity": "Conflict",
+     "label": "Edmund Dulac, 1908",
+     "bytes": 182206
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Daily Oral Language/01 - John William Waterhouse, 1916.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Daily Oral Language/01 - John William Waterhouse, 1916.jpg",
+     "activity": "Daily Oral Language",
+     "label": "John William Waterhouse, 1916",
+     "bytes": 213099
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/Poetry Corner/01 - Arthur Rackham, 1926.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/Poetry Corner/01 - Arthur Rackham, 1926.jpg",
+     "activity": "Poetry Corner",
+     "label": "Arthur Rackham, 1926",
+     "bytes": 259047
+    },
+    {
+     "path": "Week 1/Lesson 1 - Twelve Years Ago/The Sea Chart/01 - After George Romney, 1797.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - Twelve Years Ago/The Sea Chart/01 - After George Romney, 1797.jpg",
+     "activity": "The Sea Chart",
+     "label": "After George Romney, 1797",
+     "bytes": 266628
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-a-brave-world.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "A Brave World",
+   "folder": "Week 1/Lesson 2 - A Brave World",
+   "combined": {
+    "path": "Week 1/Lesson 2 - A Brave World/Lesson 2 - all cards.pdf",
+    "bytes": 365661
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - A Brave World/Contrast/01 - William Hogarth, 1736, cropped.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - A Brave World/Contrast/01 - William Hogarth, 1736, cropped.jpg",
+     "activity": "Contrast",
+     "label": "William Hogarth, 1736, cropped",
+     "bytes": 163173
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Brave World/Poetry Corner/01 - John Everett Millais, 1850.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - A Brave World/Poetry Corner/01 - John Everett Millais, 1850.jpg",
+     "activity": "Poetry Corner",
+     "label": "John Everett Millais, 1850",
+     "bytes": 174627
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Brave World/Read The Tempest, Second Part/01 - Francis Wheatley, 1787.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - A Brave World/Read The Tempest, Second Part/01 - Francis Wheatley, 1787.jpg",
+     "activity": "Read: “The Tempest,” Second Part",
+     "label": "Francis Wheatley, 1787",
+     "bytes": 69214
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Bench",
+   "folder": "Week 1/Lesson 3 - The Writer's Bench",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Bench/Lesson 3 - all cards.pdf",
+    "bytes": 270118
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Bench/Poetry Corner/01 - Ferdinand and Ariel, Anning Bell, 1901.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - The Writer's Bench/Poetry Corner/01 - Ferdinand and Ariel, Anning Bell, 1901.jpg",
+     "activity": "Poetry Corner",
+     "label": "Ferdinand and Ariel, Anning Bell, 1901",
+     "bytes": 270118
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-rarer-action.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Rarer Action",
+   "folder": "Week 1/Lesson 4 - The Rarer Action",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Rarer Action/Lesson 4 - all cards.pdf",
+    "bytes": 20261
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Rarer Action/Through Which Door/01 - Sign - Revenge.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Rarer Action/Through Which Door/01 - Sign - Revenge.jpg",
+     "activity": "Through Which Door?",
+     "label": "REVENGE",
+     "bytes": 18131
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Rarer Action/Through Which Door/02 - Sign - Forgiveness.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Rarer Action/Through Which Door/02 - Sign - Forgiveness.jpg",
+     "activity": "Through Which Door?",
+     "label": "FORGIVENESS",
+     "bytes": 18409
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Rarer Action/Through Which Door/03 - Sign - Freedom.pdf",
+     "thumb": "thumbs/Week 1/Lesson 4 - The Rarer Action/Through Which Door/03 - Sign - Freedom.jpg",
+     "activity": "Through Which Door?",
+     "label": "FREEDOM",
+     "bytes": 18202
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-this-can-be-no-trick.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "This Can Be No Trick",
+   "folder": "Week 2/Lesson 1 - This Can Be No Trick",
+   "combined": {
+    "path": "Week 2/Lesson 1 - This Can Be No Trick/Lesson 1 - all cards.pdf",
+    "bytes": 920483
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - This Can Be No Trick/Where Are We/01 - Florence, Italy, about 1572.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - This Can Be No Trick/Where Are We/01 - Florence, Italy, about 1572.jpg",
+     "activity": "Where Are We?",
+     "label": "Florence, Italy, about 1572",
+     "bytes": 207629
+    },
+    {
+     "path": "Week 2/Lesson 1 - This Can Be No Trick/Where Are We/02 - Messina, Sicily, 1572.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - This Can Be No Trick/Where Are We/02 - Messina, Sicily, 1572.jpg",
+     "activity": "Where Are We?",
+     "label": "Messina, Sicily, 1572",
+     "bytes": 249628
+    },
+    {
+     "path": "Week 2/Lesson 1 - This Can Be No Trick/Where Are We/03 - London, 1572.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - This Can Be No Trick/Where Are We/03 - London, 1572.jpg",
+     "activity": "Where Are We?",
+     "label": "London, 1572",
+     "bytes": 257125
+    },
+    {
+     "path": "Week 2/Lesson 1 - This Can Be No Trick/Poetry Corner/01 - Thomas Francis Dicksee, 1883.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - This Can Be No Trick/Poetry Corner/01 - Thomas Francis Dicksee, 1883.jpg",
+     "activity": "Poetry Corner",
+     "label": "Thomas Francis Dicksee, 1883",
+     "bytes": 265426
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-hidden-listener.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Hidden Listener",
+   "folder": "Week 2/Lesson 4 - The Hidden Listener",
+   "combined": {
+    "path": "Week 2/Lesson 4 - The Hidden Listener/Lesson 4 - all cards.pdf",
+    "bytes": 22362
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/01 - Sign - Enter Beatrice behind.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/01 - Sign - Enter Beatrice behind.jpg",
+     "activity": "Find the Hidden Listener",
+     "label": "Enter Beatrice behind.",
+     "bytes": 18084
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/02 - Sign - [Advancing.].pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/02 - Sign - [Advancing.].jpg",
+     "activity": "Find the Hidden Listener",
+     "label": "[Advancing.]",
+     "bytes": 18697
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/03 - Sign - Enter Miranda and Prospero behind.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/03 - Sign - Enter Miranda and Prospero behind.jpg",
+     "activity": "Find the Hidden Listener",
+     "label": "Enter Miranda and Prospero behind.",
+     "bytes": 18015
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/04 - Sign - [Aside.].pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Hidden Listener/Find the Hidden Listener/04 - Sign - [Aside.].jpg",
+     "activity": "Find the Hidden Listener",
+     "label": "[Aside.]",
+     "bytes": 17587
+    }
+   ]
+  },
+  {
+   "page": "project1-choose-what-lasts.html",
+   "heading": "What Lasts",
+   "title": "Choose What Lasts",
+   "folder": "What Lasts/Lesson 1 - Choose What Lasts",
+   "combined": {
+    "path": "What Lasts/Lesson 1 - Choose What Lasts/What Lasts - all cards.pdf",
+    "bytes": 21142
+   },
+   "files": [
+    {
+     "path": "What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/01 - Sign - Heroism.pdf",
+     "thumb": "thumbs/What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/01 - Sign - Heroism.jpg",
+     "activity": "Four Ideas That Last",
+     "label": "Heroism",
+     "bytes": 16984
+    },
+    {
+     "path": "What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/02 - Sign - Self-Sacrifice.pdf",
+     "thumb": "thumbs/What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/02 - Sign - Self-Sacrifice.jpg",
+     "activity": "Four Ideas That Last",
+     "label": "Self-Sacrifice",
+     "bytes": 17387
+    },
+    {
+     "path": "What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/03 - Sign - Happiness.pdf",
+     "thumb": "thumbs/What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/03 - Sign - Happiness.jpg",
+     "activity": "Four Ideas That Last",
+     "label": "Happiness",
+     "bytes": 16699
+    },
+    {
+     "path": "What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/04 - Sign - Duty.pdf",
+     "thumb": "thumbs/What Lasts/Lesson 1 - Choose What Lasts/Four Ideas That Last/04 - Sign - Duty.jpg",
+     "activity": "Four Ideas That Last",
+     "label": "Duty",
+     "bytes": 17285
+    }
+   ]
+  }
+ ]
+}

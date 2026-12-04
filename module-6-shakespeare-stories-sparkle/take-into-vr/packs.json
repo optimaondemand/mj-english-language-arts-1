@@ -1,0 +1,276 @@
+{
+ "module": "Shakespeare Stories",
+ "note": "Weeks 1 to 3 and the What Lasts project lessons. Pictures used inside the lessons; page header art, the book cover and the Lovelore and Jonah pictures are left out. A picture is carded once.",
+ "lessons": [
+  {
+   "page": "w1-lesson1-twelve-years-ago.html",
+   "title": "Twelve Years Ago",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Where Are We?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ctx_covent",
+       "label": "Covent Garden Theatre",
+       "artist": "Rowlandson and Pugin",
+       "caption": "The packed inside of a London theatre in 1808, with tiers of boxes and a crowd standing in the pit."
+      },
+      {
+       "type": "picture",
+       "img": "ctx_hollar",
+       "label": "London from Bankside",
+       "artist": "Wenceslaus Hollar",
+       "caption": "A long view across the Thames to the roofs and spires of London, with a round playhouse flying a flag on the south bank."
+      },
+      {
+       "type": "picture",
+       "img": "ctx_colosseum",
+       "label": "The Colosseum, Rome",
+       "artist": "Piranesi",
+       "caption": "A bird's-eye view of the ruined Colosseum in Rome, an oval of arches around an open floor."
+      },
+      {
+       "type": "picture",
+       "img": "art_swan",
+       "label": "Inside a playhouse of the time",
+       "caption": "A pen sketch of the inside of the Swan playhouse, with two actors on a platform stage, galleries, and Latin labels."
+      }
+     ]
+    },
+    {
+     "name": "Conflict",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_cliff",
+       "label": "Edmund Dulac, 1908",
+       "caption": "Prospero and Miranda stand close together on a rocky sea cliff above breaking waves."
+      }
+     ]
+    },
+    {
+     "name": "Daily Oral Language",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_miranda",
+       "label": "John William Waterhouse, 1916",
+       "caption": "Miranda stands on a rocky shore, hand to her brow, watching a ship struggle in a rough sea."
+      }
+     ]
+    },
+    {
+     "name": "Poetry Corner",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_song",
+       "label": "Arthur Rackham, 1926",
+       "caption": "Ferdinand sits on a rock by the water, listening, while Ariel floats above and sea spirits reach up from the waves."
+      }
+     ]
+    },
+    {
+     "name": "The Sea Chart",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_storm",
+       "label": "After George Romney, 1797",
+       "caption": "Sailors struggle on a wrecked ship in a storm while Prospero and Miranda watch from the shore."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-a-brave-world.html",
+   "title": "A Brave World",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Contrast",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_hogarth",
+       "label": "William Hogarth, 1736, cropped",
+       "caption": "Ariel plays a lute above the rocks while Ferdinand flinches back from Prospero and Miranda, who sits with a lamb at her feet."
+      }
+     ]
+    },
+    {
+     "name": "Poetry Corner",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_millais",
+       "label": "John Everett Millais, 1850",
+       "caption": "Ferdinand cups a hand to his ear to hear Ariel's music while green spirits crowd round him in the grass."
+      }
+     ]
+    },
+    {
+     "name": "Read: “The Tempest,” Second Part",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_wheatley",
+       "label": "Francis Wheatley, 1787",
+       "caption": "Prospero stretches out a hand between Miranda, who sits on the ground, and a young man held back by an armoured man, among woodland rocks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-bench.html",
+   "title": "The Writer's Bench",
+   "week": 1,
+   "lesson": 3,
+   "activities": [
+    {
+     "name": "Poetry Corner",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_bell",
+       "label": "Ferdinand and Ariel, Anning Bell, 1901",
+       "caption": "Ferdinand walks beside Ariel, who dances along playing a lute, on a rocky shore. Black-and-white line drawing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-rarer-action.html",
+   "title": "The Rarer Action",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Through Which Door?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "REVENGE"
+      },
+      {
+       "type": "sign",
+       "label": "FORGIVENESS"
+      },
+      {
+       "type": "sign",
+       "label": "FREEDOM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-this-can-be-no-trick.html",
+   "title": "This Can Be No Trick",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Where Are We?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ctx_florence",
+       "label": "Florence, Italy, about 1572",
+       "caption": "A wide view of a walled city of red roofs and a great dome on a river plain, with hills behind and two travellers in the fields."
+      },
+      {
+       "type": "picture",
+       "img": "ctx_messina",
+       "label": "Messina, Sicily, 1572",
+       "caption": "A bird's-eye view of a walled harbor city, with a curved harbor full of sailing ships below green hills."
+      },
+      {
+       "type": "picture",
+       "img": "ctx_london",
+       "label": "London, 1572",
+       "caption": "A map-view of a crowded city on a wide river, with one long bridge and fields all round. Black-and-white engraving."
+      }
+     ]
+    },
+    {
+     "name": "Poetry Corner",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "art_beatrice",
+       "label": "Thomas Francis Dicksee, 1883",
+       "caption": "A young woman in a pink and white gown with puffed sleeves and a small jewelled crown stands with folded hands, a feather fan at her side."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-hidden-listener.html",
+   "title": "The Hidden Listener",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Find the Hidden Listener",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Enter Beatrice behind."
+      },
+      {
+       "type": "sign",
+       "label": "[Advancing.]"
+      },
+      {
+       "type": "sign",
+       "label": "Enter Miranda and Prospero behind."
+      },
+      {
+       "type": "sign",
+       "label": "[Aside.]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "project1-choose-what-lasts.html",
+   "title": "Choose What Lasts",
+   "heading": "What Lasts",
+   "folder": "What Lasts/Lesson 1 - Choose What Lasts",
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "Four Ideas That Last",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Heroism"
+      },
+      {
+       "type": "sign",
+       "label": "Self-Sacrifice"
+      },
+      {
+       "type": "sign",
+       "label": "Happiness"
+      },
+      {
+       "type": "sign",
+       "label": "Duty"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
