@@ -509,6 +509,13 @@ table.tbl td strong { color: var(--ink); }
     #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
     #ora-status { font-size: 12px; color: #666; }
     .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+    /* Full screen button: fills the screen in place, no new tab */
+    #optima-read-aloud .ora-controls #fs-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #optima-read-aloud .ora-controls #fs-btn:hover { background: #F4F6FA; border-color: #55C8E8; }
+    #optima-read-aloud .ora-controls #fs-btn[hidden] { display: none; }
+    #fs-btn svg { display: block; }
+    html:fullscreen { overflow-y: auto; }
+    html:-webkit-full-screen { overflow-y: auto; }
 </style>
 <style>
 /* Week-level additions: status line, word count, name field, PDF buttons */
@@ -1060,6 +1067,7 @@ body.greenwood .writers-room .activity-num { background: #8E1E1E !important; }
             </select>
         </label>
         <span id="ora-status" role="status" aria-live="polite"></span>
+        <button id="fs-btn" type="button" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fs-l">Full screen</span></button>
     </div>
 </div>
 <div class="progress-wrap">
@@ -1493,7 +1501,7 @@ The Lady of Shalott.</div>
             <li data-c="answer">My answer uses a moment</li>
           </ul>
           <div class="tap-print-row"><button type="button" class="gathered-btn gathered-btn-pdf" id="rtPrint">🖨️ Print or save my Round Table plan</button></div>
-          <details class="tap-log-wrap"><summary>📜 Your plan in words (goes into your Week 6 PDF)</summary>
+          <details class="tap-log-wrap"><summary>📜 Your plan in words (goes into your PDF)</summary>
             <textarea class="journal-box" id="rt-log" data-label="The Round Table: my four claim ratings, my seats in order, and the Siege Perilous" readonly></textarea>
           </details>
         </div>
@@ -1514,7 +1522,7 @@ The Lady of Shalott.</div>
   <div class="activity bl-org writers-room">
     <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">A</div><div><div class="activity-title">🪶 The Writer&rsquo;s Desk</div><div class="activity-sub">Part 1: think about the evidence &middot; Part 2: plan Quick Write 6</div></div></div>
     <div class="activity-body">
-      <div class="lovelore desk-note" id="loreDeskNote" data-audio="audio/w6-desk-l2.mp3" data-dur="10">
+      <div class="lovelore desk-note" id="loreDeskNote" data-audio="audio/w6-desk-l2.mp3" data-dur="9.79">
         <div class="ll-head">
           <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, painted like a portrait in an old manuscript">
           <div class="poet-info">
@@ -1527,7 +1535,7 @@ The Lady of Shalott.</div>
             <div class="poet-note">An AI-generated character and voice.</div>
           </div>
         </div>
-        <div class="wr-brief"><p class="wr-say">Type your answers here. Your work is saved and goes into your <strong>Week 6 Work</strong> PDF. First, three questions about the other side. Then plan your Quick Write.</p></div>
+        <div class="wr-brief"><p class="wr-say">Type your answers here. Your work is saved and goes into your PDF. First, three questions about the other side. Then plan your Quick Write.</p></div>
       </div>
       <div class="wr-part"><span class="wr-part-num">Part 1</span><span class="wr-part-title">Evidence Thinking</span><span class="wr-part-sub">Complete sentences, with moments from the book.</span></div>
       <div class="wr-desk">
@@ -1614,6 +1622,7 @@ The Lady of Shalott.</div>
         <div class="check-item" data-ck="l2b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered the three Evidence Thinking questions.</div></div>
         <div class="check-item" data-ck="l2e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I rated four claims, seated my essay&rsquo;s six parts in order, named a real moment for the other side, and passed the fairness check.</div></div>
         <div class="check-item" data-ck="l2c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I filled in the four planning boxes for Quick Write 6.</div></div>
+        <div class="check-item" data-ck="l2up" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded my PDF and uploaded it to this assignment.</div></div>
       </div>
       <div class="tab-next-wrap" style="padding-bottom:0;">
         <a class="next-lesson" href="w6-lesson3-writers-bench.html">Next: The Writer&rsquo;s Bench →</a>
@@ -2276,7 +2285,7 @@ function openPrint(title, heading, body){
 function downloadLesson(){
   gatherAnswers();
   var L = CFG.lessons.filter(function(x){ return x.n === CFG.lesson; })[0];
-  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' Work · ' + L.title, lessonSectionHtml(L));
+  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' · ' + L.title, lessonSectionHtml(L));
 }
 function downloadWeek(){
   gatherAnswers();
@@ -3159,5 +3168,29 @@ function resetActivity(act){
 gatherAnswers(); renderStatus();
 </script>
 
+<script>
+/* Full screen: the lesson fills the screen where it is. Hidden where the page cannot do it
+   (iPhone Safari, or a frame without allowfullscreen). */
+(function () {
+    "use strict";
+    var b = document.getElementById("fs-btn"); if (!b) return;
+    var d = document, de = d.documentElement;
+    var req = de.requestFullscreen || de.webkitRequestFullscreen, ext = d.exitFullscreen || d.webkitExitFullscreen;
+    if (!(d.fullscreenEnabled || d.webkitFullscreenEnabled) || !req || !ext) { b.hidden = true; return; }
+    function cur() { return d.fullscreenElement || d.webkitFullscreenElement || null; }
+    function paint() {
+        var on = !!cur();
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.querySelector(".fs-l").textContent = on ? "Exit full screen" : "Full screen";
+        de.classList.toggle("fs-on", on);
+    }
+    b.addEventListener("click", function () {
+        var r = cur() ? ext.call(d) : req.call(de);
+        if (r && r.then) r.then(paint, paint);
+    });
+    d.addEventListener("fullscreenchange", paint); d.addEventListener("webkitfullscreenchange", paint);
+    b.hidden = false; paint();
+})();
+</script>
 </body>
 </html>

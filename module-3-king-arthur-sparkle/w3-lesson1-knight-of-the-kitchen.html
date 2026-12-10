@@ -509,6 +509,13 @@ table.tbl td strong { color: var(--ink); }
     #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
     #ora-status { font-size: 12px; color: #666; }
     .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+    /* Full screen button: fills the screen in place, no new tab */
+    #optima-read-aloud .ora-controls #fs-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #optima-read-aloud .ora-controls #fs-btn:hover { background: #F4F6FA; border-color: #55C8E8; }
+    #optima-read-aloud .ora-controls #fs-btn[hidden] { display: none; }
+    #fs-btn svg { display: block; }
+    html:fullscreen { overflow-y: auto; }
+    html:-webkit-full-screen { overflow-y: auto; }
 </style>
 <style>
 /* Week-level additions: status line, word count, name field, PDF buttons */
@@ -946,6 +953,7 @@ body.greenwood .tab-panel { background-image: linear-gradient(180deg, rgba(176,1
             </select>
         </label>
         <span id="ora-status" role="status" aria-live="polite"></span>
+        <button id="fs-btn" type="button" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fs-l">Full screen</span></button>
     </div>
 </div>
 <div class="progress-wrap">
@@ -1374,7 +1382,7 @@ The master of the meats and drinks, be thine.”</div>
           <textarea class="journal-box" id="kt-answer" data-label="Hard Words, Gentle Answers: why the difference" placeholder="Beaumains answers Sir Kay... but he answers Linnet... because..." oninput="autoSave(this)"></textarea>
           <div class="yr-lock-note">Light all four hooks to open this box.</div>
         </div>
-        <details class="tap-log-wrap"><summary>📜 Your slate in words (goes into your Week 3 PDF)</summary>
+        <details class="tap-log-wrap"><summary>📜 Your slate in words (goes into your PDF)</summary>
           <textarea class="journal-box" id="kt-log" data-label="Hard Words, Gentle Answers: my slate" readonly></textarea>
         </details>
       </div>
@@ -1393,7 +1401,7 @@ The master of the meats and drinks, be thine.”</div>
   <div class="activity bl-org writers-room">
     <div class="activity-head"><div class="activity-num" style="background:#F78F1E;">A</div><div><div class="activity-title">🪶 The Writer&rsquo;s Desk</div><div class="activity-sub">Part 1: think about the chapter &middot; Part 2: start collecting for Quick Write 3</div></div></div>
     <div class="activity-body">
-      <div class="lovelore desk-note" id="loreDeskNote" data-audio="audio/w3-desk-l1.mp3" data-dur="16">
+      <div class="lovelore desk-note" id="loreDeskNote" data-audio="audio/w3-desk-l1.mp3" data-dur="11.87">
         <div class="ll-head">
           <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, painted like a portrait in an old manuscript">
           <div class="poet-info">
@@ -1401,12 +1409,12 @@ The master of the meats and drinks, be thine.”</div>
             <div class="poet-controls">
               <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
               <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-              <span class="poet-time">0:16</span>
+              <span class="poet-time">0:12</span>
             </div>
             <div class="poet-note">An AI-generated character and voice.</div>
           </div>
         </div>
-        <div class="wr-brief"><p class="wr-say">Type your answers here. Everything you type this week is saved and gathered into one <strong>Week 3 Work</strong> PDF at the end of the fourth lesson. First, three questions about the kitchen and the road. Then start collecting for your Quick Write.</p></div>
+        <div class="wr-brief"><p class="wr-say">Type your answers here. Everything you type is saved and gathered into one PDF. First, three questions about the kitchen and the road. Then start collecting for your Quick Write.</p></div>
       </div>
       <div class="wr-part"><span class="wr-part-num">Part 1</span><span class="wr-part-title">Chapter Thinking</span><span class="wr-part-sub">Complete sentences, with details from the text.</span></div>
       <div class="wr-desk">
@@ -1474,6 +1482,7 @@ The master of the meats and drinks, be thine.”</div>
         <div class="check-item" data-ck="l1b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I answered my three Reader / Writer / Mimic responses and my three chapter questions.</div></div>
         <div class="check-item" data-ck="l1d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I lit all four hooks and answered the question.</div></div>
         <div class="check-item" data-ck="l1c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I wrote down one thing Beaumains says to Linnet, where it happens in the chapter, and one word for the knight it shows.</div></div>
+        <div class="check-item" data-ck="l1up" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded my PDF and uploaded it to this assignment.</div></div>
       </div>
       <div class="tab-next-wrap" style="padding-bottom:0;">
         <a class="next-lesson" href="w3-lesson2-linnets-song.html">Next: The Linnet&rsquo;s Song →</a>
@@ -2136,7 +2145,7 @@ function openPrint(title, heading, body){
 function downloadLesson(){
   gatherAnswers();
   var L = CFG.lessons.filter(function(x){ return x.n === CFG.lesson; })[0];
-  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' Work · ' + L.title, lessonSectionHtml(L));
+  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' · ' + L.title, lessonSectionHtml(L));
 }
 function downloadWeek(){
   gatherAnswers();
@@ -2864,5 +2873,29 @@ function resetActivity(act){
 gatherAnswers(); renderStatus();
 </script>
 
+<script>
+/* Full screen: the lesson fills the screen where it is. Hidden where the page cannot do it
+   (iPhone Safari, or a frame without allowfullscreen). */
+(function () {
+    "use strict";
+    var b = document.getElementById("fs-btn"); if (!b) return;
+    var d = document, de = d.documentElement;
+    var req = de.requestFullscreen || de.webkitRequestFullscreen, ext = d.exitFullscreen || d.webkitExitFullscreen;
+    if (!(d.fullscreenEnabled || d.webkitFullscreenEnabled) || !req || !ext) { b.hidden = true; return; }
+    function cur() { return d.fullscreenElement || d.webkitFullscreenElement || null; }
+    function paint() {
+        var on = !!cur();
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.querySelector(".fs-l").textContent = on ? "Exit full screen" : "Full screen";
+        de.classList.toggle("fs-on", on);
+    }
+    b.addEventListener("click", function () {
+        var r = cur() ? ext.call(d) : req.call(de);
+        if (r && r.then) r.then(paint, paint);
+    });
+    d.addEventListener("fullscreenchange", paint); d.addEventListener("webkitfullscreenchange", paint);
+    b.hidden = false; paint();
+})();
+</script>
 </body>
 </html>

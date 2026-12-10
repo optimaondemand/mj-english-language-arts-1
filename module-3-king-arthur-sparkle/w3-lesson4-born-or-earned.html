@@ -509,6 +509,13 @@ table.tbl td strong { color: var(--ink); }
     #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
     #ora-status { font-size: 12px; color: #666; }
     .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+    /* Full screen button: fills the screen in place, no new tab */
+    #optima-read-aloud .ora-controls #fs-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 7px; background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #optima-read-aloud .ora-controls #fs-btn:hover { background: #F4F6FA; border-color: #55C8E8; }
+    #optima-read-aloud .ora-controls #fs-btn[hidden] { display: none; }
+    #fs-btn svg { display: block; }
+    html:fullscreen { overflow-y: auto; }
+    html:-webkit-full-screen { overflow-y: auto; }
 </style>
 <style>
 /* Week-level additions: status line, word count, name field, PDF buttons */
@@ -1293,6 +1300,7 @@ body.greenwood .tiw-num { background: #2C3E73; }
             </select>
         </label>
         <span id="ora-status" role="status" aria-live="polite"></span>
+        <button id="fs-btn" type="button" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fs-l">Full screen</span></button>
     </div>
 </div>
 <div class="progress-wrap">
@@ -1580,7 +1588,7 @@ Hath force to quell me.”</div>
           </div>
         </div>
 
-        <details class="tap-log-wrap"><summary>📜 Your shield in words (goes into your Week 3 PDF)</summary>
+        <details class="tap-log-wrap"><summary>📜 Your shield in words (goes into your PDF)</summary>
           <textarea class="journal-box" id="shield-log" data-label="Gareth's Shield: my moments, signs and words" readonly></textarea>
         </details>
       </div>
@@ -1634,21 +1642,21 @@ Hath force to quell me.”</div>
         <li data-c="claim">You wrote a claim note.</li>
         <li data-c="need">You named the evidence you still need.</li>
       </ul>
-      <details class="tap-log-wrap"><summary>📜 Your chart in words (goes into your Week 3 PDF)</summary>
+      <details class="tap-log-wrap"><summary>📜 Your chart in words (goes into your PDF)</summary>
         <textarea class="journal-box" id="kc-gareth" data-label="Knight Evidence chart: Gareth" readonly></textarea>
       </details>
     </div>
   </div>
 
   <div class="tab-next-wrap">
-    <p class="tab-transition-voice">Finish the week&rsquo;s writing, then download one PDF.</p>
+    <p class="tab-transition-voice">Finish the week&rsquo;s writing, then download your PDF.</p>
     <button class="tab-next-btn" onclick="switchTab('submit')">Continue to ✍️ Writer&rsquo;s Desk →</button>
   </div>
 </div>
 
 <!-- ════════════ TAB 3: WRITER'S DESK ════════════ -->
 <div class="tab-panel" id="tab-submit" data-gather-title="Writer's Desk">
-  <div class="lovelore desk-note" data-audio="audio/w3-desk-l4.mp3" data-dur="8">
+  <div class="lovelore desk-note" data-audio="audio/w3-desk-l4.mp3" data-dur="3.5">
     <div class="ll-head">
       <img class="ll-face" data-img="lovelore" alt="Professor Lovelore, painted like a portrait in an old manuscript">
       <div class="poet-info">
@@ -1656,12 +1664,12 @@ Hath force to quell me.”</div>
         <div class="poet-controls">
           <button class="poet-play" type="button">&#9654; Listen to Professor Lovelore</button>
           <div class="poet-bar"><div class="poet-bar-fill"></div></div>
-          <span class="poet-time">0:08</span>
+          <span class="poet-time">0:04</span>
         </div>
         <div class="poet-note">An AI-generated character and voice.</div>
       </div>
     </div>
-    <div class="wr-brief"><p class="wr-say">Type your answers here. Everything from this week goes into one Week 3 Work PDF. Finish your revision, and then turn in the week.</p></div>
+    <div class="wr-brief"><p class="wr-say">Type your answers here. Finish your revision.</p></div>
   </div>
   <div class="asg-path" id="asgPath" aria-label="Your work today">
     <a class="asg-stop" href="#asgG" data-for="asgG"><b>B</b><span>Describers: use it</span></a>
@@ -1883,29 +1891,19 @@ Hath force to quell me.”</div>
   </div>
 
   <div class="turn-in-week" id="turnIn">
-    <div class="tiw-head"><div class="tiw-head-icon">📬</div><div><div class="tiw-head-label">Week 3 &middot; 4 of 4</div><div class="tiw-head-title">Turn In Week 3</div></div></div>
+    <div class="tiw-head"><div class="tiw-head-icon">📬</div><div><div class="tiw-head-label">Week 3</div><div class="tiw-head-title">Your PDF</div></div></div>
     <div class="tiw-body">
       <div class="tiw-step">
         <div class="tiw-num">1</div>
         <div class="tiw-main">
-          <div class="tiw-title">Check your week</div>
-          <div class="week-status" id="weekStatus" data-scope="week">
-            <div class="ws-rows"></div>
-            <div class="ws-notfound">Not found on this device. Open it from Canvas here, or attach that lesson&rsquo;s PDF.</div>
-          </div>
-        </div>
-      </div>
-      <div class="tiw-step">
-        <div class="tiw-num">2</div>
-        <div class="tiw-main">
-          <div class="tiw-title">Download one PDF</div>
+          <div class="tiw-title">Download your PDF</div>
+          <div class="tiw-text">Everything you typed in this lesson goes into one PDF. Upload it to this assignment.</div>
           <div class="name-row"><label for="studentName">Your first and last name</label><input id="studentName" type="text" autocomplete="name" placeholder="First Last"></div>
-          <button class="gathered-btn gathered-btn-week tiw-main-btn" onclick="downloadWeek()">📄 Download Week 3 as PDF</button>
+          <button class="gathered-btn gathered-btn-week tiw-main-btn" onclick="downloadLesson()">📄 Download your PDF</button>
           <div class="gathered-copied" id="gatheredCopied">✅ Copied.</div>
           <details class="tiw-more">
             <summary>Other ways to save</summary>
             <div class="gathered-actions">
-              <button class="gathered-btn gathered-btn-pdf" onclick="downloadLesson()">📄 This lesson only</button>
               <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">📋 Copy as text</button>
             </div>
             <textarea class="gathered-output" id="gatheredOutput" readonly style="margin-top:12px;"></textarea>
@@ -1913,26 +1911,10 @@ Hath force to quell me.”</div>
         </div>
       </div>
       <div class="tiw-step">
-        <div class="tiw-num">3</div>
-        <div class="tiw-main">
-          <div class="tiw-title">Upload it to Week 3 Work</div>
-          <div class="tiw-text">Canvas assignment &middot; 30 pts &middot; PDF upload. If a lesson shows ✗ in step 1, also attach that lesson&rsquo;s own PDF. One submission can hold up to four files.</div>
-          <span class="go-btn go-next">Next in your module: Week 3 Work</span>
-        </div>
-      </div>
-      <div class="tiw-step">
-        <div class="tiw-num">4</div>
+        <div class="tiw-num">2</div>
         <div class="tiw-main">
           <div class="tiw-title">Add your paragraph to your essay file</div>
           <div class="tiw-text">Paste your revised paragraph into <strong>LastName_FirstName_KnightEssay_ELA6_Draft1</strong> (OneDrive &rarr; Optima &rarr; ELA &rarr; ELA6) as the first comparison paragraph of your essay.</div>
-        </div>
-      </div>
-      <div class="tiw-step">
-        <div class="tiw-num">5</div>
-        <div class="tiw-main">
-          <div class="tiw-title">Take the Week 3 Language Check</div>
-          <div class="tiw-text">Canvas quiz &middot; 20 pts &middot; 10 questions &middot; open-note &middot; one attempt. Adjectives, adverbs, comparing words, and the ten words from Gareth&rsquo;s chapter.</div>
-          <span class="go-btn go-next">Next in your module: Language Check</span>
         </div>
       </div>
     </div>
@@ -1942,12 +1924,11 @@ Hath force to quell me.”</div>
     <div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Ready?</div><div class="turn-in-header-title">Before You Submit</div></div></div>
     <div class="turn-in-body">
       <div class="check-list" id="doneChecks" data-practice="Before you submit">
-        <div class="check-item" data-ck="l4a" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">My six Chapter Thinking answers in Lessons 1 and 2 are complete sentences, each with a specific detail from &ldquo;Sir Gareth, or the Knight of the Kitchen.&rdquo;</div></div>
-        <div class="check-item" data-ck="l4b" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">Every hook in Hard Words is lit and my typed answer explains the difference. All six lyrics in the Linnet&rsquo;s Song are in order with a note each, and both turning points are answered.</div></div>
         <div class="check-item" data-ck="l4c" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">All nine moments are pinned to the shield, each with a sign and a word, and both halves are used. I wrote both answers. Gareth has at least two trait-and-moment entries, I starred two knights, and I wrote a claim note.</div></div>
         <div class="check-item" data-ck="l4d" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">My Quick Write is one paragraph of 6 to 8 sentences. It names one quality, gives a true moment from each chapter, and ends with a claim that uses a comparing word.</div></div>
         <div class="check-item" data-ck="l4e" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I explain what each moment shows, not just what happens.</div></div>
         <div class="check-item" data-ck="l4f" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I used at least two precise adjectives or adverbs, every comparison uses one method (no &ldquo;more braver&rdquo;), and my before-and-after sentence shows a sharper describer.</div></div>
+        <div class="check-item" data-ck="l4up" onclick="toggleCheck(this,true)"><div class="check-box"></div><div class="check-text">I downloaded my PDF and uploaded it to this assignment.</div></div>
       </div>
     </div>
   </div>
@@ -2595,7 +2576,7 @@ function openPrint(title, heading, body){
 function downloadLesson(){
   gatherAnswers();
   var L = CFG.lessons.filter(function(x){ return x.n === CFG.lesson; })[0];
-  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' Work · ' + L.title, lessonSectionHtml(L));
+  openPrint(studentFileName('M3W' + CFG.week + '_L' + CFG.lesson), 'Week ' + CFG.week + ' · ' + L.title, lessonSectionHtml(L));
 }
 function downloadWeek(){
   gatherAnswers();
@@ -3549,5 +3530,29 @@ function walk(text, fn){
 gatherAnswers(); renderStatus();
 </script>
 
+<script>
+/* Full screen: the lesson fills the screen where it is. Hidden where the page cannot do it
+   (iPhone Safari, or a frame without allowfullscreen). */
+(function () {
+    "use strict";
+    var b = document.getElementById("fs-btn"); if (!b) return;
+    var d = document, de = d.documentElement;
+    var req = de.requestFullscreen || de.webkitRequestFullscreen, ext = d.exitFullscreen || d.webkitExitFullscreen;
+    if (!(d.fullscreenEnabled || d.webkitFullscreenEnabled) || !req || !ext) { b.hidden = true; return; }
+    function cur() { return d.fullscreenElement || d.webkitFullscreenElement || null; }
+    function paint() {
+        var on = !!cur();
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.querySelector(".fs-l").textContent = on ? "Exit full screen" : "Full screen";
+        de.classList.toggle("fs-on", on);
+    }
+    b.addEventListener("click", function () {
+        var r = cur() ? ext.call(d) : req.call(de);
+        if (r && r.then) r.then(paint, paint);
+    });
+    d.addEventListener("fullscreenchange", paint); d.addEventListener("webkitfullscreenchange", paint);
+    b.hidden = false; paint();
+})();
+</script>
 </body>
 </html>
