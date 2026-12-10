@@ -578,6 +578,22 @@ table.tbl td strong { color: var(--ink); }
 .lesson-banner-cap { position: absolute; left: 22px; right: 22px; bottom: 10px; z-index: 1; color: #F3EBD8; font-family: 'Lora', Georgia, serif; font-size: 16px; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
 .lesson-banner-cap small { display: block; font-family: 'Nunito', sans-serif; font-size: 11px; opacity: .9; }
 @media (max-width: 560px) { .lesson-banner { height: 120px; } }
+/* Poetry Corner clean layout (2026-10-28): no boxes or rules; title, source line, player, then a crisp two-part task */
+.pc-clean .poem-card, .pc-clean .poem-card.solved { background: none; border: 0; box-shadow: none; padding: 0; margin-bottom: 18px; }
+.pc-clean .poem-title { font-size: 24px; line-height: 1.25; }
+.pc-clean .poem-author, .pc-clean .poem-credit { margin: 2px 0 10px; }
+.pc-clean .poet-reader { display: block; background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 18px; }
+.pc-clean .poet-ai { font-size: 12px; color: var(--mute); white-space: nowrap; }
+.pc-clean .hl-prompt { background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 14px; }
+.pc-clean .hl-tool { display: block; font-size: 13px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+.pc-clean .hl-do { display: block; font-size: 19px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.pc-clean .hl-do::first-letter { text-transform: uppercase; }
+.pc-clean .poem-gloss { border-top: 0; padding-top: 0; margin-top: 14px; }
+.pc-clean .your-turn { background: none; border: 0; border-radius: 0; padding: 0; margin: 22px 0 6px; }
+.pc-clean .pc-head { display: flex; gap: 14px; align-items: center; margin-bottom: 10px; }
+.pc-clean .pc-head .poet-photo { width: 72px; height: 86px; flex: none; }
+.pc-clean .pc-head .poem-author { margin-bottom: 0; }
+.pc-clean .poet-credit { font-size: 11.5px; color: var(--mute); margin-top: 10px; }
 </style>
 
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Patrick+Hand&display=swap" rel="stylesheet">
@@ -964,10 +980,492 @@ body.greenwood .writers-room .activity-num { background: #8E1E1E !important; }
 .eyes .tap-fig.sel { z-index: 5; }
 .eyes-strip-lab { grid-column: 1 / -1; font-size: 12px; font-weight: 800; color: #5B4520; margin: 4px 2px 0; }
 @media (max-width: 640px) { .eyes-strip { grid-template-columns: repeat(3, 1fr); } .eyes-btn { padding: 7px 11px; font-size: 13px; } }
+/* Workspace pass: a short saved box under each Pause card (page-local; the card text is untouched) */
+.lore-card .pause-note { margin-top: 10px; }
+.lore-card .pause-note .journal-box { min-height: 56px; margin-top: 0; background: #fff; }
 </style>
 
 </head>
 <body>
+<!-- L2 cinematic opening: misty lake, the sword rises, a knight rows across and draws it. Plays on page load; Skip / Esc ends it. window.xcalIntro.play() replays it. -->
+<div id="xcalIntro" class="xcal" role="dialog" aria-modal="true" aria-label="Opening scene: a sword rises from a misty lake, and a knight rows across and draws it out">
+  <canvas class="xcal-cv" aria-hidden="true"></canvas>
+  <div class="xcal-bar xcal-bar-top"></div><div class="xcal-bar xcal-bar-bot"></div>
+  <div class="xcal-title" aria-hidden="true">
+    <div class="xcal-kicker">King Arthur and His Knights</div>
+    <div class="xcal-name">Excalibur</div>
+    <div class="xcal-sub">and the Lady of the Lake</div>
+  </div>
+  <button type="button" class="xcal-skip">Skip intro &#9656;&#9656;</button>
+</div>
+<style>
+html.xcal-lock, html.xcal-lock body { overflow: hidden; }
+.xcal { position: fixed; inset: 0; z-index: 2147483000; background: #03060d; overflow: hidden; transition: opacity 1.2s ease, transform 1.4s ease; }
+.xcal[hidden] { display: none; }
+.xcal.xcal-out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+.xcal.xcal-fast { transition-duration: .5s, .5s; }
+.xcal-cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.xcal-bar { position: absolute; left: 0; right: 0; height: 8vh; background: #000; z-index: 2; transition: height 1.2s ease; }
+.xcal-bar-top { top: 0; } .xcal-bar-bot { bottom: 0; }
+.xcal.xcal-out .xcal-bar { height: 0; }
+.xcal-title { position: absolute; left: 16px; right: 16px; bottom: 14vh; z-index: 3; text-align: center; color: #F3EBD8; opacity: 0; transform: translateY(14px); transition: opacity 1.6s ease, transform 2.2s ease; pointer-events: none; }
+.xcal.xcal-titled .xcal-title { opacity: 1; transform: none; }
+.xcal-kicker { font: 800 12px/1 'Nunito', sans-serif; letter-spacing: .32em; text-transform: uppercase; color: #D9B45A; margin-bottom: 14px; text-shadow: 0 1px 10px rgba(0,0,0,.9); }
+.xcal-name { font-family: 'Lora', Georgia, serif; font-weight: 700; font-size: clamp(44px, 8vw, 96px); letter-spacing: .14em; text-transform: uppercase; line-height: 1; background: linear-gradient(180deg, #FFF6DA 0%, #E9C46A 55%, #A87A22 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 3px 14px rgba(0,0,0,.85)); }
+.xcal-sub { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: clamp(18px, 2.6vw, 28px); margin-top: 12px; color: #E8E2D2; text-shadow: 0 2px 14px rgba(0,0,0,.9); }
+.xcal-skip { position: absolute; right: 20px; bottom: calc(8vh + 14px); z-index: 4; background: rgba(10,16,30,.55); color: #F3EBD8; border: 1px solid rgba(217,180,90,.6); border-radius: 999px; padding: 9px 16px; font: 700 14px 'Nunito', sans-serif; cursor: pointer; }
+.xcal-skip:hover, .xcal-skip:focus-visible { background: rgba(217,180,90,.25); outline: 2px solid #D9B45A; outline-offset: 2px; }
+@media (max-width: 600px) { .xcal-name { font-size: 40px; letter-spacing: .06em; } .xcal-kicker { letter-spacing: .2em; font-size: 11px; } .xcal-bar { height: 6vh; } .xcal-skip { right: 16px; bottom: calc(6vh + 12px); } .xcal-title { bottom: 16vh; } }
+</style>
+<script>
+(function () {
+  var root = document.getElementById('xcalIntro');
+  if (!root) return;
+  var cv = root.querySelector('.xcal-cv'), ctx = cv.getContext('2d'), skipBtn = root.querySelector('.xcal-skip');
+  // World is a 1600 x 900 stage; the camera pans and zooms over it.
+  var W = 1600, H = 900, HORIZON = 470, SX = 980, SWY = 640, BL = 105, DUR = 17.2, BS = 1.5; // BS: boat + knight scale
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var freeze = (location.hash.match(/xcal-t=([\d.]+)/) || [])[1];
+
+  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+  function seg(t, a, b) { return clamp((t - a) / (b - a), 0, 1); }
+  function sm(k) { k = clamp(k, 0, 1); return k * k * (3 - 2 * k); }
+  function ease(k) { k = clamp(k, 0, 1); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
+  function lerp(a, b, k) { return a + (b - a) * k; }
+  function rng(s) { return function () { s |= 0; s = s + 0x6D2B79F5 | 0; var x = Math.imul(s ^ s >>> 15, 1 | s); x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x; return ((x ^ x >>> 14) >>> 0) / 4294967296; }; }
+  var R = rng(1307);
+
+  // Camera shots: [time, x, y, zoom]
+  var CAM = [[0, 800, 470, 1], [3.5, 830, 500, 1.15], [7, 925, 565, 2.5], [10.2, 930, 575, 2.6],
+             [11.7, 950, 570, 5.0], [12.9, 953, 563, 5.2], [14.6, 948, 505, 3.4], [DUR, 948, 492, 3.1]];
+  function cam(t) {
+    for (var i = 0; i < CAM.length - 1; i++) {
+      var a = CAM[i], b = CAM[i + 1];
+      if (t <= b[0]) { var k = ease((t - a[0]) / (b[0] - a[0])); return [lerp(a[1], b[1], k), lerp(a[2], b[2], k), lerp(a[3], b[3], k)]; }
+    }
+    var l = CAM[CAM.length - 1]; return [l[1], l[2], l[3]];
+  }
+
+  function fogSprite(seed) {
+    var c = document.createElement('canvas'); c.width = c.height = 256;
+    var g = c.getContext('2d'), r = rng(seed);
+    for (var i = 0; i < 28; i++) {
+      var x = 60 + r() * 136, y = 90 + r() * 76, rad = 30 + r() * 70, gr = g.createRadialGradient(x, y, 0, x, y, rad);
+      gr.addColorStop(0, 'rgba(214,224,240,0.15)'); gr.addColorStop(1, 'rgba(214,224,240,0)');
+      g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
+    }
+    return c;
+  }
+  var sprites = [fogSprite(11), fogSprite(23), fogSprite(37)];
+  var fog = [], stars = [], shimmer = [], i;
+  for (i = 0; i < 24; i++) fog.push({ k: 0, rx: 110 + R() * 440, ph: R() * 6.283, sp: (0.07 + R() * 0.13) * (R() < .8 ? 1 : -1), w: 260 + R() * 320, a: .5 + R() * .5, dy: -18 - R() * 50, img: sprites[i % 3] });
+  for (i = 0; i < 16; i++) fog.push({ k: 1, x: -200 + R() * 2000, y: 430 + R() * 130, vx: 5 + R() * 12, w: 380 + R() * 420, a: .4 + R() * .5, img: sprites[i % 3] });
+  for (i = 0; i < 6; i++) fog.push({ k: 2, ph: R(), y: .62 + R() * .3, a: .5 + R() * .5, img: sprites[i % 3] });
+  for (i = 0; i < 110; i++) stars.push({ x: R() * 1800 - 100, y: R() * 420, s: .4 + R() * 1.2, ph: R() * 6.283 });
+  for (i = 0; i < 170; i++) {
+    var moonLine = i >= 120, y = HORIZON + 4 + Math.pow(R(), 1.5) * 430;
+    shimmer.push({ x: moonLine ? 1250 + (R() - .5) * (30 + (y - HORIZON) * .35) : -200 + R() * 2000, y: y, len: 5 + (y - HORIZON) * (moonLine ? .12 : .2) * (.4 + R()), ph: R() * 6.283, moon: moonLine });
+  }
+
+  var cw, ch, dpr, base, af, vign;
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    cw = root.clientWidth || innerWidth; ch = root.clientHeight || innerHeight;
+    cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr);
+    base = Math.max(cw / W, ch / H);
+    af = Math.min(1, Math.sqrt((cw / ch) / (W / H))); // phones zoom in less so the boat still fits
+    vign = ctx.createRadialGradient(cv.width / 2, cv.height / 2, Math.min(cv.width, cv.height) * .3, cv.width / 2, cv.height / 2, Math.max(cv.width, cv.height) * .75);
+    vign.addColorStop(0, 'rgba(0,0,0,0)'); vign.addColorStop(1, 'rgba(0,0,0,.72)');
+  }
+  var view = { s: 1 };
+  function setCam(cx, cy, z, p) {
+    var zz = 1 + (z - 1) * p, s = base * zz * dpr;
+    view.s = s / dpr;
+    ctx.setTransform(s, 0, 0, s, cv.width / 2 - lerp(800, cx, p) * s, cv.height / 2 - lerp(470, cy, p) * s);
+    return s;
+  }
+
+  function steel(ax, ay, bx, by) {
+    var g = ctx.createLinearGradient(ax, ay, bx, by);
+    g.addColorStop(0, '#1c222e'); g.addColorStop(.3, '#8592a6'); g.addColorStop(.48, '#e8eef8'); g.addColorStop(.62, '#8a96a9'); g.addColorStop(1, '#222a38');
+    return g;
+  }
+  function goldGrad(y0, y1) {
+    var g = ctx.createLinearGradient(0, y0, 0, y1);
+    g.addColorStop(0, '#fff1bf'); g.addColorStop(.45, '#d9b45a'); g.addColorStop(1, '#7a5418');
+    return g;
+  }
+  function plate(ax, ay, bx, by, wa, wb, trim) {
+    var dx = bx - ax, dy = by - ay, l = Math.hypot(dx, dy) || 1, nx = -dy / l, ny = dx / l;
+    ctx.fillStyle = steel(ax - nx * wa / 2, ay - ny * wa / 2, ax + nx * wa / 2, ay + ny * wa / 2);
+    ctx.beginPath();
+    ctx.moveTo(ax + nx * wa / 2, ay + ny * wa / 2); ctx.lineTo(bx + nx * wb / 2, by + ny * wb / 2);
+    ctx.lineTo(bx - nx * wb / 2, by - ny * wb / 2); ctx.lineTo(ax - nx * wa / 2, ay - ny * wa / 2); ctx.closePath();
+    ctx.fill(); ctx.strokeStyle = 'rgba(8,10,16,.85)'; ctx.lineWidth = .6; ctx.stroke();
+    if (trim) {
+      ctx.strokeStyle = 'rgba(217,180,90,.9)'; ctx.lineWidth = .9;
+      [.12, .88].forEach(function (k) {
+        var px = ax + dx * k, py = ay + dy * k, w = lerp(wa, wb, k) / 2 * .92;
+        ctx.beginPath(); ctx.moveTo(px + nx * w, py + ny * w); ctx.lineTo(px - nx * w, py - ny * w); ctx.stroke();
+      });
+      ctx.fillStyle = '#d9b45a';
+      [.3, .7].forEach(function (k) { ctx.beginPath(); ctx.arc(ax + dx * k + nx * wa * .28, ay + dy * k + ny * wa * .28, .7, 0, 6.283); ctx.fill(); });
+    }
+  }
+
+  function drawSword(gx, gy, rot) {
+    ctx.save(); ctx.translate(gx, gy); ctx.rotate(rot);
+    var g = ctx.createLinearGradient(-4, 0, 4, 0);
+    g.addColorStop(0, '#5f6c82'); g.addColorStop(.45, '#f2f7ff'); g.addColorStop(.55, '#c6d2e4'); g.addColorStop(1, '#4c586e');
+    ctx.fillStyle = g; ctx.beginPath();
+    ctx.moveTo(-3.6, 15); ctx.lineTo(3.6, 15); ctx.lineTo(3.1, BL - 14); ctx.lineTo(0, BL); ctx.lineTo(-3.1, BL - 14); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(80,95,122,.85)'; ctx.lineWidth = .8; ctx.beginPath(); ctx.moveTo(0, 18); ctx.lineTo(0, BL - 26); ctx.stroke();
+    ctx.fillStyle = goldGrad(10, 17); ctx.beginPath();
+    ctx.moveTo(-20, 10.5); ctx.quadraticCurveTo(0, 13, 20, 10.5); ctx.lineTo(19, 16.2); ctx.quadraticCurveTo(0, 17.6, -19, 16.2); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); ctx.arc(-20.5, 13.3, 2, 0, 6.283); ctx.arc(20.5, 13.3, 2, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#c0262e'; ctx.beginPath(); ctx.arc(0, 13.8, 1.9, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#3a2213'; ctx.fillRect(-2.6, -10.5, 5.2, 21.5);
+    ctx.strokeStyle = 'rgba(190,150,80,.55)'; ctx.lineWidth = .5;
+    for (var y = -10; y < 10; y += 2.4) { ctx.beginPath(); ctx.moveTo(-2.6, y); ctx.lineTo(2.6, y + 1.6); ctx.stroke(); }
+    ctx.fillStyle = goldGrad(-21, -10); ctx.fillRect(-1.6, -12.5, 3.2, 2.5);
+    ctx.beginPath(); ctx.arc(0, -16, 5, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#2f7bff'; ctx.beginPath(); ctx.arc(0, -16, 2.1, 0, 6.283); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.beginPath(); ctx.arc(-.7, -16.8, .6, 0, 6.283); ctx.fill();
+    ctx.restore();
+  }
+
+  function hullPath() {
+    ctx.beginPath(); ctx.moveTo(-112, -15); ctx.quadraticCurveTo(0, -8, 108, -22); ctx.quadraticCurveTo(118, -27, 120, -42);
+    ctx.lineTo(125, -41); ctx.quadraticCurveTo(126, -20, 104, 0); ctx.quadraticCurveTo(80, 7, 60, 7); ctx.lineTo(-80, 7);
+    ctx.quadraticCurveTo(-106, 4, -112, -15); ctx.closePath();
+  }
+  function drawHull(bx, by, rot) {
+    ctx.save(); ctx.translate(bx, by); ctx.rotate(rot);
+    var g = ctx.createLinearGradient(0, -26, 0, 7); g.addColorStop(0, '#4f3422'); g.addColorStop(1, '#170e08');
+    ctx.fillStyle = g; hullPath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(0,0,0,.45)'; ctx.lineWidth = .6;
+    for (var k = 1; k < 4; k++) { ctx.beginPath(); ctx.moveTo(-110 + k * 5, -15 + k * 5); ctx.quadraticCurveTo(0, -8 + k * 5, 112 - k * 4, -21 + k * 5.5); ctx.stroke(); }
+    ctx.strokeStyle = 'rgba(217,180,90,.7)'; ctx.lineWidth = .9; ctx.beginPath(); ctx.moveTo(-108, -10); ctx.quadraticCurveTo(0, -3.5, 110, -17); ctx.stroke();
+    ctx.strokeStyle = 'rgba(210,180,130,.6)'; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(-112, -15); ctx.quadraticCurveTo(0, -8, 108, -22); ctx.quadraticCurveTo(118, -27, 120, -42); ctx.stroke();
+    ctx.strokeStyle = '#d9b45a'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(119, -45, 3.4, 1.2, 6.2); ctx.stroke();
+    ctx.restore();
+  }
+  function drawHullBack(bx, by, rot) {
+    ctx.save(); ctx.translate(bx, by); ctx.rotate(rot);
+    ctx.fillStyle = '#1f150d'; ctx.beginPath(); ctx.moveTo(-110, -17); ctx.quadraticCurveTo(0, -25, 112, -27); ctx.lineTo(108, -21); ctx.quadraticCurveTo(0, -12, -108, -13); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  }
+
+  function drawKnight(kx, ky, r) {
+    var top = ky - 52 - r;
+    ctx.fillStyle = steel(kx - 10, 0, kx + 10, 0);
+    ctx.fillRect(kx - 9, top + 42, 7.5, ky - top - 42); ctx.fillRect(kx + 1, top + 42, 7.5, ky - top - 42);
+    ctx.fillStyle = '#0c1734'; ctx.beginPath();
+    ctx.moveTo(kx - 10, top + 2); ctx.quadraticCurveTo(kx - 26, top + 30, kx - 21, top + 50); ctx.lineTo(kx + 2, top + 50); ctx.lineTo(kx + 2, top + 6); ctx.closePath(); ctx.fill();
+    var sg = ctx.createLinearGradient(kx - 12, 0, kx + 12, 0); sg.addColorStop(0, '#102559'); sg.addColorStop(.7, '#2449a3'); sg.addColorStop(1, '#16316f');
+    ctx.fillStyle = sg; ctx.beginPath();
+    ctx.moveTo(kx - 11, top + 4); ctx.lineTo(kx + 11, top + 4); ctx.quadraticCurveTo(kx + 14, top + 24, kx + 12, top + 46);
+    ctx.lineTo(kx - 12, top + 46); ctx.quadraticCurveTo(kx - 14, top + 24, kx - 11, top + 4); ctx.fill();
+    ctx.strokeStyle = 'rgba(217,180,90,.85)'; ctx.lineWidth = .9; ctx.stroke();
+    ctx.fillStyle = goldGrad(top + 14, top + 24); ctx.beginPath();
+    ctx.moveTo(kx - 5, top + 24); ctx.lineTo(kx - 5, top + 16); ctx.lineTo(kx - 2.5, top + 19.5); ctx.lineTo(kx, top + 15); ctx.lineTo(kx + 2.5, top + 19.5); ctx.lineTo(kx + 5, top + 16); ctx.lineTo(kx + 5, top + 24); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#7a5418'; ctx.fillRect(kx - 12, top + 33, 24, 2.2);
+    ctx.fillStyle = '#3c4350'; ctx.beginPath(); ctx.ellipse(kx, top + 3, 10, 3.5, 0, 0, 6.283); ctx.fill();
+    var hy = top - 22;
+    ctx.fillStyle = steel(kx - 9, 0, kx + 10, 0); ctx.beginPath();
+    ctx.moveTo(kx - 8.5, hy + 22); ctx.lineTo(kx - 8.5, hy + 6); ctx.quadraticCurveTo(kx - 8.5, hy, kx, hy); ctx.quadraticCurveTo(kx + 8.5, hy, kx + 8.5, hy + 6); ctx.lineTo(kx + 9.5, hy + 22); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(8,10,16,.8)'; ctx.lineWidth = .6; ctx.stroke();
+    ctx.fillStyle = '#05070c'; ctx.fillRect(kx + .5, hy + 8, 9, 1.7);
+    for (var d = 0; d < 3; d++) { ctx.beginPath(); ctx.arc(kx + 4 + d * 1.8, hy + 15, .45, 0, 6.283); ctx.fill(); }
+    ctx.strokeStyle = 'rgba(217,180,90,.9)'; ctx.lineWidth = .8; ctx.beginPath(); ctx.moveTo(kx + 1, hy + 2); ctx.lineTo(kx + 1, hy + 21); ctx.stroke();
+    ctx.fillStyle = goldGrad(hy - 5, hy + 1); ctx.beginPath();
+    ctx.moveTo(kx - 7, hy + 1.5); ctx.lineTo(kx - 7, hy - 4); ctx.lineTo(kx - 4, hy - 1); ctx.lineTo(kx - 1, hy - 5.5); ctx.lineTo(kx + 2, hy - 1); ctx.lineTo(kx + 5, hy - 4); ctx.lineTo(kx + 7, hy + 1.5); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(200,220,255,.35)'; ctx.lineWidth = .7; ctx.beginPath(); ctx.moveTo(kx + 8.5, hy + 6); ctx.lineTo(kx + 9.5, hy + 22); ctx.moveTo(kx + 12, top + 8); ctx.quadraticCurveTo(kx + 14, top + 24, kx + 12, top + 44); ctx.stroke();
+  }
+
+  function ik(sx, sy, tx, ty, l1, l2) {
+    var dx = tx - sx, dy = ty - sy, d = Math.min(Math.hypot(dx, dy), l1 + l2 - .01), a = Math.atan2(dy, dx);
+    var A = Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1));
+    return { ex: sx + Math.cos(a + A) * l1, ey: sy + Math.sin(a + A) * l1, wx: sx + Math.cos(a) * d, wy: sy + Math.sin(a) * d };
+  }
+  function drawArm(sx, sy, tx, ty, grip, gx, gy, rot) {
+    var j = ik(sx, sy, tx, ty, 40, 40), fa = Math.atan2(j.wy - j.ey, j.wx - j.ex), ua = Math.atan2(j.ey - sy, j.ex - sx);
+    ctx.fillStyle = '#2e343f'; ctx.beginPath(); ctx.arc(j.ex, j.ey, 5, 0, 6.283); ctx.fill();
+    plate(sx, sy, j.ex, j.ey, 10.5, 9, true);
+    plate(j.ex, j.ey, j.wx, j.wy, 9, 7, true);
+    var mx = (sx + j.wx) / 2, my = (sy + j.wy) / 2, ox = j.ex - mx, oy = j.ey - my, ol = Math.hypot(ox, oy) || 1; ox /= ol; oy /= ol;
+    ctx.fillStyle = steel(j.ex - oy * 6, j.ey + ox * 6, j.ex + oy * 6, j.ey - ox * 6); ctx.beginPath();
+    ctx.moveTo(j.ex + ox * 7.5, j.ey + oy * 7.5); ctx.lineTo(j.ex - oy * 4, j.ey + ox * 4); ctx.lineTo(j.ex + oy * 4, j.ey - ox * 4); ctx.closePath(); ctx.fill();
+    var cg = ctx.createRadialGradient(j.ex - 1.6, j.ey - 1.6, .5, j.ex, j.ey, 6); cg.addColorStop(0, '#f4f8ff'); cg.addColorStop(.5, '#8d99ac'); cg.addColorStop(1, '#262d3a');
+    ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(j.ex, j.ey, 4.5, 0, 6.283); ctx.fill(); ctx.strokeStyle = 'rgba(217,180,90,.8)'; ctx.lineWidth = .6; ctx.stroke();
+    for (var k = 2; k >= 0; k--) {
+      var px = sx + Math.cos(ua) * (k * 3.4 - 2), py = sy + Math.sin(ua) * (k * 3.4 - 2);
+      var pg = ctx.createRadialGradient(px - 2, py - 3, 1, px, py, 10); pg.addColorStop(0, '#eef3fb'); pg.addColorStop(.55, '#7d899c'); pg.addColorStop(1, '#1d232f');
+      ctx.fillStyle = pg; ctx.beginPath(); ctx.ellipse(px, py, (7.6 - k) * .85, (9.6 - k * 1.2) * .85, ua, 0, 6.283); ctx.fill();
+      ctx.strokeStyle = 'rgba(217,180,90,.75)'; ctx.lineWidth = .6; ctx.stroke();
+    }
+    plate(j.wx - Math.cos(fa) * 3, j.wy - Math.sin(fa) * 3, j.wx + Math.cos(fa) * 3.5, j.wy + Math.sin(fa) * 3.5, 8, 9.5, false);
+    var openA = 1 - sm((grip - .3) / .45), fistA = sm((grip - .4) / .45);
+    if (openA > 0) {
+      ctx.save(); ctx.globalAlpha *= openA; ctx.translate(j.wx + Math.cos(fa) * 3, j.wy + Math.sin(fa) * 3); ctx.rotate(fa); ctx.scale(.85, .85);
+      ctx.fillStyle = steel(0, -5, 0, 5); ctx.beginPath(); ctx.moveTo(0, -4.6); ctx.lineTo(9, -4.2); ctx.lineTo(10, 4); ctx.lineTo(0, 4.6); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = 'rgba(8,10,16,.85)'; ctx.lineWidth = .6; ctx.stroke();
+      ctx.lineCap = 'round';
+      for (var f = 0; f < 4; f++) {
+        var fy = -3.4 + f * 2.3, L = (7 - f * .6) * (1 - grip * .4), c = grip * 1.3;
+        var x1 = 9.6 + Math.cos(c * .5) * L * .5, y1 = fy + Math.sin(c * .5) * L * .5, x2 = x1 + Math.cos(c) * L * .5, y2 = y1 + Math.sin(c) * L * .5;
+        ctx.strokeStyle = '#151a24'; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(9.4, fy); ctx.lineTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        ctx.strokeStyle = '#a9b4c6'; ctx.lineWidth = 1.5; ctx.stroke();
+      }
+      ctx.strokeStyle = '#151a24'; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(3, 4.4); ctx.lineTo(7.5, 7.4 - grip * 2); ctx.stroke();
+      ctx.strokeStyle = '#a9b4c6'; ctx.lineWidth = 1.6; ctx.stroke();
+      ctx.restore();
+    }
+    if (fistA > 0) {
+      ctx.save(); ctx.globalAlpha *= fistA; ctx.translate(gx, gy); ctx.rotate(rot);
+      ctx.fillStyle = steel(-10, -6, -10, 6); ctx.beginPath(); ctx.moveTo(-6.5, -7.2); ctx.lineTo(-10.5, -5.4); ctx.lineTo(-10.5, 5.4); ctx.lineTo(-6.5, 7.2); ctx.closePath(); ctx.fill();
+      for (var b = 0; b < 4; b++) {
+        var y = -6.8 + b * 3.4;
+        ctx.fillStyle = steel(-6.5, y, 7, y + 3.2);
+        ctx.beginPath(); ctx.moveTo(-6.5, y); ctx.lineTo(5.5, y); ctx.quadraticCurveTo(7.4, y + 1.6, 5.5, y + 3.2); ctx.lineTo(-6.5, y + 3.2); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = 'rgba(8,10,16,.85)'; ctx.lineWidth = .5; ctx.stroke();
+      }
+      ctx.fillStyle = goldGrad(-7, 7); ctx.fillRect(-7.4, -7.2, 1.4, 14.4);
+      ctx.fillStyle = steel(-6, -10, -6, -7); ctx.beginPath(); ctx.moveTo(-7, -9.6); ctx.lineTo(2.5, -9.4); ctx.quadraticCurveTo(4, -8.4, 2.5, -7.2); ctx.lineTo(-7, -7.2); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = 'rgba(8,10,16,.85)'; ctx.lineWidth = .5; ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  function boatGroup(fn) { ctx.save(); ctx.translate(bx0, by0); ctx.scale(BS, BS); ctx.translate(-bx0, -by0); fn(); ctx.restore(); }
+  var bx0 = 0, by0 = 0;
+  var ripples = [], drops = [], lastRipple = -9, lastWake = -9, splashed = false;
+  function addRipple(x, y, max, dur, a) { ripples.push({ x: x, y: y, t0: T, max: max, dur: dur, a: a }); }
+  var T = 0;
+
+  function frame(t, dt) {
+    T = t;
+    var c = cam(t), z = Math.max(1, c[2] * af), W2 = cv.width, H2 = cv.height;
+    var rise = ease(seg(t, 2.2, 5.4)), lift = ease(seg(t, 12.9, 14.4));
+    var gx = SX - lift * 14 + Math.sin(t * .9) * .4 * (1 - lift), gy = 573 + (1 - rise) * 120 - lift * 80, rot = -.1 * lift + Math.sin(t * .9) * .004;
+    var kb = 1 - Math.pow(1 - seg(t, 5.6, 10.6), 3), bx = lerp(-460, 760, kb), by = 655 + Math.sin(t * 1.6), brot = Math.sin(t * 1.1) * .012;
+    var moving = t > 5.6 && t < 10.6 ? 3 * Math.pow(1 - seg(t, 5.6, 10.6), 2) : 0;
+    bx0 = bx; by0 = by;
+    var kx = bx + 90 * BS, ky = by, kr = 57 * ease(seg(t, 12.75, 14.4));
+    var fogA = 1 - .6 * sm(seg(t, 10, 11.8)) + .6 * sm(seg(t, 14.6, 16.6));
+    var vort = (1 - sm(seg(t, 4.6, 8.5)));
+
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.fillStyle = '#04070f'; ctx.fillRect(0, 0, W2, H2);
+    var s = setCam(c[0], c[1], z, 1), hy = H2 / 2 + (HORIZON - c[1]) * s;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    if (hy > 0) {
+      var sk = ctx.createLinearGradient(0, hy - 900 * s * .55, 0, hy);
+      sk.addColorStop(0, '#04070f'); sk.addColorStop(.6, '#0e1c38'); sk.addColorStop(1, '#2c4268');
+      ctx.fillStyle = sk; ctx.fillRect(0, 0, W2, Math.min(H2, hy + 2));
+    }
+    // stars and moon drift slower than the lake (parallax)
+    setCam(c[0], c[1], z, .15);
+    stars.forEach(function (p) { ctx.fillStyle = 'rgba(230,236,255,' + (.35 + .35 * Math.sin(t * 1.7 + p.ph)) + ')'; ctx.fillRect(p.x, p.y, p.s, p.s); });
+    var mg = ctx.createRadialGradient(1250, 190, 10, 1250, 190, 220); mg.addColorStop(0, 'rgba(255,248,225,.55)'); mg.addColorStop(.25, 'rgba(190,210,255,.18)'); mg.addColorStop(1, 'rgba(120,150,210,0)');
+    ctx.fillStyle = mg; ctx.fillRect(1000, -60, 500, 500);
+    ctx.fillStyle = '#fbf3dc'; ctx.beginPath(); ctx.arc(1250, 190, 30, 0, 6.283); ctx.fill();
+    ctx.fillStyle = 'rgba(180,170,150,.25)'; ctx.beginPath(); ctx.arc(1242, 184, 7, 0, 6.283); ctx.arc(1261, 199, 5, 0, 6.283); ctx.fill();
+
+    setCam(c[0], c[1], z, 1);
+    var lw = 1.3 / (s / dpr);
+    // far ridge, Avalon headland, low hill
+    ctx.fillStyle = '#17263f'; ctx.beginPath(); ctx.moveTo(-800, HORIZON + 1);
+    for (var x = -800; x <= 2400; x += 20) ctx.lineTo(x, HORIZON - 16 - 20 * Math.sin(x * .004 + 1) * Math.sin(x * .004 + 1) - 10 * Math.sin(x * .011) - 4 * Math.sin(x * .031));
+    ctx.lineTo(2400, HORIZON + 1); ctx.fill();
+    ctx.fillStyle = '#0a1324'; ctx.beginPath(); ctx.moveTo(-800, HORIZON + 1);
+    for (x = -800; x <= 600; x += 6) { var hk = sm((600 - x) / 420); ctx.lineTo(x, HORIZON - hk * 62 - hk * 12 * Math.abs(Math.sin(x * .11)) - hk * 6 * Math.abs(Math.sin(x * .37))); }
+    ctx.lineTo(600, HORIZON + 1); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(1350, HORIZON + 1);
+    for (x = 1350; x <= 2400; x += 10) ctx.lineTo(x, HORIZON - 26 * sm((x - 1350) / 500) - 3 * Math.sin(x * .05));
+    ctx.lineTo(2400, HORIZON + 1); ctx.fill();
+    var wg = ctx.createLinearGradient(0, HORIZON, 0, 960); wg.addColorStop(0, '#2a3f60'); wg.addColorStop(.35, '#13223b'); wg.addColorStop(1, '#060c17');
+    ctx.fillStyle = wg; ctx.fillRect(-2000, HORIZON, 5600, 1400);
+    var mb = ctx.createLinearGradient(0, HORIZON - 40, 0, HORIZON + 40); mb.addColorStop(0, 'rgba(150,172,205,0)'); mb.addColorStop(.5, 'rgba(150,172,205,.22)'); mb.addColorStop(1, 'rgba(150,172,205,0)');
+    ctx.fillStyle = mb; ctx.fillRect(-2000, HORIZON - 40, 5600, 80);
+    ctx.lineWidth = lw * 1.2;
+    shimmer.forEach(function (p) {
+      var a = (.5 + .5 * Math.sin(t * 2.1 + p.ph)) * (p.moon ? .7 : .22), xo = Math.sin(t * .6 + p.ph) * p.len * .3;
+      ctx.strokeStyle = p.moon ? 'rgba(255,244,214,' + a + ')' : 'rgba(170,195,230,' + a + ')';
+      ctx.beginPath(); ctx.moveTo(p.x + xo, p.y); ctx.lineTo(p.x + xo + p.len, p.y); ctx.stroke();
+    });
+    // light under the water where the sword rises
+    var glowA = .15 * sm(seg(t, 1, 4)) + .12 * rise + .18 * lift;
+    var ug = ctx.createRadialGradient(SX, SWY, 2, SX, SWY, 160); ug.addColorStop(0, 'rgba(150,200,255,' + glowA + ')'); ug.addColorStop(1, 'rgba(150,200,255,0)');
+    ctx.save(); ctx.translate(SX, SWY); ctx.scale(1, .3); ctx.translate(-SX, -SWY); ctx.fillStyle = ug; ctx.fillRect(SX - 170, SWY - 170, 340, 340); ctx.restore();
+    if (vort > 0) {
+      ctx.save(); ctx.translate(SX, SWY); ctx.scale(1, .26);
+      for (var v = 0; v < 80; v++) {
+        var rr = 12 + (v / 80) * 290, ang = v * 2.399 + t * (2.4 * 40 / (rr + 30)) * (1 + .6 * (1 - rise));
+        ctx.strokeStyle = 'rgba(190,212,240,' + (.42 * (1 - rr / 310) * vort) + ')'; ctx.lineWidth = Math.max(lw * 3, 3);
+        ctx.beginPath(); ctx.arc(0, 0, rr, ang, ang + .5 + rr / 380); ctx.stroke();
+      }
+      var dc = ctx.createRadialGradient(0, 0, 0, 0, 0, 60); dc.addColorStop(0, 'rgba(2,6,14,' + .6 * vort + ')'); dc.addColorStop(1, 'rgba(2,6,14,0)');
+      ctx.fillStyle = dc; ctx.fillRect(-60, -60, 120, 120);
+      ctx.restore();
+    }
+    function drawFog(layer) {
+      fog.forEach(function (p) {
+        var x, y, w;
+        if (p.k === 0) {
+          var a = p.ph + t * p.sp * (1 + vort), front = Math.sin(a) > 0;
+          if ((layer === 1) !== front) return;
+          x = SX + Math.cos(a) * p.rx; y = 630 + Math.sin(a) * p.rx * .22 + p.dy; w = p.w;
+        } else if (p.k === 1) {
+          if (layer !== 0) return;
+          x = ((p.x + p.vx * t + 400) % 2400) - 400; y = p.y; w = p.w;
+        } else return;
+        ctx.globalAlpha = clamp(p.a * fogA * .34, 0, 1); ctx.drawImage(p.img, x - w / 2, y - w * .3, w, w * .6);
+      });
+      ctx.globalAlpha = 1;
+    }
+    drawFog(0);
+
+    // the sword: underwater (dim), reflection, above water
+    ctx.save(); ctx.beginPath(); ctx.rect(-5000, SWY, 10000, 5000); ctx.clip();
+    ctx.globalAlpha = .2; drawSword(gx, gy, rot);
+    ctx.globalAlpha = .3; ctx.translate(0, 2 * SWY); ctx.scale(1, -1); drawSword(gx, gy, rot);
+    ctx.restore();
+    ctx.strokeStyle = 'rgba(14,24,44,.55)'; ctx.lineWidth = lw * 1.4;
+    for (var q = 0; q < 9; q++) { var ly = SWY + 3 + q * 6 + Math.sin(t * 3 + q); ctx.beginPath(); ctx.moveTo(gx - 22, ly); ctx.lineTo(gx + 22, ly); ctx.stroke(); }
+    ctx.save(); ctx.beginPath(); ctx.rect(-5000, -5000, 10000, 5000 + SWY); ctx.clip();
+    var sgA = .15 + .25 * rise + .35 * lift + .4 * Math.sin(Math.PI * seg(t, 14.1, 15.4));
+    var sgl = ctx.createRadialGradient(gx, gy + 20, 2, gx, gy + 20, 80); sgl.addColorStop(0, 'rgba(180,215,255,' + sgA + ')'); sgl.addColorStop(1, 'rgba(180,215,255,0)');
+    ctx.fillStyle = sgl; ctx.fillRect(gx - 80, gy - 60, 160, 160);
+    drawSword(gx, gy, rot);
+    ctx.restore();
+    if (gy - 21 < SWY && gy + BL > SWY) { ctx.fillStyle = 'rgba(225,238,255,.55)'; ctx.beginPath(); ctx.ellipse(gx - Math.sin(rot) * (SWY - gy), SWY, 6.5, 1.5, 0, 0, 6.283); ctx.fill(); }
+
+    // ripples and wake
+    if (t > 3 && t < 14.8 && t - lastRipple > .85 && gy - 21 < SWY) { addRipple(gx, SWY, 46, 3.2, .45); lastRipple = t; }
+    if (moving > .15 && t - lastWake > .38) { addRipple(bx - 108 * BS, by + 3, 90, 3, .35 * moving); lastWake = t; }
+    ripples = ripples.filter(function (r) { return t - r.t0 < r.dur; });
+    ripples.forEach(function (r) {
+      var k = (t - r.t0) / r.dur, rx = 3 + k * r.max;
+      ctx.strokeStyle = 'rgba(200,220,245,' + r.a * (1 - k) + ')'; ctx.lineWidth = lw * 1.3;
+      ctx.beginPath(); ctx.ellipse(r.x, r.y, rx, rx * .24, 0, 0, 6.283); ctx.stroke();
+    });
+
+    // boat reflection, boat, knight, arm
+    ctx.save(); ctx.beginPath(); ctx.rect(-5000, by, 10000, 5000); ctx.clip();
+    ctx.globalAlpha = .28; ctx.translate(0, 2 * by); ctx.scale(1, -1); boatGroup(function () { drawHull(bx, by, -brot); drawKnight(bx + 90, by, kr / BS); });
+    ctx.restore();
+    if (moving > .05) {
+      ctx.strokeStyle = 'rgba(200,220,245,' + .35 * moving + ')'; ctx.lineWidth = lw * 1.4;
+      ctx.beginPath(); ctx.moveTo(bx + 180, by + 4); ctx.quadraticCurveTo(bx, by + 16, bx - 260, by + 34); ctx.moveTo(bx + 165, by + 2); ctx.quadraticCurveTo(bx, by - 3, bx - 260, by - 9); ctx.stroke();
+    }
+    boatGroup(function () { drawHullBack(bx, by, brot); drawKnight(bx + 90, by, kr / BS); drawHull(bx, by, brot); });
+    var reach = ease(seg(t, 10.9, 12.15)), grip = sm(seg(t, 12.1, 12.7));
+    var wtx = gx + Math.cos(rot) * -9 - Math.sin(rot) * 2, wty = gy + Math.sin(rot) * -9 + Math.cos(rot) * 2;
+    var sx = kx + 5 * BS, sy = ky - 45 * BS - kr;
+    var tx = lerp(kx + 36, wtx, reach), ty = lerp(ky - 24, wty, reach) - Math.sin(Math.PI * reach) * 14;
+    drawArm(sx, sy, tx, ty, grip, gx, gy, rot);
+
+    // splash and drips once the blade comes up
+    if (t >= 12.95 && !splashed) {
+      splashed = true;
+      for (var n = 0; n < 34; n++) drops.push({ x: gx + (R() - .5) * 6, y: SWY - 1, vx: (R() - .5) * 60, vy: -40 - R() * 90 });
+      addRipple(gx, SWY, 60, 2.6, .7); addRipple(gx, SWY, 90, 3.4, .45);
+    }
+    if (t < 12.95) splashed = false;
+    if (lift > .02 && t < 15.5 && dt > 0) {
+      var cnt = Math.round(dt * 45);
+      for (n = 0; n < cnt; n++) {
+        var ly2 = 15 + R() * (BL - 15), wx = gx - Math.sin(rot) * ly2 + (R() - .5) * 5, wy = gy + Math.cos(rot) * ly2;
+        if (wy < SWY - 2) drops.push({ x: wx, y: wy, vx: 0, vy: 8 });
+      }
+    }
+    ctx.fillStyle = 'rgba(225,238,255,.85)';
+    drops = drops.filter(function (d) {
+      d.vy += 260 * dt; d.x += d.vx * dt; d.y += d.vy * dt;
+      if (d.y > SWY && d.vy > 0) { if (R() < .25) addRipple(d.x, SWY, 14, 1.2, .4); return false; }
+      ctx.fillRect(d.x - .35, d.y - 1.3, .7, 2.6); return true;
+    });
+
+    drawFog(1);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    fog.forEach(function (p) {
+      if (p.k !== 2) return;
+      var w = W2 * .9, x = (((p.ph + t * .018) % 1) * 1.6 - .3) * W2;
+      ctx.globalAlpha = clamp(p.a * fogA * .16, 0, 1); ctx.drawImage(p.img, x - w / 2, p.y * H2 - w * .3, w, w * .6);
+    });
+    ctx.globalAlpha = 1;
+
+    // the glint on the blade
+    var gk = seg(t, 14.2, 15.2);
+    if (gk > 0 && gk < 1) {
+      var amp = Math.sin(Math.PI * gk), m = s, ox2 = W2 / 2 - c[0] * m, oy2 = H2 / 2 - c[1] * m;
+      var gpx = (gx - Math.sin(rot) * 38) * m + ox2, gpy = (gy + Math.cos(rot) * 38) * m + oy2, L2 = Math.min(W2, H2) * .22 * amp;
+      var fl = ctx.createRadialGradient(gpx, gpy, 0, gpx, gpy, L2); fl.addColorStop(0, 'rgba(255,255,255,' + .9 * amp + ')'); fl.addColorStop(.2, 'rgba(200,225,255,' + .35 * amp + ')'); fl.addColorStop(1, 'rgba(200,225,255,0)');
+      ctx.fillStyle = fl; ctx.fillRect(gpx - L2, gpy - L2, L2 * 2, L2 * 2);
+      ctx.save(); ctx.translate(gpx, gpy); ctx.rotate(t * .6);
+      ctx.strokeStyle = 'rgba(255,255,255,' + amp + ')'; ctx.lineCap = 'round';
+      for (var sp = 0; sp < 4; sp++) { ctx.rotate(Math.PI / 2); ctx.lineWidth = 2.2 * dpr; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(L2 * (sp % 2 ? .55 : 1), 0); ctx.stroke(); }
+      ctx.restore();
+      ctx.fillStyle = 'rgba(220,235,255,' + .14 * amp + ')'; ctx.fillRect(0, 0, W2, H2);
+    }
+    ctx.fillStyle = vign; ctx.fillRect(0, 0, W2, H2);
+    var fadeIn = 1 - sm(seg(t, 0, 1.6));
+    if (fadeIn > 0) { ctx.fillStyle = 'rgba(3,6,13,' + fadeIn + ')'; ctx.fillRect(0, 0, W2, H2); }
+  }
+
+  var raf = 0, t0 = 0, last = 0, running = false, titled = false, endTimer = 0;
+  function tick(now) {
+    if (!running) return;
+    if (!t0) t0 = now;
+    var t = (now - t0) / 1000, dt = Math.min(.05, t - last); last = t;
+    frame(Math.min(t, DUR), dt);
+    if (t > 14.8 && !titled) { titled = true; root.classList.add('xcal-titled'); }
+    if (t >= DUR) { finish(false); return; }
+    raf = requestAnimationFrame(tick);
+  }
+  function finish(fast) {
+    if (!running) return;
+    running = false; cancelAnimationFrame(raf);
+    root.classList.add('xcal-out'); if (fast) root.classList.add('xcal-fast');
+    clearTimeout(endTimer);
+    endTimer = setTimeout(function () {
+      root.hidden = true; root.classList.remove('xcal-out', 'xcal-fast', 'xcal-titled');
+      document.documentElement.classList.remove('xcal-lock');
+    }, fast ? 550 : 1300);
+  }
+  function play() {
+    clearTimeout(endTimer);
+    root.hidden = false; root.classList.remove('xcal-out', 'xcal-fast', 'xcal-titled');
+    document.documentElement.classList.add('xcal-lock');
+    resize(); ripples = []; drops = []; lastRipple = lastWake = -9; splashed = false;
+    titled = false; t0 = 0; last = 0; running = true;
+    try { skipBtn.focus({ preventScroll: true }); } catch (e) { }
+    if (reduce) {
+      frame(15.4, 0); root.classList.add('xcal-titled');
+      endTimer = setTimeout(function () { finish(false); }, 2600);
+      return;
+    }
+    raf = requestAnimationFrame(tick);
+  }
+  skipBtn.addEventListener('click', function () { finish(true); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && running) finish(true); });
+  window.addEventListener('resize', function () { if (root.hidden) return; resize(); if (!running && T) frame(T, 0); });
+  window.xcalIntro = { play: play };
+
+  if (freeze !== undefined) {
+    // Preview a single frame: page.html#xcal-t=12.5
+    resize(); document.documentElement.classList.add('xcal-lock');
+    var ft = parseFloat(freeze), st = Math.max(0, ft - 3);
+    for (var pt = st; pt < ft; pt += 1 / 30) frame(pt, 1 / 30);
+    frame(ft, 1 / 30);
+    if (ft > 14.8) root.classList.add('xcal-titled');
+    return;
+  }
+  play();
+})();
+</script>
+
 <canvas id="confettiCanvas"></canvas>
 <button class="back-to-top" id="backToTop" type="button">📖 Back to Top</button>
 <span id="pageTop" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:1px;"></span>
@@ -1119,26 +1617,27 @@ body.greenwood .writers-room .activity-num { background: #8E1E1E !important; }
     </div>
   </div>
 
-  <div class="activity bl-gold">
-    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">2</div><div><div class="activity-title">🪶 Poetry Corner</div><div class="activity-sub">Listen, highlight the poem, then read it aloud yourself.</div></div></div>
+  <div class="activity pc-clean bl-gold">
+    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">2</div><div><div class="activity-title">🪶 Poetry Corner</div></div></div>
     <div class="activity-body">
       <p>Here is the next passage from the poem in Lesson 1. Bellicent, Arthur&rsquo;s sister, is telling what she saw at his crowning.</p>
-      <div class="poet-reader" id="poetReader">
-        <img class="poet-photo" data-img="tennyson" alt="Photograph of the poet Alfred, Lord Tennyson, in profile, holding a book">
-        <div class="poet-info">
-          <div class="poet-name">Alfred, Lord Tennyson <span>(1809&ndash;1892)</span></div>
+      <div class="poem-card" id="poemCard" data-practice="Highlight the two lines written on the blade">
+        <div class="pc-head">
+          <img class="poet-photo" data-img="tennyson" alt="Photograph of the poet Alfred, Lord Tennyson, in profile, holding a book">
+          <div>
+            <div class="poem-title">The Coming of Arthur</div>
+            <div class="poem-author">Alfred, Lord Tennyson (1809&ndash;1892) &middot; 1869 &middot; the passage on Excalibur</div>
+          </div>
+        </div>
+        <div class="poet-reader" id="poetReader">
           <div class="poet-controls">
             <button class="poet-play" id="poetPlay" type="button">&#9654; Listen to the poem</button>
             <div class="poet-bar"><div class="poet-bar-fill" id="poetBarFill"></div></div>
             <span class="poet-time" id="poetTime">0:47</span>
+            <span class="poet-ai">AI voice</span>
           </div>
-          <div class="poet-note">AI voice reading, not a recording of Tennyson. Photograph: Julia Margaret Cameron, 1865, public domain (<a href="https://commons.wikimedia.org/wiki/File:Alfred_Tennyson_with_book,_by_Julia_Margaret_Cameron.jpg" target="_blank" rel="noopener">source</a>).</div>
         </div>
-      </div>
-      <div class="poem-card" id="poemCard" data-practice="Highlight the two lines written on the blade">
-        <div class="hl-prompt">🖍️ <strong>Highlighter:</strong> the blade carries writing on both sides. Highlight the two lines that quote it.</div>
-        <div class="poem-title">The Coming of Arthur</div>
-        <div class="poem-author">Alfred, Lord Tennyson (1869) &middot; the passage on Excalibur</div>
+        <div class="hl-prompt"><span class="hl-tool">🖍️ Highlighter</span><span class="hl-do">The blade carries writing on both sides. Highlight the two lines that quote it.</span></div>
         <div class="poem-text">“There likewise I beheld Excalibur
 Before him at his crowning borne, the sword
 That rose from out the bosom of the lake,
@@ -1156,6 +1655,7 @@ Is yet far-off.’  So this great brand the king
 Took, and by this will beat his foemen down.”</div>
         <div class="hl-fb" role="status" aria-live="polite"></div>
         <div class="poem-gloss"><strong>bosom:</strong> the middle, here the surface &middot; <strong>elfin Urim:</strong> fairy gems &middot; <strong>graven:</strong> carved &middot; <strong>ye:</strong> you, more than one &middot; <strong>brand:</strong> sword &middot; <strong>foemen:</strong> enemies</div>
+        <div class="poet-credit">Photograph: Julia Margaret Cameron, 1865, public domain (<a href="https://commons.wikimedia.org/wiki/File:Alfred_Tennyson_with_book,_by_Julia_Margaret_Cameron.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>)</div>
       </div>
       <div class="your-turn">
         <div class="your-turn-label">🎙️ Your turn</div>
@@ -1230,10 +1730,12 @@ Took, and by this will beat his foemen down.”</div>
           <div class="lore-card" data-key="q1">
             <div class="socratic-label">⏸️ Pause at the well in the forest</div>
             <p class="socratic-q">Merlin warns Arthur that he rides toward his death in his pride, and Arthur rides on. What happens to his sword, and what does he refuse to do?</p>
+            <div class="pause-note"><textarea class="journal-box" id="pause1" rows="2" data-label="Pause at the well in the forest" placeholder="Your answer, in a sentence or two." oninput="autoSave(this)"></textarea></div>
           </div>
           <div class="lore-card" data-key="q2">
             <div class="socratic-label">⏸️ Pause at the lake</div>
             <p class="socratic-q">Merlin asks Arthur which he likes better, the sword or the scabbard. What does Arthur say, and what does Merlin think is worth more?</p>
+            <div class="pause-note"><textarea class="journal-box" id="pause2" rows="2" data-label="Pause at the lake" placeholder="Your answer, in a sentence or two." oninput="autoSave(this)"></textarea></div>
           </div>
         </div>
         <button class="ll-showall" type="button">&#128220; Show everything</button>
@@ -1438,14 +1940,14 @@ Took, and by this will beat his foemen down.”</div>
 </div>
 
 <div class="footer">
-  <div class="footer-main"><span>Optima Academy Online</span> · 6th Grade ELA · King Arthur · Week 1</div>
+  <div class="footer-main"><span>Optima Academy Online</span> · 6th Grade ELA · Module 3 · Week 1</div>
   <div class="footer-sub"><em>King Arthur and His Knights of the Round Table</em> · The Two Swords · Excalibur and the Lady of the Lake</div>
   <div class="footer-standards">FL: ELA.6.R.1.1, ELA.6.V.1.3, ELA.6.C.1.2 · TX: 6.7(B), 6.2(B), 6.11(A)</div>
   <div class="footer-copy">Academic Design and Curriculum (AcDC) · © Optima Academy Online · An Education Experience Company</div>
 </div>
 
 </div>
-<script type="application/json" id="page-config">{"week": 1, "weekKey": "ela6-m3-w1", "lesson": 2, "lessons": [{"n": 1, "title": "The Sword in the Stone", "href": "w1-lesson1-sword-in-the-stone.html", "expect": 11}, {"n": 2, "title": "Excalibur and the Lady of the Lake", "href": "w1-lesson2-excalibur.html", "expect": 4}, {"n": 3, "title": "The Writer's Bench", "href": "w1-lesson3-writers-bench.html", "expect": 11}, {"n": 4, "title": "Fit to Be King?", "href": "w1-lesson4-fit-to-be-king.html", "expect": 5}], "logTitle": "6TH GRADE ELA · MODULE 3 · WEEK 1 · EXCALIBUR AND THE LADY OF THE LAKE"}</script>
+<script type="application/json" id="page-config">{"week": 1, "weekKey": "ela6-m3-w1", "lesson": 2, "lessons": [{"n": 1, "title": "The Sword in the Stone", "href": "w1-lesson1-sword-in-the-stone.html", "expect": 13}, {"n": 2, "title": "Excalibur and the Lady of the Lake", "href": "w1-lesson2-excalibur.html", "expect": 6}, {"n": 3, "title": "The Writer's Bench", "href": "w1-lesson3-writers-bench.html", "expect": 11}, {"n": 4, "title": "Fit to Be King?", "href": "w1-lesson4-fit-to-be-king.html", "expect": 5}], "logTitle": "6TH GRADE ELA · MODULE 3 · WEEK 1 · EXCALIBUR AND THE LADY OF THE LAKE"}</script>
 <script>
 (function () {
     "use strict";
@@ -1614,7 +2116,7 @@ Took, and by this will beat his foemen down.”</div>
 </script>
 <script>
 /* Optima ELA 6 · Module 3 Week 1 pilot (from the Module 4 pilot) · shared lesson engines.
-   Page config comes from <script type="application/json" id="page-config">:
+   Page config comes from \x3cscript type="application/json" id="page-config">:
    { "week": 2, "weekKey": "ela6-m4-w2", "lesson": 1, "lessons": [ { "n", "title", "href", "expect" } ] }
    Every saved value lives under weekKey + "-L" + lesson + "-" so the last lesson of the week
    can read the other two (same site = same browser storage). */
@@ -2064,13 +2566,13 @@ function statusTableHtml(list){
 }
 function openPrint(title, heading, body){
   var nm = (STORE.rawGet(CFG.weekKey + '-name') || '').trim();
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(title) + '</title><style>' +
+  var html = '<!DOCTYPE html>\x3chtml><head><meta charset="UTF-8"><title>' + esc(title) + '</title>\x3cstyle>' +
     'body{font-family:Nunito,Segoe UI,Arial,sans-serif;color:#0E1C42;padding:28px 40px;max-width:760px;margin:0 auto;}' +
     'h1{font-size:20px;margin:0 0 2px;} .sub{font-size:13px;color:#7A88A8;margin-bottom:18px;}' +
     'h2{font-size:17px;margin:26px 0 6px;padding-top:10px;border-top:2px solid #E2E8F4;} h3{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:#67308F;margin:14px 0 4px;}' +
     '.q{font-size:13px;font-weight:700;margin-top:10px;} .a{font-size:14px;line-height:1.6;white-space:pre-wrap;margin:2px 0 0 0;}' +
     '.missing{color:#A3312B;font-style:italic;} table.st{border-collapse:collapse;font-size:13px;margin:4px 0 8px;} table.st td{padding:3px 10px 3px 0;}' +
-    '</style></head><body><h1>' + esc(heading) + '</h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + 'Optima Academy Online · 6th Grade ELA · King Arthur · Week ' + CFG.week + '</div>' + body + '<\/body><\/html>';
+    '<\/style></head>\x3cbody><h1>' + esc(heading) + '</h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + 'Optima Academy Online · 6th Grade ELA · King Arthur · Week ' + CFG.week + '</div>' + body + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { var n = document.getElementById('gatheredCopied'); if (n) { n.textContent = 'The PDF window was blocked. Allow pop-ups for this page, or use Copy.'; n.style.color = '#A3312B'; n.classList.add('show'); } return; }
   win.document.write(html); win.document.close();
@@ -2278,7 +2780,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
 <script>
 /* Lesson 2 (King Arthur): Camelot skin, Professor Lovelore's narrated lessons, the poem read-along + highlighter, the read-first gate, Two Swords, resets.
-   Shared players are copied from the earlier pilot Lesson 2 script. Images and narrations come from <script type="application/json" id="l2-assets">. */
+   Shared players are copied from the earlier pilot Lesson 2 script. Images and narrations come from \x3cscript type="application/json" id="l2-assets">. */
 var L2A = (function(){ try { return JSON.parse(document.getElementById('l2-assets').textContent); } catch(e){ return { img: {} }; } })();
 function l2src(k){ return (L2A.img[k] || {}).src || ''; }
 function l2markDone(el){ if (el && el.dataset.done !== '1') { el.dataset.done = '1'; gatherAnswers(); } }
@@ -2403,11 +2905,29 @@ function wrapPoem(card){
   }).join('\n');
 }
 
+/* Poetry Corner prompt: keeps the two-part layout (tool label, then the instruction) whenever the step text changes. */
+(function pcPromptLayout(){
+  var desc = Object.getOwnPropertyDescriptor(Element.prototype, 'innerHTML');
+  function cap(t){ return t.replace(/^([^A-Za-z<&]*)([a-z])/, function(m, a, b){ return a + b.toUpperCase(); }); }
+  function lay(h){
+    var m = /^\s*(\S+)\s*<strong>([\s\S]*?)<\/strong>\s*([\s\S]*)$/.exec(h);
+    if (!m) return h;
+    var tool = m[1].charCodeAt(0) === 0xD83D && m[1].charCodeAt(1) === 0xDD8D ? 'Highlighter' : 'Pen';
+    var label = m[2].replace(/[:.\s]+$/, ''), st = /^Step (\d+)$/.exec(label);
+    if (st) label = tool + ', step ' + st[1];
+    return '<span class="hl-tool">' + m[1] + ' ' + label + '</span><span class="hl-do">' + cap(m[3]) + '</span>';
+  }
+  ['penPrompt', 'hlPrompt'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (!el || !el.classList.contains('hl-prompt')) return;
+    Object.defineProperty(el, 'innerHTML', { configurable: true, get: function(){ return desc.get.call(this); }, set: function(h){ desc.set.call(this, lay(String(h))); } });
+  });
+})();
 (function initPoetReader(){
   var box = document.getElementById('poetReader'), R = L2A.reading || {};
   if (!box) return;
   if (!R.audio) { box.style.display = 'none'; return; }
-  var card = box.nextElementSibling;
+  var card = document.getElementById('poemCard');
   wrapPoem(card);
   var spans = card.querySelectorAll('.pw');
   function clear(){ spans.forEach(function(sp){ sp.classList.remove('hl', 'said'); }); card.classList.remove('reading'); }
@@ -2642,7 +3162,7 @@ function eyesLog(){
   clearTimeout(eyesLog._t); eyesLog._t = setTimeout(function(){ gatherAnswers(); renderStatus(); }, 200);
 }
 function eyesPrint(){
-  var h = '<style>.sc{position:relative;width:100%;aspect-ratio:16/8;background:#E9DCC0;border-top:10px solid #B5502E;border-bottom:10px solid #2F4A6B;margin:0 0 6px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}' +
+  var h = '\x3cstyle>.sc{position:relative;width:100%;aspect-ratio:16/8;background:#E9DCC0;border-top:10px solid #B5502E;border-bottom:10px solid #2F4A6B;margin:0 0 6px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}' +
     '.sc.rd{background:#3A2E1C;border-top-color:#C7922C}.sc.rd .cap,.sc.rd .t{color:#F6E7C1}' +
     '.pair{page-break-inside:avoid;margin:0 0 18px}' +
     '.cap{position:absolute;top:6px;left:0;right:0;text-align:center;font-family:Georgia,serif;font-variant:small-caps;font-size:17px;color:#3A2A14}' +
@@ -2650,7 +3170,7 @@ function eyesPrint(){
     '.b{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);min-width:90px;max-width:200px;background:#FFFDF6;border:2px solid #5B4520;border-radius:12px;padding:4px 8px;font-family:Georgia,serif;font-size:12px;text-align:center}' +
     '.b.s{background:#FFF3C4;border-style:dashed;border-color:#C7922C;font-style:italic}' +
     '.t{position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);font-family:Georgia,serif;font-variant:small-caps;font-size:11px;white-space:nowrap}' +
-    '.ev{font-size:12px;color:#3A4A6B;margin:0 0 4px;font-weight:700}.lab{font-size:11px;font-weight:700;color:#8A6D3B;margin:2px 0}</style>';
+    '.ev{font-size:12px;color:#3A4A6B;margin:0 0 4px;font-weight:700}.lab{font-size:11px;font-weight:700;color:#8A6D3B;margin:2px 0}<\/style>';
   var k = 680 / 760;
   EYES.data.scenes.forEach(function(S, i){
     var ev = EYES_EVENTS.filter(function(e){ return e.id === S.ev; })[0];

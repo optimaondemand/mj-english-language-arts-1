@@ -578,6 +578,22 @@ table.tbl td strong { color: var(--ink); }
 .lesson-banner-cap { position: absolute; left: 22px; right: 22px; bottom: 10px; z-index: 1; color: #F3EBD8; font-family: 'Lora', Georgia, serif; font-size: 16px; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
 .lesson-banner-cap small { display: block; font-family: 'Nunito', sans-serif; font-size: 11px; opacity: .9; }
 @media (max-width: 560px) { .lesson-banner { height: 120px; } }
+/* Poetry Corner clean layout (2026-10-28): no boxes or rules; title, source line, player, then a crisp two-part task */
+.pc-clean .poem-card, .pc-clean .poem-card.solved { background: none; border: 0; box-shadow: none; padding: 0; margin-bottom: 18px; }
+.pc-clean .poem-title { font-size: 24px; line-height: 1.25; }
+.pc-clean .poem-author, .pc-clean .poem-credit { margin: 2px 0 10px; }
+.pc-clean .poet-reader { display: block; background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 18px; }
+.pc-clean .poet-ai { font-size: 12px; color: var(--mute); white-space: nowrap; }
+.pc-clean .hl-prompt { background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 14px; }
+.pc-clean .hl-tool { display: block; font-size: 13px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+.pc-clean .hl-do { display: block; font-size: 19px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.pc-clean .hl-do::first-letter { text-transform: uppercase; }
+.pc-clean .poem-gloss { border-top: 0; padding-top: 0; margin-top: 14px; }
+.pc-clean .your-turn { background: none; border: 0; border-radius: 0; padding: 0; margin: 22px 0 6px; }
+.pc-clean .pc-head { display: flex; gap: 14px; align-items: center; margin-bottom: 10px; }
+.pc-clean .pc-head .poet-photo { width: 72px; height: 86px; flex: none; }
+.pc-clean .pc-head .poem-author { margin-bottom: 0; }
+.pc-clean .poet-credit { font-size: 11.5px; color: var(--mute); margin-top: 10px; }
 </style>
 
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Patrick+Hand&display=swap" rel="stylesheet">
@@ -914,6 +930,9 @@ body.greenwood .tab-panel { background-image: linear-gradient(180deg, rgba(176,1
 .tap-log-wrap textarea { border-radius: 0 0 10px 10px; min-height: 120px; }
 @media (max-width: 560px) { .yr-pages { grid-template-columns: 1fr; } .yr-deck { grid-template-columns: 1fr; } .yr-meter-top { font-size: 10.5px; } }
 .yr-act .score-chip, #penChip, #dolChip { white-space: nowrap; flex: none; }
+/* Workspace pass: a short saved box under each Pause card (page-local; the card text is untouched) */
+.lore-card .pause-note { margin-top: 10px; }
+.lore-card .pause-note .journal-box { min-height: 56px; margin-top: 0; background: #fff; }
 </style>
 
 </head>
@@ -1084,24 +1103,21 @@ body.greenwood .tab-panel { background-image: linear-gradient(180deg, rgba(176,1
     </div>
   </div>
 
-  <div class="activity bl-gold">
-    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div><div class="activity-title">🪶 Poetry Corner</div><div class="activity-sub">Listen, mark the poem with your pen, then read it aloud yourself.</div></div><span class="score-chip" id="penChip">0 / 8</span></div>
+  <div class="activity pc-clean bl-gold">
+    <div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div><div class="activity-title">🪶 Poetry Corner</div></div><span class="score-chip" id="penChip">0 / 8</span></div>
     <div class="activity-body">
-      <div class="poet-reader" id="poetReader">
-        <div class="poet-info">
-          <div class="poet-name">Jessie L. Weston <span>translator, 1912</span></div>
+      <div class="poem-card" id="poemCard" data-practice="Mark the seasons and holy days in the poem">
+        <div class="poem-title">The Year Turns</div>
+        <div class="poem-author">Jessie L. Weston, translator &middot; 1912 &middot; from <em>Sir Gawain and the Green Knight</em>, Book II</div>
+        <div class="poet-reader" id="poetReader">
           <div class="poet-controls">
             <button class="poet-play" id="poetPlay" type="button">&#9654; Listen to the poem</button>
             <div class="poet-bar"><div class="poet-bar-fill" id="poetBarFill"></div></div>
             <span class="poet-time" id="poetTime">0:50</span>
+            <span class="poet-ai">AI voice</span>
           </div>
-          <div class="poet-note">Jessie L. Weston, 1912 &middot; AI voice reading</div>
         </div>
-      </div>
-      <div class="poem-card" id="poemCard" data-practice="Mark the seasons and holy days in the poem">
-        <div class="hl-prompt">🖋️ <strong>Pen:</strong> tap every word that names a season or a holy day of the year.</div>
-        <div class="poem-title">The Year Turns</div>
-        <div class="poem-author">Jessie L. Weston (1912), from <em>Sir Gawain and the Green Knight</em>, Book II</div>
+        <div class="hl-prompt"><span class="hl-tool">🖋️ Pen</span><span class="hl-do">Tap every word that names a season or a holy day of the year.</span></div>
         <div class="poem-text">[Omitted: the opening lines of the stanza]
 Speedy, the year hath sped and cometh not again;
 Beginnings to their end do all unlike appear —
@@ -1198,10 +1214,12 @@ Of his dread venture's wage.</div>
           <div class="lore-card" data-key="q1">
             <div class="socratic-label">⏸️ Pause at the New Year&rsquo;s feast</div>
             <p class="socratic-q">Gawain rises and asks his uncle for a boon. What does he say he still has to prove?</p>
+            <div class="pause-note"><textarea class="journal-box" id="pause1" rows="2" data-label="Pause at the New Year&rsquo;s feast" placeholder="Your answer, in a sentence or two." oninput="autoSave(this)"></textarea></div>
           </div>
           <div class="lore-card" data-key="q2">
             <div class="socratic-label">⏸️ Pause at the castle, fourth evening</div>
             <p class="socratic-q">Gawain says he would rather keep his oath than be ruler of all the land. Why does that matter so much to him?</p>
+            <div class="pause-note"><textarea class="journal-box" id="pause2" rows="2" data-label="Pause at the castle, fourth evening" placeholder="Your answer, in a sentence or two." oninput="autoSave(this)"></textarea></div>
           </div>
         </div>
         <button class="ll-showall" type="button">&#128220; Show everything</button>
@@ -1454,14 +1472,14 @@ Of his dread venture's wage.</div>
 </div>
 <div class="pg-bird" id="pigeonBird" aria-hidden="true">&#128330;&#65039;</div>
 <div class="footer">
-  <div class="footer-main"><span>Optima Academy Online</span> · 6th Grade ELA · King Arthur · Week 2</div>
+  <div class="footer-main"><span>Optima Academy Online</span> · 6th Grade ELA · Module 3 · Week 2</div>
   <div class="footer-sub"><em>King Arthur and His Knights of the Round Table</em> · Sir Gawain and the Green Knight, part 1 · The Promise</div>
   <div class="footer-standards">FL: ELA.6.R.1.1, ELA.6.V.1.3, ELA.6.C.3.1, ELA.6.C.1.3 · TX: 6.7(D), 6.2(B), 6.11(C)</div>
   <div class="footer-copy">Academic Design and Curriculum (AcDC) · © Optima Academy Online · An Education Experience Company</div>
 </div>
 
 </div>
-<script type="application/json" id="page-config">{"week": 2, "weekKey": "ela6-m3-w2", "lesson": 1, "lessons": [{"n": 1, "title": "The Promise", "href": "w2-lesson1-the-promise.html", "expect": 9}, {"n": 2, "title": "The Green Lace", "href": "w2-lesson2-the-green-lace.html", "expect": 9}, {"n": 3, "title": "The Writer's Bench", "href": "w2-lesson3-writers-bench.html", "expect": 7}, {"n": 4, "title": "What the Castle Never Saw", "href": "w2-lesson4-what-the-castle-never-saw.html", "expect": 5}], "vocab": ["reverence", "boon", "oath", "tidings", "hospitality", "courtesy", "favor", "temptation", "covetousness", "penance"], "gloss": ["accord", "an", "baldric", "bare", "besought", "bethought-him", "beverage", "brand", "cheer", "chide", "covetous", "crabbed", "dame", "eke", "erst", "fitly", "forsooth", "forward", "gage", "gainst-my-gain", "gird", "hap", "jeopardy", "lent", "mould", "peradventure", "profit", "quoth", "saint-michael-s-moon", "severally", "shewed", "simplicity", "sleight", "snare", "solace", "spake", "suffered", "sware", "the-sage", "token", "twain", "untruth", "venture-s-wage", "virtue", "ween", "withal", "wreak", "wrought"], "logTitle": "6TH GRADE ELA · MODULE 3 · WEEK 2 · THE PROMISE"}</script>
+<script type="application/json" id="page-config">{"week": 2, "weekKey": "ela6-m3-w2", "lesson": 1, "lessons": [{"n": 1, "title": "The Promise", "href": "w2-lesson1-the-promise.html", "expect": 11}, {"n": 2, "title": "The Green Lace", "href": "w2-lesson2-the-green-lace.html", "expect": 11}, {"n": 3, "title": "The Writer's Bench", "href": "w2-lesson3-writers-bench.html", "expect": 7}, {"n": 4, "title": "What the Castle Never Saw", "href": "w2-lesson4-what-the-castle-never-saw.html", "expect": 5}], "vocab": ["reverence", "boon", "oath", "tidings", "hospitality", "courtesy", "favor", "temptation", "covetousness", "penance"], "gloss": ["accord", "an", "baldric", "bare", "besought", "bethought-him", "beverage", "brand", "cheer", "chide", "covetous", "crabbed", "dame", "eke", "erst", "fitly", "forsooth", "forward", "gage", "gainst-my-gain", "gird", "hap", "jeopardy", "lent", "mould", "peradventure", "profit", "quoth", "saint-michael-s-moon", "severally", "shewed", "simplicity", "sleight", "snare", "solace", "spake", "suffered", "sware", "the-sage", "token", "twain", "untruth", "venture-s-wage", "virtue", "ween", "withal", "wreak", "wrought"], "logTitle": "6TH GRADE ELA · MODULE 3 · WEEK 2 · THE PROMISE"}</script>
 <script>
 (function () {
     "use strict";
@@ -1630,7 +1648,7 @@ Of his dread venture's wage.</div>
 </script>
 <script>
 /* Optima ELA 6 · Module 3 King Arthur integrated weeks · shared lesson engines (week vocab/gloss lists come from page-config).
-   Page config comes from <script type="application/json" id="page-config">:
+   Page config comes from \x3cscript type="application/json" id="page-config">:
    { "week": 2, "weekKey": "ela6-m4-w2", "lesson": 1, "lessons": [ { "n", "title", "href", "expect" } ] }
    Every saved value lives under weekKey + "-L" + lesson + "-" so the last lesson of the week
    can read the other two (same site = same browser storage). */
@@ -2080,13 +2098,13 @@ function statusTableHtml(list){
 }
 function openPrint(title, heading, body){
   var nm = (STORE.rawGet(CFG.weekKey + '-name') || '').trim();
-  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' + esc(title) + '</title><style>' +
+  var html = '<!DOCTYPE html>\x3chtml><head><meta charset="UTF-8"><title>' + esc(title) + '</title>\x3cstyle>' +
     'body{font-family:Nunito,Segoe UI,Arial,sans-serif;color:#0E1C42;padding:28px 40px;max-width:760px;margin:0 auto;}' +
     'h1{font-size:20px;margin:0 0 2px;} .sub{font-size:13px;color:#7A88A8;margin-bottom:18px;}' +
     'h2{font-size:17px;margin:26px 0 6px;padding-top:10px;border-top:2px solid #E2E8F4;} h3{font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:#67308F;margin:14px 0 4px;}' +
     '.q{font-size:13px;font-weight:700;margin-top:10px;} .a{font-size:14px;line-height:1.6;white-space:pre-wrap;margin:2px 0 0 0;}' +
     '.missing{color:#A3312B;font-style:italic;} table.st{border-collapse:collapse;font-size:13px;margin:4px 0 8px;} table.st td{padding:3px 10px 3px 0;}' +
-    '</style></head><body><h1>' + esc(heading) + '</h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + 'Optima Academy Online · 6th Grade ELA · King Arthur · Week ' + CFG.week + '</div>' + body + '<\/body><\/html>';
+    '<\/style></head>\x3cbody><h1>' + esc(heading) + '</h1><div class="sub">' + (nm ? esc(nm) + ' · ' : '') + 'Optima Academy Online · 6th Grade ELA · King Arthur · Week ' + CFG.week + '</div>' + body + '<\/body><\/html>';
   var win = window.open('', '_blank');
   if (!win) { var n = document.getElementById('gatheredCopied'); if (n) { n.textContent = 'The PDF window was blocked. Allow pop-ups for this page, or use Copy.'; n.style.color = '#A3312B'; n.classList.add('show'); } return; }
   win.document.write(html); win.document.close();
@@ -2295,7 +2313,7 @@ document.addEventListener('DOMContentLoaded', function(){
 <script>
 /* Week 2 Lesson 1 only: Poetry Corner pen on words, Daily Oral Language taps, Gawain's Year (Book of Hours calendar).
    Shared players (narrator, lorePlayer, recorder, read gate, pigeon, resets) are copied from the Week 1 pilot L1.
-   Images and narrations come from <script type="application/json" id="l1-assets">. */
+   Images and narrations come from \x3cscript type="application/json" id="l1-assets">. */
 var L1A = (function(){ try { return JSON.parse(document.getElementById('l1-assets').textContent); } catch(e){ return { img: {} }; } })();
 function l1src(k){ return (L1A.img[k] || {}).src || ''; }
 document.querySelectorAll('img[data-img]').forEach(function(i){ i.src = l1src(i.dataset.img); if (!i.alt) i.alt = (L1A.img[i.dataset.img] || {}).alt || ''; });
@@ -2424,6 +2442,24 @@ function wrapPoem(card){
   }).join('\n');
 }
 function poemTimes(T, n){ T = T || []; return T.length > n ? T.slice(T.length - n) : T; }
+/* Poetry Corner prompt: keeps the two-part layout (tool label, then the instruction) whenever the step text changes. */
+(function pcPromptLayout(){
+  var desc = Object.getOwnPropertyDescriptor(Element.prototype, 'innerHTML');
+  function cap(t){ return t.replace(/^([^A-Za-z<&]*)([a-z])/, function(m, a, b){ return a + b.toUpperCase(); }); }
+  function lay(h){
+    var m = /^\s*(\S+)\s*<strong>([\s\S]*?)<\/strong>\s*([\s\S]*)$/.exec(h);
+    if (!m) return h;
+    var tool = m[1].charCodeAt(0) === 0xD83D && m[1].charCodeAt(1) === 0xDD8D ? 'Highlighter' : 'Pen';
+    var label = m[2].replace(/[:.\s]+$/, ''), st = /^Step (\d+)$/.exec(label);
+    if (st) label = tool + ', step ' + st[1];
+    return '<span class="hl-tool">' + m[1] + ' ' + label + '</span><span class="hl-do">' + cap(m[3]) + '</span>';
+  }
+  ['penPrompt', 'hlPrompt'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (!el || !el.classList.contains('hl-prompt')) return;
+    Object.defineProperty(el, 'innerHTML', { configurable: true, get: function(){ return desc.get.call(this); }, set: function(h){ desc.set.call(this, lay(String(h))); } });
+  });
+})();
 (function initPoetReader(){
   var box = document.getElementById('poetReader'), R = L1A.reading || {};
   if (!box) return;
