@@ -1,0 +1,796 @@
+{
+ "module": "St. George and the Dragon",
+ "note": "Weeks 1-6. Word signs, plus picture cards for the lessons' AI illustrations (each carries an AI-generated line; no painting by a named artist, nothing of the attack or deaths). The novel is in copyright, so no sentence or quotation from it appears on any card: signs are the names, categories and sorting places a class stands beside or sorts under, each word for word from the built lesson page. No card names anything first met after its own week's last chapter. A sign is carded once, in the first lesson that uses it.",
+ "look": {
+  "accent": "#C8902E",
+  "paper": "#FBF3E2",
+  "ink": "#4A1832",
+  "muted": "#5E4A52",
+  "font": "Georgia, 'Times New Roman', serif"
+ },
+ "path_base": 192,
+ "path_max": 255,
+ "lessons": [
+  {
+   "page": "w1-lesson1-soldier-of-rome.html",
+   "title": "A Soldier of Rome",
+   "short": "Rome",
+   "week": 1,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Scroll Cases",
+     "folder": "Scrolls",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "We know"
+      },
+      {
+       "type": "sign",
+       "label": "Every story tells it"
+      },
+      {
+       "type": "sign",
+       "label": "The stories disagree"
+      },
+      {
+       "type": "sign",
+       "label": "Lotti’s own guesses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-fathers-house.html",
+   "title": "His Father's House",
+   "short": "House",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "Two Tables",
+     "folder": "Tables",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Titus’s table"
+      },
+      {
+       "type": "sign",
+       "label": "Lucius’s table"
+      },
+      {
+       "type": "sign",
+       "label": "Both houses"
+      }
+     ]
+    },
+    {
+     "name": "Walk the Estate",
+     "folder": "Estate",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Gate"
+      },
+      {
+       "type": "sign",
+       "label": "Fountain"
+      },
+      {
+       "type": "sign",
+       "label": "Table"
+      },
+      {
+       "type": "sign",
+       "label": "Scroll"
+      },
+      {
+       "type": "sign",
+       "label": "Pool"
+      },
+      {
+       "type": "sign",
+       "label": "Horse"
+      },
+      {
+       "type": "sign",
+       "label": "Who is in command"
+      },
+      {
+       "type": "sign",
+       "label": "What someone owes"
+      },
+      {
+       "type": "sign",
+       "label": "What rank can buy"
+      },
+      {
+       "type": "picture",
+       "label": "The bathhouse",
+       "img": "art_bath",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The courtyard fountain",
+       "img": "art_courtyard",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The dining room",
+       "img": "art_dining",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The fields and orchards",
+       "img": "art_fields",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The gate on the road",
+       "img": "art_gate",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The library",
+       "img": "art_library",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-duty-and-rank.html",
+   "title": "Duty and Rank",
+   "short": "Rank",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Bronze Diploma",
+     "folder": "Diploma",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Says"
+      },
+      {
+       "type": "sign",
+       "label": "Does"
+      },
+      {
+       "type": "sign",
+       "label": "Thinks"
+      },
+      {
+       "type": "sign",
+       "label": "Others"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-pulled-two-ways.html",
+   "title": "Pulled Two Ways",
+   "short": "Pulled",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Doorway",
+     "folder": "Door",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Above the door"
+      },
+      {
+       "type": "sign",
+       "label": "On the cord"
+      },
+      {
+       "type": "sign",
+       "label": "Left post"
+      },
+      {
+       "type": "sign",
+       "label": "Right post"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-signs-ahead.html",
+   "title": "Signs Ahead",
+   "short": "Signs",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Shed at Night",
+     "folder": "Shed",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The path at dusk"
+      },
+      {
+       "type": "sign",
+       "label": "Voices through the boards"
+      },
+      {
+       "type": "sign",
+       "label": "The doorway"
+      },
+      {
+       "type": "sign",
+       "label": "Inside, side by side"
+      },
+      {
+       "type": "sign",
+       "label": "Outside, the sort"
+      },
+      {
+       "type": "sign",
+       "label": "what he expected"
+      },
+      {
+       "type": "sign",
+       "label": "what he found"
+      },
+      {
+       "type": "sign",
+       "label": "not part of the shed"
+      },
+      {
+       "type": "picture",
+       "label": "Inside, side by side",
+       "img": "art-shed",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The path at dusk",
+       "img": "art-path",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-side-by-side.html",
+   "title": "Side by Side",
+   "short": "Mosaic",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Two-Halved Mosaic",
+     "folder": "Mosaic",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The cave"
+      },
+      {
+       "type": "sign",
+       "label": "The shed"
+      },
+      {
+       "type": "sign",
+       "label": "Dark half"
+      },
+      {
+       "type": "sign",
+       "label": "Gold half"
+      },
+      {
+       "type": "sign",
+       "label": "Neither half"
+      },
+      {
+       "type": "sign",
+       "label": "Red eyes"
+      },
+      {
+       "type": "sign",
+       "label": "Sea-blue eyes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-pictures-of-words.html",
+   "title": "Pictures Made of Words",
+   "short": "Words",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Tally Board",
+     "folder": "Tally",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "See"
+      },
+      {
+       "type": "sign",
+       "label": "Hear"
+      },
+      {
+       "type": "sign",
+       "label": "smell"
+      },
+      {
+       "type": "sign",
+       "label": "Feel"
+      }
+     ]
+    },
+    {
+     "name": "The Morning After",
+     "folder": "Morning",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Slaves’ quarters"
+      },
+      {
+       "type": "sign",
+       "label": "Courtyard"
+      },
+      {
+       "type": "sign",
+       "label": "Edge of the fields"
+      },
+      {
+       "type": "sign",
+       "label": "Father’s door"
+      },
+      {
+       "type": "picture",
+       "label": "The courtyard",
+       "img": "ly_courtyard_bg",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The door of his father’s room",
+       "img": "ly_door_bg",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The edge of the fields",
+       "img": "ly_fields_bg",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The fountain",
+       "img": "ly_fountain_bg",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-feeling-of-place.html",
+   "title": "The Feeling of a Place",
+   "short": "Place",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Villa Sky",
+     "folder": "Sky",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Uneasy"
+      },
+      {
+       "type": "sign",
+       "label": "Heavy"
+      },
+      {
+       "type": "sign",
+       "label": "Hopeful"
+      },
+      {
+       "type": "sign",
+       "label": "Calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-quiet-courage.html",
+   "title": "Quiet Courage",
+   "short": "Quiet",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Night Watch Roster",
+     "folder": "Roster",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Quiet courage"
+      },
+      {
+       "type": "sign",
+       "label": "Bold courage"
+      },
+      {
+       "type": "sign",
+       "label": "Not courage yet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-more-than-itself.html",
+   "title": "More Than Itself",
+   "short": "Itself",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Shield Face",
+     "folder": "Shield",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The armband"
+      },
+      {
+       "type": "sign",
+       "label": "The breaking island"
+      },
+      {
+       "type": "sign",
+       "label": "The ships"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-where-it-turns.html",
+   "title": "Where a Story Turns",
+   "short": "Turns",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Sea Chart",
+     "folder": "Chart",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Turning point"
+      },
+      {
+       "type": "sign",
+       "label": "The dream and the boat"
+      },
+      {
+       "type": "sign",
+       "label": "Leaves Regina"
+      },
+      {
+       "type": "sign",
+       "label": "Eat and rest"
+      }
+     ]
+    },
+    {
+     "name": "The Same House, a New Name",
+     "folder": "Same House",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Stool"
+      },
+      {
+       "type": "sign",
+       "label": "Pen"
+      },
+      {
+       "type": "sign",
+       "label": "Door"
+      },
+      {
+       "type": "sign",
+       "label": "Same"
+      },
+      {
+       "type": "sign",
+       "label": "different now"
+      },
+      {
+       "type": "picture",
+       "label": "George’s room",
+       "img": "art_table",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The courtyard fountain",
+       "img": "art_courtyard",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The fields and orchards",
+       "img": "art_fields",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The gate on the road",
+       "img": "art_gate",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The library",
+       "img": "art_reading",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The workers’ quarters",
+       "img": "art_quarters",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-what-changes.html",
+   "title": "What Changes, What Stays",
+   "short": "Changes",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Peg Rail",
+     "folder": "Pegs",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Old"
+      },
+      {
+       "type": "sign",
+       "label": "Carried across"
+      },
+      {
+       "type": "sign",
+       "label": "New"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-stretching-time.html",
+   "title": "Stretching Time",
+   "short": "Time",
+   "week": 5,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Ride Out",
+     "folder": "Ride",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "estate edge"
+      },
+      {
+       "type": "sign",
+       "label": "Open country"
+      },
+      {
+       "type": "sign",
+       "label": "dark land"
+      },
+      {
+       "type": "sign",
+       "label": "cliff top"
+      },
+      {
+       "type": "sign",
+       "label": "Fast"
+      },
+      {
+       "type": "sign",
+       "label": "Slow"
+      },
+      {
+       "type": "picture",
+       "label": "Open country",
+       "img": "art-open",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The cliff top",
+       "img": "art-clifftop",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The courtyard at sunrise",
+       "img": "art-courtyard",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The dark land",
+       "img": "art-blackland",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The edge of Lucius’ estate",
+       "img": "art-brush",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-what-it-stands.html",
+   "title": "What It Stands For",
+   "short": "Stands",
+   "week": 5,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Two Tellings",
+     "folder": "Tellings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The ballad"
+      },
+      {
+       "type": "sign",
+       "label": "Ballad only"
+      },
+      {
+       "type": "sign",
+       "label": "Lotti only"
+      },
+      {
+       "type": "sign",
+       "label": "Both tellings"
+      },
+      {
+       "type": "sign",
+       "label": "Neither telling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-courage-asks-next.html",
+   "title": "What Courage Asks Next",
+   "short": "Next",
+   "week": 6,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Loom",
+     "folder": "Loom",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Tied off"
+      },
+      {
+       "type": "sign",
+       "label": "Still open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-how-story-ends.html",
+   "title": "How a Story Ends",
+   "short": "Ends",
+   "week": 6,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Farmer’s Field",
+     "folder": "Field",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "humble"
+      },
+      {
+       "type": "sign",
+       "label": "grieving"
+      },
+      {
+       "type": "sign",
+       "label": "warning"
+      },
+      {
+       "type": "sign",
+       "label": "tender"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-capsule-sealed.html",
+   "title": "The Capsule Sealed",
+   "short": "Sealed",
+   "week": 6,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Coin",
+     "folder": "Coin",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defeat"
+      },
+      {
+       "type": "sign",
+       "label": "Victory"
+      },
+      {
+       "type": "sign",
+       "label": "Both"
+      }
+     ]
+    },
+    {
+     "name": "Walk Your Capsule",
+     "folder": "Capsule",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "sign",
+       "label": "The memorial stone"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

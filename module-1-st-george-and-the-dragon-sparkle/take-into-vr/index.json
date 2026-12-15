@@ -1,0 +1,1026 @@
+{
+ "version": 1,
+ "module": "St. George and the Dragon",
+ "made": "2026-12-15",
+ "lessons": [
+  {
+   "page": "w1-lesson1-soldier-of-rome.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "A Soldier of Rome",
+   "folder": "Week 1/Lesson 1 - Rome",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Rome/All cards.pdf",
+    "bytes": 21473
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Rome/Scrolls/01 - We know.pdf",
+     "thumb": "thumbs/W1L1-01.jpg",
+     "activity": "The Scroll Cases",
+     "label": "We know",
+     "bytes": 17446
+    },
+    {
+     "path": "Week 1/Lesson 1 - Rome/Scrolls/02 - Every story tells it.pdf",
+     "thumb": "thumbs/W1L1-02.jpg",
+     "activity": "The Scroll Cases",
+     "label": "Every story tells it",
+     "bytes": 18144
+    },
+    {
+     "path": "Week 1/Lesson 1 - Rome/Scrolls/03 - The stories disagree.pdf",
+     "thumb": "thumbs/W1L1-03.jpg",
+     "activity": "The Scroll Cases",
+     "label": "The stories disagree",
+     "bytes": 17231
+    },
+    {
+     "path": "Week 1/Lesson 1 - Rome/Scrolls/04 - Lotti's own guesses.pdf",
+     "thumb": "thumbs/W1L1-04.jpg",
+     "activity": "The Scroll Cases",
+     "label": "Lotti’s own guesses",
+     "bytes": 18325
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-fathers-house.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "His Father's House",
+   "folder": "Week 1/Lesson 2 - House",
+   "combined": {
+    "path": "Week 1/Lesson 2 - House/All cards.pdf",
+    "bytes": 1187162
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - House/Tables/01 - Titus's table.pdf",
+     "thumb": "thumbs/W1L2-01.jpg",
+     "activity": "Two Tables",
+     "label": "Titus’s table",
+     "bytes": 18104
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Tables/02 - Lucius's table.pdf",
+     "thumb": "thumbs/W1L2-02.jpg",
+     "activity": "Two Tables",
+     "label": "Lucius’s table",
+     "bytes": 18365
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Tables/03 - Both houses.pdf",
+     "thumb": "thumbs/W1L2-03.jpg",
+     "activity": "Two Tables",
+     "label": "Both houses",
+     "bytes": 17087
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/01 - Gate.pdf",
+     "thumb": "thumbs/W1L2-04.jpg",
+     "activity": "Walk the Estate",
+     "label": "Gate",
+     "bytes": 16735
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/02 - Fountain.pdf",
+     "thumb": "thumbs/W1L2-05.jpg",
+     "activity": "Walk the Estate",
+     "label": "Fountain",
+     "bytes": 17657
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/03 - Table.pdf",
+     "thumb": "thumbs/W1L2-06.jpg",
+     "activity": "Walk the Estate",
+     "label": "Table",
+     "bytes": 17302
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/04 - Scroll.pdf",
+     "thumb": "thumbs/W1L2-07.jpg",
+     "activity": "Walk the Estate",
+     "label": "Scroll",
+     "bytes": 17239
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/05 - Pool.pdf",
+     "thumb": "thumbs/W1L2-08.jpg",
+     "activity": "Walk the Estate",
+     "label": "Pool",
+     "bytes": 17212
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/06 - Horse.pdf",
+     "thumb": "thumbs/W1L2-09.jpg",
+     "activity": "Walk the Estate",
+     "label": "Horse",
+     "bytes": 16733
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/07 - Who is in command.pdf",
+     "thumb": "thumbs/W1L2-10.jpg",
+     "activity": "Walk the Estate",
+     "label": "Who is in command",
+     "bytes": 17781
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/08 - What someone owes.pdf",
+     "thumb": "thumbs/W1L2-11.jpg",
+     "activity": "Walk the Estate",
+     "label": "What someone owes",
+     "bytes": 17744
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/09 - What rank can buy.pdf",
+     "thumb": "thumbs/W1L2-12.jpg",
+     "activity": "Walk the Estate",
+     "label": "What rank can buy",
+     "bytes": 18185
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/10 - The bathhouse.pdf",
+     "thumb": "thumbs/W1L2-13.jpg",
+     "activity": "Walk the Estate",
+     "label": "The bathhouse",
+     "bytes": 176235
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/11 - The courtyard fountain.pdf",
+     "thumb": "thumbs/W1L2-14.jpg",
+     "activity": "Walk the Estate",
+     "label": "The courtyard fountain",
+     "bytes": 226468
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/12 - The dining room.pdf",
+     "thumb": "thumbs/W1L2-15.jpg",
+     "activity": "Walk the Estate",
+     "label": "The dining room",
+     "bytes": 178129
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/13 - The fields and.pdf",
+     "thumb": "thumbs/W1L2-16.jpg",
+     "activity": "Walk the Estate",
+     "label": "The fields and orchards",
+     "bytes": 256334
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/14 - The gate on the road.pdf",
+     "thumb": "thumbs/W1L2-17.jpg",
+     "activity": "Walk the Estate",
+     "label": "The gate on the road",
+     "bytes": 255642
+    },
+    {
+     "path": "Week 1/Lesson 2 - House/Estate/15 - The library.pdf",
+     "thumb": "thumbs/W1L2-18.jpg",
+     "activity": "Walk the Estate",
+     "label": "The library",
+     "bytes": 172159
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-duty-and-rank.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Duty and Rank",
+   "folder": "Week 1/Lesson 4 - Rank",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Rank/All cards.pdf",
+    "bytes": 21851
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Rank/Diploma/01 - Says.pdf",
+     "thumb": "thumbs/W1L4-01.jpg",
+     "activity": "The Bronze Diploma",
+     "label": "Says",
+     "bytes": 19276
+    },
+    {
+     "path": "Week 1/Lesson 4 - Rank/Diploma/02 - Does.pdf",
+     "thumb": "thumbs/W1L4-02.jpg",
+     "activity": "The Bronze Diploma",
+     "label": "Does",
+     "bytes": 18856
+    },
+    {
+     "path": "Week 1/Lesson 4 - Rank/Diploma/03 - Thinks.pdf",
+     "thumb": "thumbs/W1L4-03.jpg",
+     "activity": "The Bronze Diploma",
+     "label": "Thinks",
+     "bytes": 19110
+    },
+    {
+     "path": "Week 1/Lesson 4 - Rank/Diploma/04 - Others.pdf",
+     "thumb": "thumbs/W1L4-04.jpg",
+     "activity": "The Bronze Diploma",
+     "label": "Others",
+     "bytes": 18856
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-pulled-two-ways.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Pulled Two Ways",
+   "folder": "Week 2/Lesson 1 - Pulled",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Pulled/All cards.pdf",
+    "bytes": 21400
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Pulled/Door/01 - Above the door.pdf",
+     "thumb": "thumbs/W2L1-01.jpg",
+     "activity": "The Doorway",
+     "label": "Above the door",
+     "bytes": 18017
+    },
+    {
+     "path": "Week 2/Lesson 1 - Pulled/Door/02 - On the cord.pdf",
+     "thumb": "thumbs/W2L1-02.jpg",
+     "activity": "The Doorway",
+     "label": "On the cord",
+     "bytes": 17620
+    },
+    {
+     "path": "Week 2/Lesson 1 - Pulled/Door/03 - Left post.pdf",
+     "thumb": "thumbs/W2L1-03.jpg",
+     "activity": "The Doorway",
+     "label": "Left post",
+     "bytes": 18018
+    },
+    {
+     "path": "Week 2/Lesson 1 - Pulled/Door/04 - Right post.pdf",
+     "thumb": "thumbs/W2L1-04.jpg",
+     "activity": "The Doorway",
+     "label": "Right post",
+     "bytes": 17984
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-signs-ahead.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Signs Ahead",
+   "folder": "Week 2/Lesson 2 - Signs",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Signs/All cards.pdf",
+    "bytes": 375710
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/01 - The path at dusk.pdf",
+     "thumb": "thumbs/W2L2-01.jpg",
+     "activity": "The Shed at Night",
+     "label": "The path at dusk",
+     "bytes": 17493
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/02 - Voices through the.pdf",
+     "thumb": "thumbs/W2L2-02.jpg",
+     "activity": "The Shed at Night",
+     "label": "Voices through the boards",
+     "bytes": 18274
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/03 - The doorway.pdf",
+     "thumb": "thumbs/W2L2-03.jpg",
+     "activity": "The Shed at Night",
+     "label": "The doorway",
+     "bytes": 17636
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/04 - Inside, side by side.pdf",
+     "thumb": "thumbs/W2L2-04.jpg",
+     "activity": "The Shed at Night",
+     "label": "Inside, side by side",
+     "bytes": 17927
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/05 - Outside, the sort.pdf",
+     "thumb": "thumbs/W2L2-05.jpg",
+     "activity": "The Shed at Night",
+     "label": "Outside, the sort",
+     "bytes": 17753
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/06 - what he expected.pdf",
+     "thumb": "thumbs/W2L2-06.jpg",
+     "activity": "The Shed at Night",
+     "label": "what he expected",
+     "bytes": 17880
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/07 - what he found.pdf",
+     "thumb": "thumbs/W2L2-07.jpg",
+     "activity": "The Shed at Night",
+     "label": "what he found",
+     "bytes": 17370
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/08 - not part of the shed.pdf",
+     "thumb": "thumbs/W2L2-08.jpg",
+     "activity": "The Shed at Night",
+     "label": "not part of the shed",
+     "bytes": 17397
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/09 - Inside, side by side.pdf",
+     "thumb": "thumbs/W2L2-09.jpg",
+     "activity": "The Shed at Night",
+     "label": "Inside, side by side",
+     "bytes": 164868
+    },
+    {
+     "path": "Week 2/Lesson 2 - Signs/Shed/10 - The path at dusk.pdf",
+     "thumb": "thumbs/W2L2-10.jpg",
+     "activity": "The Shed at Night",
+     "label": "The path at dusk",
+     "bytes": 219745
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-side-by-side.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Side by Side",
+   "folder": "Week 2/Lesson 4 - Mosaic",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Mosaic/All cards.pdf",
+    "bytes": 25829
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/01 - The cave.pdf",
+     "thumb": "thumbs/W2L4-01.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "The cave",
+     "bytes": 18635
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/02 - The shed.pdf",
+     "thumb": "thumbs/W2L4-02.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "The shed",
+     "bytes": 18028
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/03 - Dark half.pdf",
+     "thumb": "thumbs/W2L4-03.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "Dark half",
+     "bytes": 18540
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/04 - Gold half.pdf",
+     "thumb": "thumbs/W2L4-04.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "Gold half",
+     "bytes": 18540
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/05 - Neither half.pdf",
+     "thumb": "thumbs/W2L4-05.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "Neither half",
+     "bytes": 19043
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/06 - Red eyes.pdf",
+     "thumb": "thumbs/W2L4-06.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "Red eyes",
+     "bytes": 18792
+    },
+    {
+     "path": "Week 2/Lesson 4 - Mosaic/Mosaic/07 - Sea-blue eyes.pdf",
+     "thumb": "thumbs/W2L4-07.jpg",
+     "activity": "The Two-Halved Mosaic",
+     "label": "Sea-blue eyes",
+     "bytes": 19394
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-pictures-of-words.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Pictures Made of Words",
+   "folder": "Week 3/Lesson 1 - Words",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Words/All cards.pdf",
+    "bytes": 741752
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Words/Tally/01 - See.pdf",
+     "thumb": "thumbs/W3L1-01.jpg",
+     "activity": "The Tally Board",
+     "label": "See",
+     "bytes": 17926
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Tally/02 - Hear.pdf",
+     "thumb": "thumbs/W3L1-02.jpg",
+     "activity": "The Tally Board",
+     "label": "Hear",
+     "bytes": 17926
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Tally/03 - smell.pdf",
+     "thumb": "thumbs/W3L1-03.jpg",
+     "activity": "The Tally Board",
+     "label": "smell",
+     "bytes": 18617
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Tally/04 - Feel.pdf",
+     "thumb": "thumbs/W3L1-04.jpg",
+     "activity": "The Tally Board",
+     "label": "Feel",
+     "bytes": 18423
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/01 - Slaves' quarters.pdf",
+     "thumb": "thumbs/W3L1-05.jpg",
+     "activity": "The Morning After",
+     "label": "Slaves’ quarters",
+     "bytes": 19828
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/02 - Courtyard.pdf",
+     "thumb": "thumbs/W3L1-06.jpg",
+     "activity": "The Morning After",
+     "label": "Courtyard",
+     "bytes": 19406
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/03 - Edge of the fields.pdf",
+     "thumb": "thumbs/W3L1-07.jpg",
+     "activity": "The Morning After",
+     "label": "Edge of the fields",
+     "bytes": 19045
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/04 - Father's door.pdf",
+     "thumb": "thumbs/W3L1-08.jpg",
+     "activity": "The Morning After",
+     "label": "Father’s door",
+     "bytes": 18516
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/05 - The courtyard.pdf",
+     "thumb": "thumbs/W3L1-09.jpg",
+     "activity": "The Morning After",
+     "label": "The courtyard",
+     "bytes": 207176
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/06 - The door of his.pdf",
+     "thumb": "thumbs/W3L1-10.jpg",
+     "activity": "The Morning After",
+     "label": "The door of his father’s room",
+     "bytes": 177309
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/07 - The edge of the.pdf",
+     "thumb": "thumbs/W3L1-11.jpg",
+     "activity": "The Morning After",
+     "label": "The edge of the fields",
+     "bytes": 205317
+    },
+    {
+     "path": "Week 3/Lesson 1 - Words/Morning/08 - The fountain.pdf",
+     "thumb": "thumbs/W3L1-12.jpg",
+     "activity": "The Morning After",
+     "label": "The fountain",
+     "bytes": 201103
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-feeling-of-place.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Feeling of a Place",
+   "folder": "Week 3/Lesson 2 - Place",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Place/All cards.pdf",
+    "bytes": 23216
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Place/Sky/01 - Uneasy.pdf",
+     "thumb": "thumbs/W3L2-01.jpg",
+     "activity": "The Villa Sky",
+     "label": "Uneasy",
+     "bytes": 18625
+    },
+    {
+     "path": "Week 3/Lesson 2 - Place/Sky/02 - Heavy.pdf",
+     "thumb": "thumbs/W3L2-02.jpg",
+     "activity": "The Villa Sky",
+     "label": "Heavy",
+     "bytes": 18572
+    },
+    {
+     "path": "Week 3/Lesson 2 - Place/Sky/03 - Hopeful.pdf",
+     "thumb": "thumbs/W3L2-03.jpg",
+     "activity": "The Villa Sky",
+     "label": "Hopeful",
+     "bytes": 19148
+    },
+    {
+     "path": "Week 3/Lesson 2 - Place/Sky/04 - Calm.pdf",
+     "thumb": "thumbs/W3L2-04.jpg",
+     "activity": "The Villa Sky",
+     "label": "Calm",
+     "bytes": 18851
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-quiet-courage.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Quiet Courage",
+   "folder": "Week 3/Lesson 4 - Quiet",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Quiet/All cards.pdf",
+    "bytes": 21806
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Quiet/Roster/01 - Quiet courage.pdf",
+     "thumb": "thumbs/W3L4-01.jpg",
+     "activity": "The Night Watch Roster",
+     "label": "Quiet courage",
+     "bytes": 19225
+    },
+    {
+     "path": "Week 3/Lesson 4 - Quiet/Roster/02 - Bold courage.pdf",
+     "thumb": "thumbs/W3L4-02.jpg",
+     "activity": "The Night Watch Roster",
+     "label": "Bold courage",
+     "bytes": 19310
+    },
+    {
+     "path": "Week 3/Lesson 4 - Quiet/Roster/03 - Not courage yet.pdf",
+     "thumb": "thumbs/W3L4-03.jpg",
+     "activity": "The Night Watch Roster",
+     "label": "Not courage yet",
+     "bytes": 19129
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-more-than-itself.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "More Than Itself",
+   "folder": "Week 4/Lesson 1 - Itself",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Itself/All cards.pdf",
+    "bytes": 20270
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Itself/Shield/01 - The armband.pdf",
+     "thumb": "thumbs/W4L1-01.jpg",
+     "activity": "The Shield Face",
+     "label": "The armband",
+     "bytes": 17952
+    },
+    {
+     "path": "Week 4/Lesson 1 - Itself/Shield/02 - The breaking island.pdf",
+     "thumb": "thumbs/W4L1-02.jpg",
+     "activity": "The Shield Face",
+     "label": "The breaking island",
+     "bytes": 17912
+    },
+    {
+     "path": "Week 4/Lesson 1 - Itself/Shield/03 - The ships.pdf",
+     "thumb": "thumbs/W4L1-03.jpg",
+     "activity": "The Shield Face",
+     "label": "The ships",
+     "bytes": 17752
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-where-it-turns.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Where a Story Turns",
+   "folder": "Week 4/Lesson 2 - Turns",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Turns/All cards.pdf",
+    "bytes": 1155035
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Turns/Chart/01 - Turning point.pdf",
+     "thumb": "thumbs/W4L2-01.jpg",
+     "activity": "The Sea Chart",
+     "label": "Turning point",
+     "bytes": 18040
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Chart/02 - The dream and the boat.pdf",
+     "thumb": "thumbs/W4L2-02.jpg",
+     "activity": "The Sea Chart",
+     "label": "The dream and the boat",
+     "bytes": 17867
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Chart/03 - Leaves Regina.pdf",
+     "thumb": "thumbs/W4L2-03.jpg",
+     "activity": "The Sea Chart",
+     "label": "Leaves Regina",
+     "bytes": 17587
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Chart/04 - Eat and rest.pdf",
+     "thumb": "thumbs/W4L2-04.jpg",
+     "activity": "The Sea Chart",
+     "label": "Eat and rest",
+     "bytes": 16997
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/01 - Stool.pdf",
+     "thumb": "thumbs/W4L2-05.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "Stool",
+     "bytes": 18134
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/02 - Pen.pdf",
+     "thumb": "thumbs/W4L2-06.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "Pen",
+     "bytes": 18184
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/03 - Door.pdf",
+     "thumb": "thumbs/W4L2-07.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "Door",
+     "bytes": 17920
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/04 - Same.pdf",
+     "thumb": "thumbs/W4L2-08.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "Same",
+     "bytes": 18415
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/05 - different now.pdf",
+     "thumb": "thumbs/W4L2-09.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "different now",
+     "bytes": 18938
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/06 - George's room.pdf",
+     "thumb": "thumbs/W4L2-10.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "George’s room",
+     "bytes": 159631
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/07 - The courtyard.pdf",
+     "thumb": "thumbs/W4L2-11.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "The courtyard fountain",
+     "bytes": 212744
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/08 - The fields and.pdf",
+     "thumb": "thumbs/W4L2-12.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "The fields and orchards",
+     "bytes": 260015
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/09 - The gate on the.pdf",
+     "thumb": "thumbs/W4L2-13.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "The gate on the road",
+     "bytes": 245536
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/10 - The library.pdf",
+     "thumb": "thumbs/W4L2-14.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "The library",
+     "bytes": 135763
+    },
+    {
+     "path": "Week 4/Lesson 2 - Turns/Same House/11 - The workers'.pdf",
+     "thumb": "thumbs/W4L2-15.jpg",
+     "activity": "The Same House, a New Name",
+     "label": "The workers’ quarters",
+     "bytes": 227521
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-what-changes.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "What Changes, What Stays",
+   "folder": "Week 4/Lesson 4 - Changes",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Changes/All cards.pdf",
+    "bytes": 20472
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Changes/Pegs/01 - Old.pdf",
+     "thumb": "thumbs/W4L4-01.jpg",
+     "activity": "The Peg Rail",
+     "label": "Old",
+     "bytes": 17401
+    },
+    {
+     "path": "Week 4/Lesson 4 - Changes/Pegs/02 - Carried across.pdf",
+     "thumb": "thumbs/W4L4-02.jpg",
+     "activity": "The Peg Rail",
+     "label": "Carried across",
+     "bytes": 17738
+    },
+    {
+     "path": "Week 4/Lesson 4 - Changes/Pegs/03 - New.pdf",
+     "thumb": "thumbs/W4L4-03.jpg",
+     "activity": "The Peg Rail",
+     "label": "New",
+     "bytes": 17748
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-stretching-time.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Stretching Time",
+   "folder": "Week 5/Lesson 1 - Time",
+   "combined": {
+    "path": "Week 5/Lesson 1 - Time/All cards.pdf",
+    "bytes": 1100243
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/01 - estate edge.pdf",
+     "thumb": "thumbs/W5L1-01.jpg",
+     "activity": "The Ride Out",
+     "label": "estate edge",
+     "bytes": 17360
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/02 - Open country.pdf",
+     "thumb": "thumbs/W5L1-02.jpg",
+     "activity": "The Ride Out",
+     "label": "Open country",
+     "bytes": 18844
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/03 - dark land.pdf",
+     "thumb": "thumbs/W5L1-03.jpg",
+     "activity": "The Ride Out",
+     "label": "dark land",
+     "bytes": 17576
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/04 - cliff top.pdf",
+     "thumb": "thumbs/W5L1-04.jpg",
+     "activity": "The Ride Out",
+     "label": "cliff top",
+     "bytes": 18753
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/05 - Fast.pdf",
+     "thumb": "thumbs/W5L1-05.jpg",
+     "activity": "The Ride Out",
+     "label": "Fast",
+     "bytes": 17629
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/06 - Slow.pdf",
+     "thumb": "thumbs/W5L1-06.jpg",
+     "activity": "The Ride Out",
+     "label": "Slow",
+     "bytes": 18054
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/07 - Open country.pdf",
+     "thumb": "thumbs/W5L1-07.jpg",
+     "activity": "The Ride Out",
+     "label": "Open country",
+     "bytes": 241462
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/08 - The cliff top.pdf",
+     "thumb": "thumbs/W5L1-08.jpg",
+     "activity": "The Ride Out",
+     "label": "The cliff top",
+     "bytes": 226971
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/09 - The courtyard at sunrise.pdf",
+     "thumb": "thumbs/W5L1-09.jpg",
+     "activity": "The Ride Out",
+     "label": "The courtyard at sunrise",
+     "bytes": 234252
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/10 - The dark land.pdf",
+     "thumb": "thumbs/W5L1-10.jpg",
+     "activity": "The Ride Out",
+     "label": "The dark land",
+     "bytes": 189491
+    },
+    {
+     "path": "Week 5/Lesson 1 - Time/Ride/11 - The edge of Lucius'.pdf",
+     "thumb": "thumbs/W5L1-11.jpg",
+     "activity": "The Ride Out",
+     "label": "The edge of Lucius’ estate",
+     "bytes": 277349
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-what-it-stands.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "What It Stands For",
+   "folder": "Week 5/Lesson 4 - Stands",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Stands/All cards.pdf",
+    "bytes": 21371
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Stands/Tellings/01 - The ballad.pdf",
+     "thumb": "thumbs/W5L4-01.jpg",
+     "activity": "Two Tellings",
+     "label": "The ballad",
+     "bytes": 17291
+    },
+    {
+     "path": "Week 5/Lesson 4 - Stands/Tellings/02 - Ballad only.pdf",
+     "thumb": "thumbs/W5L4-02.jpg",
+     "activity": "Two Tellings",
+     "label": "Ballad only",
+     "bytes": 17809
+    },
+    {
+     "path": "Week 5/Lesson 4 - Stands/Tellings/03 - Lotti only.pdf",
+     "thumb": "thumbs/W5L4-03.jpg",
+     "activity": "Two Tellings",
+     "label": "Lotti only",
+     "bytes": 17605
+    },
+    {
+     "path": "Week 5/Lesson 4 - Stands/Tellings/04 - Both tellings.pdf",
+     "thumb": "thumbs/W5L4-04.jpg",
+     "activity": "Two Tellings",
+     "label": "Both tellings",
+     "bytes": 17603
+    },
+    {
+     "path": "Week 5/Lesson 4 - Stands/Tellings/05 - Neither telling.pdf",
+     "thumb": "thumbs/W5L4-05.jpg",
+     "activity": "Two Tellings",
+     "label": "Neither telling",
+     "bytes": 17172
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-courage-asks-next.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "What Courage Asks Next",
+   "folder": "Week 6/Lesson 1 - Next",
+   "combined": {
+    "path": "Week 6/Lesson 1 - Next/All cards.pdf",
+    "bytes": 18563
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - Next/Loom/01 - Tied off.pdf",
+     "thumb": "thumbs/W6L1-01.jpg",
+     "activity": "The Loom",
+     "label": "Tied off",
+     "bytes": 17263
+    },
+    {
+     "path": "Week 6/Lesson 1 - Next/Loom/02 - Still open.pdf",
+     "thumb": "thumbs/W6L1-02.jpg",
+     "activity": "The Loom",
+     "label": "Still open",
+     "bytes": 17565
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-how-story-ends.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "How a Story Ends",
+   "folder": "Week 6/Lesson 2 - Ends",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Ends/All cards.pdf",
+    "bytes": 22182
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Ends/Field/01 - humble.pdf",
+     "thumb": "thumbs/W6L2-01.jpg",
+     "activity": "The Farmer’s Field",
+     "label": "humble",
+     "bytes": 19374
+    },
+    {
+     "path": "Week 6/Lesson 2 - Ends/Field/02 - grieving.pdf",
+     "thumb": "thumbs/W6L2-02.jpg",
+     "activity": "The Farmer’s Field",
+     "label": "grieving",
+     "bytes": 18522
+    },
+    {
+     "path": "Week 6/Lesson 2 - Ends/Field/03 - warning.pdf",
+     "thumb": "thumbs/W6L2-03.jpg",
+     "activity": "The Farmer’s Field",
+     "label": "warning",
+     "bytes": 18178
+    },
+    {
+     "path": "Week 6/Lesson 2 - Ends/Field/04 - tender.pdf",
+     "thumb": "thumbs/W6L2-04.jpg",
+     "activity": "The Farmer’s Field",
+     "label": "tender",
+     "bytes": 17919
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-capsule-sealed.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "The Capsule Sealed",
+   "folder": "Week 6/Lesson 4 - Sealed",
+   "combined": {
+    "path": "Week 6/Lesson 4 - Sealed/All cards.pdf",
+    "bytes": 24783
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - Sealed/Coin/01 - Defeat.pdf",
+     "thumb": "thumbs/W6L4-01.jpg",
+     "activity": "The Coin",
+     "label": "Defeat",
+     "bytes": 17481
+    },
+    {
+     "path": "Week 6/Lesson 4 - Sealed/Coin/02 - Victory.pdf",
+     "thumb": "thumbs/W6L4-02.jpg",
+     "activity": "The Coin",
+     "label": "Victory",
+     "bytes": 18468
+    },
+    {
+     "path": "Week 6/Lesson 4 - Sealed/Coin/03 - Both.pdf",
+     "thumb": "thumbs/W6L4-03.jpg",
+     "activity": "The Coin",
+     "label": "Both",
+     "bytes": 17597
+    },
+    {
+     "path": "Week 6/Lesson 4 - Sealed/Capsule/01 - The door.pdf",
+     "thumb": "thumbs/W6L4-04.jpg",
+     "activity": "Walk Your Capsule",
+     "label": "The door",
+     "bytes": 18455
+    },
+    {
+     "path": "Week 6/Lesson 4 - Sealed/Capsule/02 - The memorial stone.pdf",
+     "thumb": "thumbs/W6L4-05.jpg",
+     "activity": "Walk Your Capsule",
+     "label": "The memorial stone",
+     "bytes": 19371
+    }
+   ]
+  }
+ ]
+}
