@@ -1,0 +1,808 @@
+{
+ "version": 1,
+ "module": "Poetry and Short Stories",
+ "made": "2026-12-18",
+ "lessons": [
+  {
+   "page": "w1-lesson2-sound-of-story.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Sound of a Story",
+   "folder": "Week 1/Lesson 2 - Sound",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Sound/All cards.pdf",
+    "bytes": 23420
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Sound/Tray/01 - Stanza 1.pdf",
+     "thumb": "thumbs/W1L2-01.jpg",
+     "activity": "The Typesetter’s Tray",
+     "label": "Stanza 1",
+     "bytes": 17285
+    },
+    {
+     "path": "Week 1/Lesson 2 - Sound/Tray/02 - The long stanza.pdf",
+     "thumb": "thumbs/W1L2-02.jpg",
+     "activity": "The Typesetter’s Tray",
+     "label": "The long stanza",
+     "bytes": 18000
+    },
+    {
+     "path": "Week 1/Lesson 2 - Sound/Tray/03 - Bent to fit.pdf",
+     "thumb": "thumbs/W1L2-03.jpg",
+     "activity": "The Typesetter’s Tray",
+     "label": "Bent to fit",
+     "bytes": 17720
+    },
+    {
+     "path": "Week 1/Lesson 2 - Sound/Drum Line/01 - Sound words.pdf",
+     "thumb": "thumbs/W1L2-04.jpg",
+     "activity": "The Drum Line",
+     "label": "Sound words",
+     "bytes": 18515
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-who-is-brave.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Who Is Brave?",
+   "folder": "Week 1/Lesson 4 - Brave",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Brave/All cards.pdf",
+    "bytes": 1276392
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/01 - Front room.pdf",
+     "thumb": "thumbs/W1L4-01.jpg",
+     "activity": "Belinda’s House",
+     "label": "Front room",
+     "bytes": 18701
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/02 - Stairs.pdf",
+     "thumb": "thumbs/W1L4-02.jpg",
+     "activity": "Belinda’s House",
+     "label": "Stairs",
+     "bytes": 17916
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/03 - Kitchen wall.pdf",
+     "thumb": "thumbs/W1L4-03.jpg",
+     "activity": "Belinda’s House",
+     "label": "Kitchen wall",
+     "bytes": 19292
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/04 - Porch.pdf",
+     "thumb": "thumbs/W1L4-04.jpg",
+     "activity": "Belinda’s House",
+     "label": "Porch",
+     "bytes": 18199
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/05 - Cage.pdf",
+     "thumb": "thumbs/W1L4-05.jpg",
+     "activity": "Belinda’s House",
+     "label": "Cage",
+     "bytes": 18715
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/06 - Yard.pdf",
+     "thumb": "thumbs/W1L4-06.jpg",
+     "activity": "Belinda’s House",
+     "label": "Yard",
+     "bytes": 18282
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/07 - Window.pdf",
+     "thumb": "thumbs/W1L4-07.jpg",
+     "activity": "Belinda’s House",
+     "label": "Window",
+     "bytes": 18413
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/08 - Says.pdf",
+     "thumb": "thumbs/W1L4-08.jpg",
+     "activity": "Belinda’s House",
+     "label": "Says",
+     "bytes": 17910
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/09 - Does.pdf",
+     "thumb": "thumbs/W1L4-09.jpg",
+     "activity": "Belinda’s House",
+     "label": "Does",
+     "bytes": 17909
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/10 - Stairs.pdf",
+     "thumb": "thumbs/W1L4-10.jpg",
+     "activity": "Belinda’s House",
+     "label": "Stairs",
+     "bytes": 174738
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/11 - The cage.pdf",
+     "thumb": "thumbs/W1L4-11.jpg",
+     "activity": "Belinda’s House",
+     "label": "The cage",
+     "bytes": 198508
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/12 - The front room.pdf",
+     "thumb": "thumbs/W1L4-12.jpg",
+     "activity": "Belinda’s House",
+     "label": "The front room",
+     "bytes": 210358
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/13 - The kitchen wall.pdf",
+     "thumb": "thumbs/W1L4-13.jpg",
+     "activity": "Belinda’s House",
+     "label": "The kitchen wall",
+     "bytes": 159580
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/14 - The porch.pdf",
+     "thumb": "thumbs/W1L4-14.jpg",
+     "activity": "Belinda’s House",
+     "label": "The porch",
+     "bytes": 220874
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/15 - The window.pdf",
+     "thumb": "thumbs/W1L4-15.jpg",
+     "activity": "Belinda’s House",
+     "label": "The window",
+     "bytes": 176883
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/House/16 - The yard.pdf",
+     "thumb": "thumbs/W1L4-16.jpg",
+     "activity": "Belinda’s House",
+     "label": "The yard",
+     "bytes": 249449
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/Mailbag/01 - I agree.pdf",
+     "thumb": "thumbs/W1L4-17.jpg",
+     "activity": "The Author’s Mailbag",
+     "label": "I agree",
+     "bytes": 19166
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/Mailbag/02 - I disagree.pdf",
+     "thumb": "thumbs/W1L4-18.jpg",
+     "activity": "The Author’s Mailbag",
+     "label": "I disagree",
+     "bytes": 19174
+    },
+    {
+     "path": "Week 1/Lesson 4 - Brave/Mailbag/03 - I partly agree.pdf",
+     "thumb": "thumbs/W1L4-19.jpg",
+     "activity": "The Author’s Mailbag",
+     "label": "I partly agree",
+     "bytes": 19752
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-lines-return.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lines That Return",
+   "folder": "Week 2/Lesson 1 - Return",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Return/All cards.pdf",
+    "bytes": 18510
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Return/Loom/01 - Thread A the first line.pdf",
+     "thumb": "thumbs/W2L1-01.jpg",
+     "activity": "The Loom",
+     "label": "Thread A: the first line",
+     "bytes": 17355
+    },
+    {
+     "path": "Week 2/Lesson 1 - Return/Loom/02 - Thread B the third line.pdf",
+     "thumb": "thumbs/W2L1-02.jpg",
+     "activity": "The Loom",
+     "label": "Thread B: the third line",
+     "bytes": 17127
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-fourteen-lines.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Fourteen Lines and a Turn",
+   "folder": "Week 2/Lesson 2 - Fourteen",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Fourteen/All cards.pdf",
+    "bytes": 1481031
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Stair/01 - Hedge 1.pdf",
+     "thumb": "thumbs/W2L2-01.jpg",
+     "activity": "The Turning Stair",
+     "label": "Hedge 1",
+     "bytes": 18167
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Stair/02 - Hedge 2.pdf",
+     "thumb": "thumbs/W2L2-02.jpg",
+     "activity": "The Turning Stair",
+     "label": "Hedge 2",
+     "bytes": 17976
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Stair/03 - Hedge 3.pdf",
+     "thumb": "thumbs/W2L2-03.jpg",
+     "activity": "The Turning Stair",
+     "label": "Hedge 3",
+     "bytes": 18410
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Stair/04 - Landing.pdf",
+     "thumb": "thumbs/W2L2-04.jpg",
+     "activity": "The Turning Stair",
+     "label": "Landing",
+     "bytes": 17980
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/01 - Hedge.pdf",
+     "thumb": "thumbs/W2L2-05.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Hedge",
+     "bytes": 18111
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/02 - Path.pdf",
+     "thumb": "thumbs/W2L2-06.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Path",
+     "bytes": 17275
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/03 - Oak.pdf",
+     "thumb": "thumbs/W2L2-07.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Oak",
+     "bytes": 17538
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/04 - Hill.pdf",
+     "thumb": "thumbs/W2L2-08.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Hill",
+     "bytes": 17789
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/05 - Stream.pdf",
+     "thumb": "thumbs/W2L2-09.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Stream",
+     "bytes": 17781
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/06 - Stile.pdf",
+     "thumb": "thumbs/W2L2-10.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Stile",
+     "bytes": 17468
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/07 - too short.pdf",
+     "thumb": "thumbs/W2L2-11.jpg",
+     "activity": "A Summer’s Day",
+     "label": "too short",
+     "bytes": 17535
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/08 - too hot.pdf",
+     "thumb": "thumbs/W2L2-12.jpg",
+     "activity": "A Summer’s Day",
+     "label": "too hot",
+     "bytes": 17535
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/09 - fades.pdf",
+     "thumb": "thumbs/W2L2-13.jpg",
+     "activity": "A Summer’s Day",
+     "label": "fades",
+     "bytes": 17560
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/10 - The field path.pdf",
+     "thumb": "thumbs/W2L2-14.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The field path, late morning",
+     "bytes": 282076
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/11 - The hawthorn hedge.pdf",
+     "thumb": "thumbs/W2L2-15.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The hawthorn hedge, morning",
+     "bytes": 264857
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/12 - The open hill.pdf",
+     "thumb": "thumbs/W2L2-16.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The open hill, afternoon",
+     "bytes": 224129
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/13 - The stile at the.pdf",
+     "thumb": "thumbs/W2L2-17.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The stile at the top of the hill: the turn",
+     "bytes": 260301
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/14 - The stream bank.pdf",
+     "thumb": "thumbs/W2L2-18.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The stream bank, evening",
+     "bytes": 256783
+    },
+    {
+     "path": "Week 2/Lesson 2 - Fourteen/Summer/15 - Under the oak, noon.pdf",
+     "thumb": "thumbs/W2L2-19.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Under the oak, noon",
+     "bytes": 281777
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-light-night.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Light and Night",
+   "folder": "Week 2/Lesson 4 - Light",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Light/All cards.pdf",
+    "bytes": 24561
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/01 - Dawn.pdf",
+     "thumb": "thumbs/W2L4-01.jpg",
+     "activity": "The Day-Dial",
+     "label": "Dawn",
+     "bytes": 17628
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/02 - Morning.pdf",
+     "thumb": "thumbs/W2L4-02.jpg",
+     "activity": "The Day-Dial",
+     "label": "Morning",
+     "bytes": 18049
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/03 - Noon.pdf",
+     "thumb": "thumbs/W2L4-03.jpg",
+     "activity": "The Day-Dial",
+     "label": "Noon",
+     "bytes": 17469
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/04 - Afternoon.pdf",
+     "thumb": "thumbs/W2L4-04.jpg",
+     "activity": "The Day-Dial",
+     "label": "Afternoon",
+     "bytes": 17441
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/05 - Evening.pdf",
+     "thumb": "thumbs/W2L4-05.jpg",
+     "activity": "The Day-Dial",
+     "label": "Evening",
+     "bytes": 17955
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/06 - Night.pdf",
+     "thumb": "thumbs/W2L4-06.jpg",
+     "activity": "The Day-Dial",
+     "label": "Night",
+     "bytes": 17983
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/07 - Light side.pdf",
+     "thumb": "thumbs/W2L4-07.jpg",
+     "activity": "The Day-Dial",
+     "label": "Light side",
+     "bytes": 17656
+    },
+    {
+     "path": "Week 2/Lesson 4 - Light/Dial/08 - Night side.pdf",
+     "thumb": "thumbs/W2L4-08.jpg",
+     "activity": "The Day-Dial",
+     "label": "Night side",
+     "bytes": 17989
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-wish-sunbeam.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "A Wish in the Sunbeam",
+   "folder": "Week 3/Lesson 1 - Wish",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Wish/All cards.pdf",
+    "bytes": 22330
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Wish/Rubbing/01 - Hint of trouble.pdf",
+     "thumb": "thumbs/W3L1-01.jpg",
+     "activity": "The Gold-Leaf Rubbing",
+     "label": "Hint of trouble",
+     "bytes": 20496
+    },
+    {
+     "path": "Week 3/Lesson 1 - Wish/Rubbing/02 - Just setting the scene.pdf",
+     "thumb": "thumbs/W3L1-02.jpg",
+     "activity": "The Gold-Leaf Rubbing",
+     "label": "Just setting the scene",
+     "bytes": 20716
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-worth-weight.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Worth Its Weight",
+   "folder": "Week 3/Lesson 2 - Worth",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Worth/All cards.pdf",
+    "bytes": 1332478
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Worth/Cup/01 - what Midas expects.pdf",
+     "thumb": "thumbs/W3L2-01.jpg",
+     "activity": "The Burnished Cup",
+     "label": "what Midas expects",
+     "bytes": 19811
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Cup/02 - What happens.pdf",
+     "thumb": "thumbs/W3L2-02.jpg",
+     "activity": "The Burnished Cup",
+     "label": "What happens",
+     "bytes": 18668
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/01 - Treasure.pdf",
+     "thumb": "thumbs/W3L2-03.jpg",
+     "activity": "The Golden Hall",
+     "label": "Treasure",
+     "bytes": 17983
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/02 - Chamber.pdf",
+     "thumb": "thumbs/W3L2-04.jpg",
+     "activity": "The Golden Hall",
+     "label": "Chamber",
+     "bytes": 18749
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/03 - Garden.pdf",
+     "thumb": "thumbs/W3L2-05.jpg",
+     "activity": "The Golden Hall",
+     "label": "Garden",
+     "bytes": 17603
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/04 - Table.pdf",
+     "thumb": "thumbs/W3L2-06.jpg",
+     "activity": "The Golden Hall",
+     "label": "Table",
+     "bytes": 18160
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/05 - River.pdf",
+     "thumb": "thumbs/W3L2-07.jpg",
+     "activity": "The Golden Hall",
+     "label": "River",
+     "bytes": 18223
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/06 - restored.pdf",
+     "thumb": "thumbs/W3L2-08.jpg",
+     "activity": "The Golden Hall",
+     "label": "restored",
+     "bytes": 17920
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/07 - Gold.pdf",
+     "thumb": "thumbs/W3L2-09.jpg",
+     "activity": "The Golden Hall",
+     "label": "Gold",
+     "bytes": 17792
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/08 - as itself.pdf",
+     "thumb": "thumbs/W3L2-10.jpg",
+     "activity": "The Golden Hall",
+     "label": "as itself",
+     "bytes": 18086
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/09 - The bedchamber.pdf",
+     "thumb": "thumbs/W3L2-11.jpg",
+     "activity": "The Golden Hall",
+     "label": "The bedchamber",
+     "bytes": 195079
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/10 - The breakfast table.pdf",
+     "thumb": "thumbs/W3L2-12.jpg",
+     "activity": "The Golden Hall",
+     "label": "The breakfast table",
+     "bytes": 204685
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/11 - The garden restored.pdf",
+     "thumb": "thumbs/W3L2-13.jpg",
+     "activity": "The Golden Hall",
+     "label": "The garden restored",
+     "bytes": 312939
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/12 - The river at the bottom.pdf",
+     "thumb": "thumbs/W3L2-14.jpg",
+     "activity": "The Golden Hall",
+     "label": "The river at the bottom of the garden",
+     "bytes": 268354
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/13 - The rose garden.pdf",
+     "thumb": "thumbs/W3L2-15.jpg",
+     "activity": "The Golden Hall",
+     "label": "The rose garden",
+     "bytes": 286853
+    },
+    {
+     "path": "Week 3/Lesson 2 - Worth/Hall/14 - The treasure room under.pdf",
+     "thumb": "thumbs/W3L2-16.jpg",
+     "activity": "The Golden Hall",
+     "label": "The treasure room under the palace",
+     "bytes": 159103
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-water-gold.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Water and Gold",
+   "folder": "Week 3/Lesson 4 - Water",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Water/All cards.pdf",
+    "bytes": 21185
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Water/Trays/01 - Things within.pdf",
+     "thumb": "thumbs/W3L4-01.jpg",
+     "activity": "The Jeweller's Two Trays",
+     "label": "Things within everybody’s grasp",
+     "bytes": 19991
+    },
+    {
+     "path": "Week 3/Lesson 4 - Water/Trays/02 - Both.pdf",
+     "thumb": "thumbs/W3L4-02.jpg",
+     "activity": "The Jeweller's Two Trays",
+     "label": "Both",
+     "bytes": 18131
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-making-claim.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Making a Claim",
+   "folder": "Week 4/Lesson 1 - Claim",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Claim/All cards.pdf",
+    "bytes": 21064
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Claim/Desk/01 - Topic.pdf",
+     "thumb": "thumbs/W4L1-01.jpg",
+     "activity": "The Pigeonhole Desk",
+     "label": "Topic",
+     "bytes": 18335
+    },
+    {
+     "path": "Week 4/Lesson 1 - Claim/Desk/02 - Fact.pdf",
+     "thumb": "thumbs/W4L1-02.jpg",
+     "activity": "The Pigeonhole Desk",
+     "label": "Fact",
+     "bytes": 18203
+    },
+    {
+     "path": "Week 4/Lesson 1 - Claim/Desk/03 - Claim.pdf",
+     "thumb": "thumbs/W4L1-03.jpg",
+     "activity": "The Pigeonhole Desk",
+     "label": "Claim",
+     "bytes": 18594
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-fair-fight.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Fair Fight",
+   "folder": "Week 4/Lesson 2 - Fair",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Fair/All cards.pdf",
+    "bytes": 1202618
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/01 - The door.pdf",
+     "thumb": "thumbs/W4L2-01.jpg",
+     "activity": "The Barometer Hall",
+     "label": "The door",
+     "bytes": 17557
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/02 - Nash.pdf",
+     "thumb": "thumbs/W4L2-02.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Nash",
+     "bytes": 17857
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/03 - Thomas.pdf",
+     "thumb": "thumbs/W4L2-03.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Thomas",
+     "bytes": 18060
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/04 - Hawthorne.pdf",
+     "thumb": "thumbs/W4L2-04.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Hawthorne",
+     "bytes": 18068
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/05 - Say It Aloud.pdf",
+     "thumb": "thumbs/W4L2-05.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Say It Aloud",
+     "bytes": 18351
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/06 - The end of the hall.pdf",
+     "thumb": "thumbs/W4L2-06.jpg",
+     "activity": "The Barometer Hall",
+     "label": "The end of the hall",
+     "bytes": 18043
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/07 - agree.pdf",
+     "thumb": "thumbs/W4L2-07.jpg",
+     "activity": "The Barometer Hall",
+     "label": "agree",
+     "bytes": 18062
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/08 - Mostly Agree.pdf",
+     "thumb": "thumbs/W4L2-08.jpg",
+     "activity": "The Barometer Hall",
+     "label": "MOSTLY AGREE",
+     "bytes": 18323
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/09 - partly.pdf",
+     "thumb": "thumbs/W4L2-09.jpg",
+     "activity": "The Barometer Hall",
+     "label": "partly",
+     "bytes": 17744
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/10 - Mostly Disagree.pdf",
+     "thumb": "thumbs/W4L2-10.jpg",
+     "activity": "The Barometer Hall",
+     "label": "MOSTLY DISAGREE",
+     "bytes": 18844
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/11 - disagree.pdf",
+     "thumb": "thumbs/W4L2-11.jpg",
+     "activity": "The Barometer Hall",
+     "label": "disagree",
+     "bytes": 18364
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/12 - Hawthorne.pdf",
+     "thumb": "thumbs/W4L2-12.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Hawthorne",
+     "bytes": 290027
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/13 - Nash.pdf",
+     "thumb": "thumbs/W4L2-13.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Nash",
+     "bytes": 251427
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/14 - Say It Aloud.pdf",
+     "thumb": "thumbs/W4L2-14.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Say It Aloud",
+     "bytes": 177015
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/15 - The door.pdf",
+     "thumb": "thumbs/W4L2-15.jpg",
+     "activity": "The Barometer Hall",
+     "label": "The door",
+     "bytes": 195680
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/16 - The end of the hall.pdf",
+     "thumb": "thumbs/W4L2-16.jpg",
+     "activity": "The Barometer Hall",
+     "label": "The end of the hall",
+     "bytes": 188086
+    },
+    {
+     "path": "Week 4/Lesson 2 - Fair/Barometer/17 - Thomas.pdf",
+     "thumb": "thumbs/W4L2-17.jpg",
+     "activity": "The Barometer Hall",
+     "label": "Thomas",
+     "bytes": 189115
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-signed-sealed.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Signed and Sealed",
+   "folder": "Week 4/Lesson 4 - Sealed",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Sealed/All cards.pdf",
+    "bytes": 19703
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Sealed/Proof/01 - Example.pdf",
+     "thumb": "thumbs/W4L4-01.jpg",
+     "activity": "The Proof Sheet",
+     "label": "Example",
+     "bytes": 17943
+    },
+    {
+     "path": "Week 4/Lesson 4 - Sealed/Proof/02 - Number.pdf",
+     "thumb": "thumbs/W4L4-02.jpg",
+     "activity": "The Proof Sheet",
+     "label": "Number",
+     "bytes": 17951
+    }
+   ]
+  }
+ ]
+}

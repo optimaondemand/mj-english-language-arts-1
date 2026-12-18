@@ -1,0 +1,655 @@
+{
+ "module": "Poetry and Short Stories",
+ "note": "Weeks 1-4. Word signs: the walk places, sort bins and dial marks a class stands beside or sorts under, each word for word from the built lesson page and carded once. Picture cards: one for each AI illustration on the four walks, in the lesson that shows it, captioned with the page's own stop title and picture description; each carries an AI-generated line. No line of the Nash or Thomas poem is on any card (both in copyright).",
+ "look": {
+  "accent": "#B8475A",
+  "paper": "#FFFDF8",
+  "ink": "#3F2A5C",
+  "muted": "#5C5468",
+  "font": "Georgia, 'Times New Roman', serif"
+ },
+ "path_base": 191,
+ "path_max": 255,
+ "lessons": [
+  {
+   "page": "w1-lesson2-sound-of-story.html",
+   "title": "The Sound of a Story",
+   "short": "Sound",
+   "week": 1,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Typesetter’s Tray",
+     "folder": "Tray",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Stanza 1"
+      },
+      {
+       "type": "sign",
+       "label": "The long stanza"
+      },
+      {
+       "type": "sign",
+       "label": "Bent to fit"
+      }
+     ]
+    },
+    {
+     "name": "The Drum Line",
+     "folder": "Drum Line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sound words"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-who-is-brave.html",
+   "title": "Who Is Brave?",
+   "short": "Brave",
+   "week": 1,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "Belinda’s House",
+     "folder": "House",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Front room"
+      },
+      {
+       "type": "sign",
+       "label": "Stairs"
+      },
+      {
+       "type": "sign",
+       "label": "Kitchen wall"
+      },
+      {
+       "type": "sign",
+       "label": "Porch"
+      },
+      {
+       "type": "sign",
+       "label": "Cage"
+      },
+      {
+       "type": "sign",
+       "label": "Yard"
+      },
+      {
+       "type": "sign",
+       "label": "Window"
+      },
+      {
+       "type": "sign",
+       "label": "Says"
+      },
+      {
+       "type": "sign",
+       "label": "Does"
+      },
+      {
+       "type": "picture",
+       "label": "Stairs",
+       "img": "pss-w1-stairs",
+       "caption": "A narrow staircase with a black kitten asleep on the bottom step.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The cage",
+       "img": "pss-w1-cage",
+       "caption": "A large wire cage with a blanket and a cushion inside, its door open, in a sunny corner.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The front room",
+       "img": "pss-w1-parlor",
+       "caption": "A small front room with a rocking chair, a rag rug, a radio and a straw hat on a peg.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The kitchen wall",
+       "img": "pss-w1-mousehole",
+       "caption": "A mousehole in a kitchen wall by an old stove, with a small gray mouse peeking out.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The porch",
+       "img": "pss-w1-porch",
+       "caption": "A yellow dog lying on the doormat of a wooden porch, beside a water bowl.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The window",
+       "img": "pss-w1-window",
+       "caption": "An open window with a white curtain lifting in the breeze and an empty sill.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The yard",
+       "img": "pss-w1-wagon",
+       "caption": "A red wagon on a green lawn by a white picket fence.",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    },
+    {
+     "name": "The Author’s Mailbag",
+     "folder": "Mailbag",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "I agree"
+      },
+      {
+       "type": "sign",
+       "label": "I disagree"
+      },
+      {
+       "type": "sign",
+       "label": "I partly agree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-lines-return.html",
+   "title": "Lines That Return",
+   "short": "Return",
+   "week": 2,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Loom",
+     "folder": "Loom",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Thread A: the first line"
+      },
+      {
+       "type": "sign",
+       "label": "Thread B: the third line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-fourteen-lines.html",
+   "title": "Fourteen Lines and a Turn",
+   "short": "Fourteen",
+   "week": 2,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Turning Stair",
+     "folder": "Stair",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hedge 1"
+      },
+      {
+       "type": "sign",
+       "label": "Hedge 2"
+      },
+      {
+       "type": "sign",
+       "label": "Hedge 3"
+      },
+      {
+       "type": "sign",
+       "label": "Landing"
+      }
+     ]
+    },
+    {
+     "name": "A Summer’s Day",
+     "folder": "Summer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hedge"
+      },
+      {
+       "type": "sign",
+       "label": "Path"
+      },
+      {
+       "type": "sign",
+       "label": "Oak"
+      },
+      {
+       "type": "sign",
+       "label": "Hill"
+      },
+      {
+       "type": "sign",
+       "label": "Stream"
+      },
+      {
+       "type": "sign",
+       "label": "Stile"
+      },
+      {
+       "type": "sign",
+       "label": "too short"
+      },
+      {
+       "type": "sign",
+       "label": "too hot"
+      },
+      {
+       "type": "sign",
+       "label": "fades"
+      },
+      {
+       "type": "picture",
+       "label": "The field path, late morning",
+       "img": "art_path",
+       "caption": "A field path through a summer meadow, with petals already fallen on it.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The hawthorn hedge, morning",
+       "img": "art_hedge",
+       "caption": "A hawthorn hedge with white buds stirring in a morning wind.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The open hill, afternoon",
+       "img": "art_cloud",
+       "caption": "A cloud crossing the sun, dimming the light on a grassy hill.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The stile at the top of the hill: the turn",
+       "img": "art_stile",
+       "caption": "A stile on a hilltop, the meadow below held in warm golden light.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The stream bank, evening",
+       "img": "art_stream",
+       "caption": "Drooping, fading wildflowers on a stream bank in evening light.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "Under the oak, noon",
+       "img": "art_oak",
+       "caption": "A meadow at noon under a glaring high sun, seen from under an oak.",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-light-night.html",
+   "title": "Light and Night",
+   "short": "Light",
+   "week": 2,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Day-Dial",
+     "folder": "Dial",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dawn"
+      },
+      {
+       "type": "sign",
+       "label": "Morning"
+      },
+      {
+       "type": "sign",
+       "label": "Noon"
+      },
+      {
+       "type": "sign",
+       "label": "Afternoon"
+      },
+      {
+       "type": "sign",
+       "label": "Evening"
+      },
+      {
+       "type": "sign",
+       "label": "Night"
+      },
+      {
+       "type": "sign",
+       "label": "Light side"
+      },
+      {
+       "type": "sign",
+       "label": "Night side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-wish-sunbeam.html",
+   "title": "A Wish in the Sunbeam",
+   "short": "Wish",
+   "week": 3,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Gold-Leaf Rubbing",
+     "folder": "Rubbing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hint of trouble"
+      },
+      {
+       "type": "sign",
+       "label": "Just setting the scene"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-worth-weight.html",
+   "title": "Worth Its Weight",
+   "short": "Worth",
+   "week": 3,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Burnished Cup",
+     "folder": "Cup",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "what Midas expects"
+      },
+      {
+       "type": "sign",
+       "label": "What happens"
+      }
+     ]
+    },
+    {
+     "name": "The Golden Hall",
+     "folder": "Hall",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Treasure"
+      },
+      {
+       "type": "sign",
+       "label": "Chamber"
+      },
+      {
+       "type": "sign",
+       "label": "Garden"
+      },
+      {
+       "type": "sign",
+       "label": "Table"
+      },
+      {
+       "type": "sign",
+       "label": "River"
+      },
+      {
+       "type": "sign",
+       "label": "restored"
+      },
+      {
+       "type": "sign",
+       "label": "Gold"
+      },
+      {
+       "type": "sign",
+       "label": "as itself"
+      },
+      {
+       "type": "picture",
+       "label": "The bedchamber",
+       "img": "art_chamber",
+       "caption": "A bedchamber at dawn with a carved bed, white linen, and a book and spectacles on a small table.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The breakfast table",
+       "img": "art_table",
+       "caption": "A breakfast table with trout, cakes, potatoes, eggs, a coffee pot and a china bowl beside an empty small chair.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The garden restored",
+       "img": "art_restored",
+       "caption": "A rose garden in full bloom, water drops sparkling on the petals, a clay pitcher on the path.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The river at the bottom of the garden",
+       "img": "art_river",
+       "caption": "A clear river with a violet on the grassy bank and a brown clay pitcher beside it.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The rose garden",
+       "img": "art_garden",
+       "caption": "A walled garden full of large pink and red roses in morning light.",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The treasure room under the palace",
+       "img": "art_treasure",
+       "caption": "A dark stone room where one sunbeam falls on heaps of gold coins and a large gold cup.",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-water-gold.html",
+   "title": "Water and Gold",
+   "short": "Water",
+   "week": 3,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Jeweller's Two Trays",
+     "folder": "Trays",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Things within everybody’s grasp"
+      },
+      {
+       "type": "sign",
+       "label": "Both"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-making-claim.html",
+   "title": "Making a Claim",
+   "short": "Claim",
+   "week": 4,
+   "lesson": 1,
+   "activities": [
+    {
+     "name": "The Pigeonhole Desk",
+     "folder": "Desk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Topic"
+      },
+      {
+       "type": "sign",
+       "label": "Fact"
+      },
+      {
+       "type": "sign",
+       "label": "Claim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-fair-fight.html",
+   "title": "The Fair Fight",
+   "short": "Fair",
+   "week": 4,
+   "lesson": 2,
+   "activities": [
+    {
+     "name": "The Barometer Hall",
+     "folder": "Barometer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "sign",
+       "label": "Nash"
+      },
+      {
+       "type": "sign",
+       "label": "Thomas"
+      },
+      {
+       "type": "sign",
+       "label": "Hawthorne"
+      },
+      {
+       "type": "sign",
+       "label": "Say It Aloud"
+      },
+      {
+       "type": "sign",
+       "label": "The end of the hall"
+      },
+      {
+       "type": "sign",
+       "label": "agree"
+      },
+      {
+       "type": "sign",
+       "label": "MOSTLY AGREE"
+      },
+      {
+       "type": "sign",
+       "label": "partly"
+      },
+      {
+       "type": "sign",
+       "label": "MOSTLY DISAGREE"
+      },
+      {
+       "type": "sign",
+       "label": "disagree"
+      },
+      {
+       "type": "picture",
+       "label": "Hawthorne",
+       "img": "hall-hawthorne",
+       "caption": "A sunlit rose garden with an earthen pitcher and a river beyond",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "Nash",
+       "img": "hall-nash",
+       "caption": "A small red wagon by a white gate",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "Say It Aloud",
+       "img": "hall-aloud",
+       "caption": "A window seat with an old brass horn on the cushion",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The door",
+       "img": "hall-door",
+       "caption": "A long bright hall with a brass line on the floor and round dials on the wall",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "The end of the hall",
+       "img": "hall-desk",
+       "caption": "A writing desk with a half-written letter, an envelope and a wax seal",
+       "credit": "AI-generated illustration"
+      },
+      {
+       "type": "picture",
+       "label": "Thomas",
+       "img": "hall-thomas",
+       "caption": "A shoreline at dusk with the last light on the sea",
+       "credit": "AI-generated illustration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-signed-sealed.html",
+   "title": "Signed and Sealed",
+   "short": "Sealed",
+   "week": 4,
+   "lesson": 4,
+   "activities": [
+    {
+     "name": "The Proof Sheet",
+     "folder": "Proof",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Example"
+      },
+      {
+       "type": "sign",
+       "label": "Number"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
